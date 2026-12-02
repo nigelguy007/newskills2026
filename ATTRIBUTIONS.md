@@ -71,3 +71,14 @@ Nothing here is authored or endorsed by the listed projects or their owners.
 | [Weizhena/Deep-Research-skills](https://github.com/Weizhena/Deep-Research-skills) | `e5479f857f48` | MIT | 4 |
 | [NEON-Rutger/B2B-revops-skills](https://github.com/NEON-Rutger/B2B-revops-skills) | `727a0400f31a` | MIT | 2 |
 | [spring-ai-community/spring-ai-agent-utils](https://github.com/spring-ai-community/spring-ai-agent-utils) | `5410240adeca` | Apache-2.0 | 1 |
+
+## Verbatim copies (not remade)
+
+These skills are copied unchanged from their source and carry no JulieMango copyright footer.
+
+| Repository | Pinned commit | Licence | Skills |
+|---|---|---|---|
+| [heydamir/unslop](https://github.com/heydamir/unslop) | `620163eedb35` | CC-BY-4.0 | 1 |
+
+`unslop` © Damir Sokolovsky, licensed under Creative Commons Attribution 4.0 International
+(`LICENSES/heydamir__unslop.txt`). No changes were made.

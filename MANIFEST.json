@@ -47760,5 +47760,19 @@
   "flags": [],
   "source_path": "advanced-marketing-skills-pack/skills/nexscope-ai__Amazon-Skills/amazon-a-plus-content",
   "review_flags": []
+ },
+ {
+  "slug": "unslop",
+  "source_dirname": "unslop",
+  "category": "design",
+  "source_repo": "https://github.com/heydamir/unslop",
+  "repo_folder": "heydamir__unslop",
+  "commit": "620163eedb3529d9cd23a3994ed8d287d06f760d",
+  "license": "CC-BY-4.0",
+  "flags": [
+   "verbatim"
+  ],
+  "source_path": "skills/unslop",
+  "review_flags": []
  }
 ]
