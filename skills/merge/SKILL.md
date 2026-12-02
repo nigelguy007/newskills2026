@@ -1,0 +1,105 @@
+---
+name: merge
+description: Merges the winning agent's branch from an AgentHub session into the base branch with a no-fast-forward merge, archives losing branches as tags, cleans up worktrees, and writes a merge summary. Use when the user runs /hub:merge or asks to land the winning agent result and tidy the session.
+command: /hub:merge
+license: MIT
+---
+
+## When to use
+
+- An AgentHub evaluation has ranked the agents and the winner's branch should land.
+- Losing agent branches need archiving as tags rather than deletion.
+- The user must confirm before merging; the skill shows a diff summary first.
+
+# /hub:merge — Merge Winner
+
+Merge the best agent's branch into the base branch, archive losing branches via git tags, and clean up worktrees.
+
+## Usage
+
+```
+/hub:merge                                       # Merge winner of latest session
+/hub:merge 20260317-143022                       # Merge winner of specific session
+/hub:merge 20260317-143022 --agent agent-2       # Explicitly choose winner
+```
+
+## What It Does
+
+### 1. Identify Winner
+
+If `--agent` specified, use that. Otherwise, use the #1 ranked agent from the most recent `/hub:eval`.
+
+### 2. Merge Winner
+
+```bash
+git checkout {base_branch}
+git merge --no-ff hub/{session-id}/{winner}/attempt-1 \
+  -m "hub: merge {winner} from session {session-id}
+
+Task: {task}
+Winner: {winner}
+Session: {session-id}"
+```
+
+### 3. Archive Losers
+
+For each non-winning agent:
+
+```bash
+# Create archive tag (preserves commits forever)
+git tag hub/archive/{session-id}/{agent-id} hub/{session-id}/{agent-id}/attempt-1
+
+# Delete branch ref (commits preserved via tag)
+git branch -D hub/{session-id}/{agent-id}/attempt-1
+```
+
+### 4. Clean Up Worktrees
+
+```bash
+python {skill_path}/scripts/session_manager.py --cleanup {session-id}
+```
+
+### 5. Post Merge Summary
+
+Write `.agenthub/board/results/merge-summary.md`:
+
+```markdown
+---
+author: coordinator
+timestamp: {now}
+channel: results
+---
+
+## Merge Summary
+
+- **Session**: {session-id}
+- **Winner**: {winner}
+- **Merged into**: {base_branch}
+- **Archived**: {loser-1}, {loser-2}, ...
+- **Worktrees cleaned**: {count}
+```
+
+### 6. Update State
+
+```bash
+python {skill_path}/scripts/session_manager.py --update {session-id} --state merged
+```
+
+## Safety
+
+- **Confirm with user** before merging — show the diff summary first
+- **Never force-push** — merge is always `--no-ff` for clear history
+- **Archive, don't delete** — losing agents' commits are preserved via tags
+- **Clean worktrees** — don't leave orphan directories on disk
+
+## After Merge
+
+Tell the user:
+- Winner merged into `{base_branch}`
+- Losers archived with tags `hub/archive/{session-id}/agent-{N}`
+- Worktrees cleaned up
+- Session state: `merged`
+
+---
+
+**Copyright © 2026 JulieMango.** This remade version (normalised frontmatter, improved description, "When to use" guidance) is © JulieMango. The underlying skill is © its original authors, from [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) (commit `aa8d778811a5`), licensed under **MIT**. The original licence text is in `LICENSES/alirezarezvani__claude-skills.txt`. Original notices are retained; see `ATTRIBUTIONS.md`.
