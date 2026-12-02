@@ -4,12 +4,6 @@ description: Bulk-migrates repo label values or GitHub Project V2 field values i
 license: MIT
 ---
 
-## When to use
-
-- Converting priority labels such as p0 into a single-select Priority issue field
-- Copying Project V2 field values into org-level issue fields
-- Removing old labels after adopting issue fields
-
 # Issue Fields Migration
 
 [Issue fields](https://github.blog/changelog/2026-03-12-issue-fields-structured-issue-metadata-is-in-public-preview/) are org-level typed metadata (single select, text, number, date) that replace label-based workarounds with structured, searchable, cross-repo fields. Every organization gets `Priority`, `Effort`, `Start date`, and `Target date` preconfigured, with support for up to 25 custom fields.

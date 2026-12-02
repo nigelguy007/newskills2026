@@ -4,12 +4,6 @@ description: 'Guides Android UI work with Material Design 3 and Jetpack Compose:
 license: MIT
 ---
 
-## When to use
-
-- Building a list or detail screen in Jetpack Compose with Material 3 components
-- Making a phone and tablet layout adapt with WindowSizeClass
-- Reviewing a Compose screen for recomposition and accessibility issues
-
 # Android Mobile Design
 
 Master Material Design 3 (Material You) and Jetpack Compose to build modern, adaptive Android applications that integrate seamlessly with the Android ecosystem.

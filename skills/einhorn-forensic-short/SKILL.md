@@ -5,13 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Reviewing a company's filings for accounting or governance red flags
-- Writing a short thesis backed by evidence and invalidation points
-- Judging whether capital allocation supports a long or short view
-- Listing missing data before a position is sized
-
 # Einhorn Forensic Short
 
 Use this skill to apply David Einhorn-style judgment.

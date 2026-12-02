@@ -20,12 +20,6 @@ dependencies:
 - tensorflow
 ---
 
-## When to use
-
-- Plotting loss and accuracy curves from a PyTorch or Keras run
-- Comparing several training experiments side by side
-- Debugging weights or gradients with histograms
-
 # TensorBoard: Visualization Toolkit for ML
 
 ## When to Use This Skill

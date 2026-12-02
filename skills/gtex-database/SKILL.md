@@ -6,12 +6,6 @@ metadata:
   skill-author: Kuan-lin Huang
 ---
 
-## When to use
-
-- Mapping a non-coding GWAS variant to the gene it regulates through eQTLs
-- Comparing a gene's expression across human tissues
-- Checking whether a GWAS signal and an eQTL share a causal variant
-
 # GTEx Database
 
 ## Overview

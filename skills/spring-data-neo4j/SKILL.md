@@ -5,13 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Modeling nodes and relationships with @Node and @Relationship
-- Writing Cypher queries with @Query and $parameter binding
-- Choosing between Neo4jRepository and ReactiveNeo4jRepository
-- Testing repositories against an embedded Neo4j with fixtures
-
 # Spring Data Neo4j Integration Patterns
 
 ## Overview

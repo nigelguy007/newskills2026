@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Reviewing endpoint URLs and status codes in a pull request
-- Standardizing error responses across controllers with @RestControllerAdvice
-- Adding pagination parameters and metadata to a list endpoint
-
 # Spring Boot REST API Standards
 
 ## Overview

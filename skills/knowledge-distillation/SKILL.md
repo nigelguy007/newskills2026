@@ -21,12 +21,6 @@ dependencies:
 - datasets
 ---
 
-## When to use
-
-- Compressing a 70B teacher into a 7B student while keeping quality
-- Writing a combined soft and hard distillation loss in PyTorch
-- Choosing between forward KL and reverse KL for a student model
-
 # Knowledge Distillation: Compressing LLMs
 
 ## When to Use This Skill

@@ -4,12 +4,6 @@ description: 'Guides Python type annotations: annotating public signatures, mode
 license: MIT
 ---
 
-## When to use
-
-- Adding type hints to an existing Python module or public API
-- Writing generic classes or structural Protocol interfaces
-- Fixing mypy or pyright errors about Optional values and narrowing
-
 # Python Type Safety
 
 Leverage Python's type system to catch errors at static analysis time. Type annotations serve as enforced documentation that tooling validates automatically.

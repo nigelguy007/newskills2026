@@ -29,12 +29,6 @@ metadata:
   - DocSend — Fundraising Benchmarks
 ---
 
-## When to use
-
-- Preparing to raise a seed or Series A round
-- Writing a cold email or monthly update for investors
-- Planning warm intro outreach and follow-up cadence
-
 # VC Outreach
 
 ## Overview

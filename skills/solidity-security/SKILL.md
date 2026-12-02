@@ -4,12 +4,6 @@ description: 'Covers Solidity smart contract security: common vulnerabilities su
 license: MIT
 ---
 
-## When to use
-
-- Auditing a withdraw function for reentrancy before deployment
-- Adding access control and security tests to an ownable contract
-- Preparing contract documentation for an external audit
-
 # Solidity Security
 
 Master smart contract security best practices, vulnerability prevention, and secure Solidity development patterns.

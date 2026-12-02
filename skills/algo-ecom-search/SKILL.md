@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Diagnosing why product search returns irrelevant or no results
-- Reducing the zero-result query rate
-- Adding spell correction or synonym expansion to site search
-
 # E-Commerce Search Relevance
 
 ## Overview

@@ -17,12 +17,6 @@ metadata:
   sandboxAvailable: true
 ---
 
-## When to use
-
-- Creating or listing sales invoices for an Australian or New Zealand MYOB company file
-- Building a sync job that polls MYOB because no webhooks are exposed
-- Mapping MYOB accounts and tax codes to a unified accounting model
-
 # MYOB (via Apideck)
 
 Access MYOB through Apideck's **Accounting** unified API — one of 34 Accounting connectors that share the same method surface. Code you write here ports to Access Financials, Acumatica, banqUP and 30 other Accounting connectors by changing a single `serviceId` string. Apideck handles auth, pagination, rate limiting, and retries so you don't write per-tenant MYOB plumbing.

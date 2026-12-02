@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Replacing hardcoded passwords or API keys in a Java service
-- Caching a hot-path secret lookup
-- Supporting secret rotation in a running app
-
 # AWS SDK for Java 2.x - AWS Secrets Manager
 
 ## Overview

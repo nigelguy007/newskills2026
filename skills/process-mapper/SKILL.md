@@ -22,12 +22,6 @@ compatible_tools:
 - gemini-cli
 ---
 
-## When to use
-
-- A business process like procurement or onboarding is slow and the bottleneck is unknown
-- Measuring value-add ratio and wait time for an internal workflow
-- Mapping handoffs between teams with stage-level duration estimates
-
 # process-mapper
 
 BPMN-style business process documentation, bottleneck detection, and cycle-time analysis for internal-operations leaders.

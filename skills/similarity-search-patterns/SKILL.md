@@ -4,13 +4,6 @@ description: 'Covers vector similarity search patterns: distance metrics (cosine
 license: MIT
 ---
 
-## When to use
-
-- Building semantic search or RAG retrieval over embeddings
-- Choosing between flat, HNSW, and IVF+PQ indexes for a large vector set
-- Latency or recall is poor on an existing nearest-neighbor search
-- Combining vector search with keyword search in one retrieval path
-
 # Similarity Search Patterns
 
 Patterns for implementing efficient similarity search in production systems.

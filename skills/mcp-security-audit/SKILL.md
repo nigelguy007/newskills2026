@@ -4,12 +4,6 @@ description: Audits MCP configuration files such as .mcp.json for hardcoded secr
 license: MIT
 ---
 
-## When to use
-
-- Reviewing a .mcp.json before committing it
-- Checking that MCP servers use pinned versions instead of @latest
-- Finding credentials hardcoded in MCP server args or env values
-
 # MCP Security Audit
 
 Audit MCP server configurations for security issues — secrets exposure, shell injection, unpinned dependencies, and unapproved servers.

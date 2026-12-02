@@ -4,12 +4,6 @@ description: Maps identified threats to preventive, detective and corrective con
 license: MIT
 ---
 
-## When to use
-
-- Linking a threat register to the controls that address each threat
-- Finding single points of failure in a security architecture
-- Prioritizing security investments with a remediation roadmap
-
 # Threat Mitigation Mapping
 
 Connect threats to controls for effective security planning.

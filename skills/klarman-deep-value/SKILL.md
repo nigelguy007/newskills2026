@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Estimating liquidation value for a distressed or illiquid asset
-- Checking the margin of safety on a forced-seller situation
-- Reviewing a downside-first investment case
-
 # Klarman Deep Value
 
 Use this skill to apply Seth Klarman-style deep value: buy assets at large discounts to conservative value when complexity, illiquidity, distress, or forced selling creates a margin of safety.

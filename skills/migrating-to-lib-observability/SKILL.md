@@ -4,12 +4,6 @@ description: Rewrites Lerian Go services' imports from deprecated or removed lib
 license: Apache-2.0
 ---
 
-## When to use
-
-- A Go build fails because lib-commons removed its log, zap or opentelemetry packages
-- Clearing deprecation warnings from lib-commons observability shims
-- Moving HTTP middleware or context helpers to lib-observability imports
-
 # Migrate lib-commons Observability APIs to lib-observability
 
 ## When to use

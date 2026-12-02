@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Glob, AskUserQuestion
 license: MIT
 ---
 
-## When to use
-
-- Recording a significant architectural choice as a new ADR
-- Matching an existing ADR folder's numbering and filename pattern
-- Not for editing, superseding or changing the status of older ADRs
-
 # ADR Drafting
 
 Creates new Architecture Decision Record (ADR) documents for major architectural choices so teams can keep a clear history of why important technical decisions were made.

@@ -4,12 +4,6 @@ description: 'Wires CommunityToolkit.Mvvm ViewModels into Microsoft.Extensions.D
 license: MIT
 ---
 
-## When to use
-
-- Setting up the host and service registrations for a new WPF, WinUI or MAUI app
-- Choosing Singleton, Transient or Scoped lifetimes for services and ViewModels
-- Replacing a service locator call with constructor injection
-
 # CommunityToolkit.Mvvm + `Microsoft.Extensions.DependencyInjection`
 
 The MVVM Toolkit deliberately ships **no DI container** — it composes with

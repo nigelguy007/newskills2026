@@ -4,12 +4,6 @@ description: Designs an Arduino-to-Azure path through IoT Hub and IoT Edge, cove
 license: MIT
 ---
 
-## When to use
-
-- Sending Arduino sensor telemetry to Azure IoT Hub over MQTT
-- Adding an edge gateway for unstable field networks
-- Planning cloud-to-device commands and configuration updates
-
 # Arduino Azure IoT Edge Integration
 
 Use this skill when the user needs to connect Arduino-class devices to Azure IoT, especially in edge-heavy scenarios (gateways, intermittent networks, offline buffering, and local actuation).

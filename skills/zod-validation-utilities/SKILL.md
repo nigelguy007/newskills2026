@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Grep, Glob
 license: MIT
 ---
 
-## When to use
-
-- Validating a request body or query string in a TypeScript API handler
-- Wiring a Zod schema into React Hook Form with zodResolver
-- Parsing environment variables or config with typed defaults
-
 # Zod Validation Utilities
 
 ## Overview

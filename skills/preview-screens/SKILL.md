@@ -7,12 +7,6 @@ model: sonnet
 license: MIT
 ---
 
-## When to use
-
-- Viewing generated screens as a mockup without running Metro or a simulator
-- Sharing a screenshot-ready preview with stakeholders
-- Checking the layout of a Tamagui-based Expo app before deploying
-
 **Shared instructions: [shared-instructions.md](../../shared/shared-instructions.md)** — read first.
 
 # Preview Screens

@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Recharge signature check fails on raw body or header parsing
-- Handling charge/paid, charge/failed or subscription/cancelled events
-- Creating a Recharge webhook subscription through the API
-
 # Recharge Webhooks
 
 ## When to Use This Skill

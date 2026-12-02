@@ -5,13 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Adding JWT login and Bearer token checks to a Spring Boot REST API
-- Storing JWTs in HttpOnly cookies for a SPA backend
-- Restricting endpoints with @PreAuthorize roles or permissions
-- Rotating or revoking refresh tokens after logout
-
 # Spring Boot JWT Security
 
 JWT authentication and authorization patterns for Spring Boot 3.5.x using Spring Security 6.x and JJWT. Covers token generation, validation, refresh strategies, RBAC/ABAC, and OAuth2 integration.

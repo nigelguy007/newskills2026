@@ -4,12 +4,6 @@ description: Provides a decision framework for designing systems across AWS, Azu
 license: MIT
 ---
 
-## When to use
-
-- Choosing the matching managed database or container service on another cloud
-- Planning disaster recovery with a second cloud provider
-- Deciding how to serve users from the nearest region for data residency
-
 # Multi-Cloud Architecture
 
 Decision framework and patterns for architecting applications across AWS, Azure, GCP, and OCI.

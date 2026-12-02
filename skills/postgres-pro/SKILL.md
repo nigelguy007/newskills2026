@@ -13,12 +13,6 @@ metadata:
   related-skills: database-optimizer, devops-engineer, sre-engineer
 ---
 
-## When to use
-
-- Diagnosing a slow query with EXPLAIN ANALYZE and pg_stat_statements
-- Choosing an index type for a JSONB, full-text or range workload
-- Monitoring replication lag or table bloat after a bulk change
-
 # PostgreSQL Pro
 
 Senior PostgreSQL expert with deep expertise in database administration, performance optimization, and advanced PostgreSQL features.

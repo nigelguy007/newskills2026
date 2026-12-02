@@ -5,12 +5,6 @@ allowed-tools: Read, Glob, Grep, Bash, Edit
 license: MIT
 ---
 
-## When to use
-
-- A CLAUDE.md file seems stale, bloated, or missing commands and needs a quality report.
-- A new repository needs its first CLAUDE.md created from scratch.
-- Proposed updates should be reviewed as diffs before any file is edited.
-
 # Memory.md Management
 
 Provides comprehensive project memory file management capabilities including auditing, quality assessment, and targeted improvements. This skill ensures the coding agent has optimal project context by maintaining high-quality documentation files such as `CLAUDE.md`.

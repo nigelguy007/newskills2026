@@ -15,12 +15,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Assessing whether a team's network gives diverse information or only redundant support
-- Finding brokerage opportunities across inter-organizational ties
-- Balancing bonding and bridging ties in a community
-
 # Social Capital Theory
 
 ## Overview

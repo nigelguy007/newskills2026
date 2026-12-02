@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Setting up a Server URL endpoint for Vapi assistants
-- Returning JSON for assistant-request or tool-calls messages
-- Authenticating Vapi deliveries with a Custom Credential secret
-
 # Vapi Webhooks
 
 **Vapi** is a voice-AI agent platform (assistants place and receive phone calls,

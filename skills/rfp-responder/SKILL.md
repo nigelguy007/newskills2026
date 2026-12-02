@@ -24,12 +24,6 @@ compatible_tools:
 - gemini-cli
 ---
 
-## When to use
-
-- A 30-plus page RFP arrives with a 7 to 14 day response deadline
-- A bid or no-bid decision needs a defensible win-rate estimate and GAP list
-- A security questionnaire needs structured question-by-question answers
-
 # rfp-responder
 
 ## Purpose

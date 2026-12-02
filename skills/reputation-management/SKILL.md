@@ -4,12 +4,6 @@ description: 'Playbook for reputation work: FTC-compliant review requests, repli
 license: MIT
 ---
 
-## When to use
-
-- A negative review wave or misinformation needs a reply plan
-- Preparing a holding statement for a product or data incident
-- Building a review-request sequence that follows FTC rules
-
 # Reputation Management
 
 ## When to Use This Skill

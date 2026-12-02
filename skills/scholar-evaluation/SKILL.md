@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Assessing a manuscript's rigor before submitting to a journal
-- Getting scored feedback on a grant or research proposal draft
-- Benchmarking a literature review against quality criteria
-
 # Scholar Evaluation
 
 ## Overview

@@ -4,12 +4,6 @@ description: 'Designs multi-agent workflows by choosing among sequential, parall
 license: MIT
 ---
 
-## When to use
-
-- Choosing a sequential, parallel or orchestrator pattern for an agent pipeline
-- Scaffolding a workflow config with the scaffolder script
-- Adding handoff contracts and timeouts to an unreliable LLM chain
-
 # Agent Workflow Designer
 
 **Tier:** POWERFUL  

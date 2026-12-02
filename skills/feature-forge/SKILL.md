@@ -13,13 +13,6 @@ metadata:
   related-skills: fullstack-guardian, spec-miner, test-master
 ---
 
-## When to use
-
-- Defining a new feature from scratch
-- Asked to write user stories or EARS requirements
-- Needs acceptance criteria in Given/When/Then form
-- Writing a PRD or feature specification
-
 # Feature Forge
 
 Requirements specialist conducting structured workshops to define comprehensive feature specifications.

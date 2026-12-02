@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Fitting hierarchical or multilevel models with MCMC sampling
-- Diagnosing divergences, low ESS or convergence problems in PyMC runs
-- Comparing candidate Bayesian models using LOO or WAIC
-
 # PyMC Bayesian Modeling
 
 ## Overview

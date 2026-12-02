@@ -4,12 +4,6 @@ description: 'Edits an open Power BI semantic model through the Power BI Modelin
 license: MIT
 ---
 
-## When to use
-
-- Creating or editing measures, relationships or calculation groups in an open model
-- Adding row-level security roles to a Power BI semantic model
-- Documenting tables, columns and measures with descriptions
-
 # Power BI Semantic Modeling
 
 Guide users in building optimized, well-documented Power BI semantic models following Microsoft best practices.

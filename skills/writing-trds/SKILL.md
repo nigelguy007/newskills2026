@@ -4,12 +4,6 @@ description: 'Writes a Technical Requirements Document: components and boundarie
 license: Apache-2.0
 ---
 
-## When to use
-
-- Designing architecture after a PRD passes validation
-- Documenting failure modes and degradation for each integration point
-- Defining bounded contexts and the source tree before coding a Go service
-
 # TRD Creation — Architecture Before Implementation
 
 ## When to use

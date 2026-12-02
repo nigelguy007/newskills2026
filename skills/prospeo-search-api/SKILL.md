@@ -4,12 +4,6 @@ description: 'Reference for the Prospeo Search Person API: the POST search-perso
 license: MIT
 ---
 
-## When to use
-
-- Writing a request body that filters by job title and company headcount
-- Building a rate-limited crawler for a national lead list
-- Filtering companies by recent funding stage or round size
-
 # Prospeo Search Person API
 
 This skill documents how to use the Prospeo Search Person API for finding leads with filters.

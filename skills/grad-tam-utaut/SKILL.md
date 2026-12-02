@@ -14,12 +14,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Diagnosing low uptake after a software or system rollout
-- Choosing training, champions, or IT support to raise acceptance
-- Comparing adoption drivers across user segments such as age or experience
-
 # Technology Acceptance Model (TAM) and UTAUT
 
 ## Overview

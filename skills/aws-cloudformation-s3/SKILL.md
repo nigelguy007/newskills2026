@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Bash
 license: MIT
 ---
 
-## When to use
-
-- Defining a secure bucket with encryption and public access blocked
-- Adding lifecycle or archive rules to a template
-- Granting a role access through a bucket policy
-
 # AWS CloudFormation S3 Patterns
 
 Provides S3 bucket configurations, policies, versioning, lifecycle rules, and CloudFormation template structure best practices for production-ready infrastructure.

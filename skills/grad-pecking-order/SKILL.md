@@ -12,12 +12,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Explaining why a firm holds large cash balances instead of issuing equity
-- Predicting the market reaction to a seasoned equity offering
-- Choosing between secured bank debt and public equity for a funding need
-
 # Pecking Order Theory
 
 ## Overview

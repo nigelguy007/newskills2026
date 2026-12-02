@@ -17,12 +17,6 @@ metadata:
   sandboxAvailable: true
 ---
 
-## When to use
-
-- Building code that reads or writes QuickBooks Online accounting records
-- Porting an Accounting integration to other connectors by changing serviceId
-- Checking how QuickBooks entities map to Apideck Accounting resources
-
 # QuickBooks (via Apideck)
 
 Access QuickBooks through Apideck's **Accounting** unified API — one of 34 Accounting connectors that share the same method surface. Code you write here ports to Access Financials, Acumatica, banqUP and 30 other Accounting connectors by changing a single `serviceId` string. Apideck handles auth, pagination, rate limiting, and retries so you don't write per-tenant QuickBooks plumbing.

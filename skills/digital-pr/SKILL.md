@@ -4,12 +4,6 @@ description: 'Plans and drafts digital PR campaigns: tiered media lists, journal
 license: MIT
 ---
 
-## When to use
-
-- Pitching a product launch or data story to specific journalists
-- Drafting a press release or press kit for an upcoming launch
-- Answering a journalist source request within a short deadline
-
 # Digital PR & Authority
 
 ## When to Use This Skill

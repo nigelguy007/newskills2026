@@ -27,13 +27,6 @@ metadata:
   - Google Bulk Sender Guidelines
 ---
 
-## When to use
-
-- Configuring SPF, DKIM and DMARC for a new sending domain
-- Planning a warmup schedule and daily send limits per mailbox
-- Diagnosing spam placement or a sudden open-rate drop
-- Setting bounce and complaint thresholds for an outbound program
-
 # Email Deliverability
 
 ## Overview

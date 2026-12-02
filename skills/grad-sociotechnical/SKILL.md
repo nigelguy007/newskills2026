@@ -14,12 +14,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Diagnosing why a new system degraded work practices or morale
-- Deciding which variance humans should handle versus automation
-- Planning an IT-enabled change that accounts for roles and autonomy
-
 # Sociotechnical Systems Theory (STS)
 
 ## Overview

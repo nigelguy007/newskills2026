@@ -15,11 +15,6 @@ metadata:
   status: beta
 ---
 
-## When to use
-
-- Invoices, bills or payments in Rillet need to be read or created from code
-- Rillet bank feed data needs reconciling against ledger entries
-
 # Rillet (via Apideck)
 
 Access Rillet through Apideck's **Accounting** unified API — one of 34 Accounting connectors that share the same method surface. Code you write here ports to Access Financials, Acumatica, banqUP and 30 other Accounting connectors by changing a single `serviceId` string. Apideck handles auth, pagination, rate limiting, and retries so you don't write per-tenant Rillet plumbing.

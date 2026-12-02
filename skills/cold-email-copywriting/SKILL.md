@@ -37,12 +37,6 @@ metadata:
   - Leslie Venetz — Problem-Centric Copy Audit (I/we/our → you/them)
 ---
 
-## When to use
-
-- Writing subject line options for a cold email campaign
-- Choosing between PAS, BAB or SPARK for a specific prospect segment
-- Adapting one outreach email for VP, director or manager audiences
-
 # Cold Email Copywriting
 
 ## Overview

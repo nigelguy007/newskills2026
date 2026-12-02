@@ -13,12 +13,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Mapping stakeholders before launching a project or strategy
-- Prioritizing conflicting demands from regulators, staff, and the public
-- Identifying dormant or dangerous stakeholders who could shift power
-
 # Stakeholder Theory
 
 ## Overview

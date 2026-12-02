@@ -4,12 +4,6 @@ description: 'Sets up CI/CD quality gates for a project: a GitHub Actions pipeli
 license: MIT
 ---
 
-## When to use
-
-- Creating a GitHub Actions workflow for a new Node project
-- Adding lint, test or build gates that must pass before merge
-- Debugging a failing CI job or adding database integration tests
-
 # CI/CD and Automation
 
 ## Overview

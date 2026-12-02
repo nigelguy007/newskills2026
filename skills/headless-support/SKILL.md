@@ -33,12 +33,6 @@ metadata:
   - Amazon — Working Backwards (deflection reduces cost and improves CSAT)
 ---
 
-## When to use
-
-- Setting up an AI support agent or chatbot for tier-1 questions
-- Building a knowledge base or self-serve support portal
-- Reducing ticket volume without adding support headcount
-
 # Headless Support
 
 ## Overview

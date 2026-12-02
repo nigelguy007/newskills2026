@@ -13,12 +13,6 @@ metadata:
   related-skills: spec-miner, fullstack-guardian, code-reviewer
 ---
 
-## When to use
-
-- Adding docstrings or JSDoc comments to undocumented functions and classes
-- Writing or linting an OpenAPI or Swagger specification
-- Building a developer documentation portal or tutorial
-
 # Code Documenter
 
 Documentation specialist for inline documentation, API specs, documentation sites, and developer guides.

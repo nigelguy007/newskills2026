@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Writing a Java interface that returns enums or POJOs from an LLM
-- Adding per-user chat memory with @MemoryId in a Java service
-- Registering tool methods on a LangChain4j AiServices builder
-
 # LangChain4j AI Services Patterns
 
 This skill provides guidance for building declarative AI Services with LangChain4j using interface-based patterns, annotations for system and user messages, memory management, tools integration, and advanced AI application patterns that abstract away low-level LLM interactions.

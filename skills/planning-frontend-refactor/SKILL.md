@@ -4,12 +4,6 @@ description: Audits an existing React or Next.js frontend against Ring standards
 license: Apache-2.0
 ---
 
-## When to use
-
-- A legacy React or Next.js app must meet a team's frontend standards
-- A design-system and accessibility audit of an existing UI is requested
-- Not for greenfield UIs, backend-only services or single-component fixes
-
 # Dev Refactor Frontend
 
 ## When to use

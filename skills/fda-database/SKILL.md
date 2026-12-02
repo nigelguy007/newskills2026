@@ -6,13 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Pull adverse event counts for a drug from openFDA
-- Look up device recalls or 510(k) clearances
-- Find a drug's prescribing information or shortage status
-- Map a substance to its UNII or NDC code
-
 # FDA Database Access
 
 ## Overview

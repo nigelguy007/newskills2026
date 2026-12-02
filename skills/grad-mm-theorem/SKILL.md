@@ -13,12 +13,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Estimating the tax-shield value of adding debt to a firm's capital structure
-- Listing which market imperfections make leverage matter for a specific company
-- Checking how WACC changes with the debt-to-equity ratio
-
 # Modigliani-Miller Theorem
 
 ## Overview

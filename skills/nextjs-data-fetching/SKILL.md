@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash
 license: MIT
 ---
 
-## When to use
-
-- Choosing between fetching in a Server Component and a client-side hook
-- Setting time-based or on-demand revalidation for a Next.js route
-- Removing request waterfalls from a page that loads several resources
-
 # Next.js Data Fetching
 
 ## Overview

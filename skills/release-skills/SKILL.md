@@ -4,12 +4,6 @@ description: 'Runs a release workflow for Node.js, Python, Rust, Claude plugin a
 license: MIT
 ---
 
-## When to use
-
-- Bumping the version and publishing a Node, Python or Rust package
-- Adding a GitHub Release or annotated tag for an existing changelog entry
-- Previewing release changes with the dry-run option before executing
-
 # Release Skills
 
 Universal release workflow supporting any project type with multi-language changelog.

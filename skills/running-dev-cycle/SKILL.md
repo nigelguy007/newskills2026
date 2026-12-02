@@ -4,11 +4,6 @@ description: 'Orchestrates a gated backend development cycle from a plan.md file
 license: Apache-2.0
 ---
 
-## When to use
-
-- A plan.md with epics and tasks needs executing through review gates
-- An interrupted backend dev cycle must resume from its saved state
-
 # Development Cycle Orchestrator
 
 ## When to use

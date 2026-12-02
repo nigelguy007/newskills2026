@@ -24,12 +24,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Polling Shopline orders by date window and fetching line items for an ERP
-- Setting up a promotion or flash sale and measuring its ROI on Shopline
-- Debugging missing POS orders caused by the confirmed versus completed status split
-
 # Shopline Integration Methodology
 
 ## When to use this skill

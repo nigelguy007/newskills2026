@@ -6,12 +6,6 @@ metadata:
   skill-author: Kuan-lin Huang
 ---
 
-## When to use
-
-- Preparing a protein PDB file with hydrogens, solvent and ions for simulation
-- Running energy minimization and a production MD run with OpenMM
-- Computing RMSF or contact maps from an MD trajectory with MDAnalysis
-
 # Molecular Dynamics
 
 ## Overview

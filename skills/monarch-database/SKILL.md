@@ -6,12 +6,6 @@ metadata:
   skill-author: Kuan-lin Huang
 ---
 
-## When to use
-
-- Ranking candidate disease genes from a patient's HPO phenotype terms
-- Looking up HPO term names, definitions or disease-phenotype links
-- Finding mouse, zebrafish or other model organisms linked to a human disease
-
 # Monarch Initiative Database
 
 ## Overview

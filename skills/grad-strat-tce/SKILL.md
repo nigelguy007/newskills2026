@@ -13,12 +13,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Making a make-or-buy decision on a component or service
-- Weighing an alliance or joint venture against vertical integration
-- Designing safeguards for a supplier relationship with specific assets
-
 # Transaction Cost Economics (TCE)
 
 ## Overview

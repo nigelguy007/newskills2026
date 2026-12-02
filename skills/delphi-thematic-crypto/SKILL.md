@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Mapping a crypto sector and its leading projects
-- Reviewing token incentives and value capture
-- Judging whether a crypto narrative is early or late
-
 # Delphi Thematic Crypto
 
 Use this skill to apply Delphi Digital-style judgment.

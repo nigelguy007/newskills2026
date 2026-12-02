@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Bash
 license: MIT
 ---
 
-## When to use
-
-- Ingesting PDFs or text files into an embedding store for question answering
-- Adding source attribution to answers drawn from a document repository
-- Checking embedding counts and a test retrieval after an ingestion run
-
 # LangChain4j RAG Implementation Patterns
 
 ## Overview

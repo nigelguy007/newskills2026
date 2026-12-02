@@ -4,12 +4,6 @@ description: Maps a Go or TypeScript service's integration failure points (exter
 license: Apache-2.0
 ---
 
-## When to use
-
-- A service is heading to production and stuck-flow recovery paths are unknown
-- An incident retro needs to show which failure modes have no rescue path
-- A dev cycle ended and newly built flows need a recovery gap review
-
 # Operational Risk Review
 
 ## When to use

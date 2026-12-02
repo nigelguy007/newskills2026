@@ -17,12 +17,6 @@ dependencies:
 - pyyaml>=6.0
 ---
 
-## When to use
-
-- Optimizing an agent's prompts or skills against a benchmark score
-- Adding automated gating and rollback to an agent evaluation loop
-- Tracking agent changes in git across evolution cycles
-
 # Evolving AI Agents with A-Evolve
 
 ## Overview

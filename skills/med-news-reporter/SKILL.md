@@ -12,12 +12,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Interview transcripts, event notes, or data need to become a publishable article.
-- A draft must be checked for unsourced facts, balance, and attribution before publication.
-- A press release written in the subject's own voice belongs to pr-press-release.
-
 # News Reporter — Professional News Writing
 
 ## Overview

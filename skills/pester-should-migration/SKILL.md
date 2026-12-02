@@ -5,12 +5,6 @@ argument-hint: File, folder, or test suite to migrate
 license: MIT
 ---
 
-## When to use
-
-- Converting Should -Be to Should-Be in Pester 6
-- Rewriting Should -Not -Be calls in test files
-- Modernizing assertions in a .Tests.ps1 suite
-
 # Pester `Should -*` → `Should-*` Migration
 
 Convert classic Pester v5 assertions (`Should -Be`, space then parameter) to the

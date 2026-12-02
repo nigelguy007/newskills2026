@@ -4,12 +4,6 @@ description: Reverse-engineers live Azure resources into Terraform. Runs Azure C
 license: MIT
 ---
 
-## When to use
-
-- Generating Terraform from an existing Azure subscription or resource group
-- Mapping dependencies between discovered Azure resources before coding
-- Choosing Azure Verified Modules for resources to import
-
 # Import Infrastructure as Code (Azure -> Terraform with AVM)
 
 Convert existing Azure infrastructure into maintainable Terraform code using discovery data and Azure Verified Modules.

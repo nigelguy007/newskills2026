@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Setting buffer stock for a variable-demand SKU
-- Choosing service level targets by ABC class
-- Computing a reorder point that includes safety stock
-
 # Safety Stock Calculation
 
 ## Overview

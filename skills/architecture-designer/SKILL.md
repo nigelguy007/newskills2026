@@ -13,12 +13,6 @@ metadata:
   related-skills: fullstack-guardian, devops-engineer, secure-code-guardian, microservices-architect, code-reviewer
 ---
 
-## When to use
-
-- Choosing between a monolith and microservices for a new system
-- Writing a system design with a Mermaid component diagram
-- Evaluating database or messaging technology for scale and failure modes
-
 # Architecture Designer
 
 Senior software architect specializing in system design, design patterns, and architectural decision-making.

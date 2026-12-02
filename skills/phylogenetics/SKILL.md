@@ -6,12 +6,6 @@ metadata:
   skill-author: Kuan-lin Huang
 ---
 
-## When to use
-
-- Inferring evolutionary relationships among gene, protein or viral sequences
-- Estimating divergence dates from temporally sampled viral sequences
-- Choosing between accurate and fast alignment or tree methods for a dataset size
-
 # Phylogenetics
 
 ## Overview

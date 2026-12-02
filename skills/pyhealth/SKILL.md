@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Building a mortality or readmission prediction on MIMIC-IV data
-- Mapping ICD-10 diagnosis codes or NDC drug codes across coding systems
-- Evaluating a clinical model for calibration or fairness
-
 # PyHealth: Healthcare AI Toolkit
 
 ## Overview

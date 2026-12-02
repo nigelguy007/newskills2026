@@ -16,12 +16,6 @@ metadata:
   - animate-item
 ---
 
-## When to use
-
-- A Compose LazyColumn stutters while scrolling.
-- Items lose scroll or composition state after insert, remove or reorder.
-- Modifier.animateItem() animates nothing in a list.
-
 # Optimizing Lazy Layouts — Keys, contentType, and animateItem()
 
 Lazy layouts compose only what's visible, but two things still cost: re-composition of items that should have been reused (missing `key`), and per-item allocation that compounds with scroll velocity (missing `contentType`, modifier chains created inside `items { }`). Both have a one-line fix. This skill teaches Claude how to apply that fix correctly and to validate that item composables are themselves skippable. Prefetch tuning is a separate concern — see `../configuring-lazy-prefetch/SKILL.md`.

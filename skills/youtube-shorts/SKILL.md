@@ -7,12 +7,6 @@ acceptLicenseTerms: true
 license: MIT
 ---
 
-## When to use
-
-- Cutting a long recording into several vertical clips for YouTube Shorts
-- Producing TikTok or Reels clips from an existing video with platform defaults
-- Converting a list of video URLs into short clips in a batch
-
 # YouTube Shorts Generator
 
 **Long video → ranked vertical short clips, tuned for short-form social.**

@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Classifying or regressing from univariate or multivariate time series
-- Finding change points, motifs or anomalies in temporal data
-- Clustering or forecasting time-indexed observations
-
 # Aeon Time Series Machine Learning
 
 ## Overview

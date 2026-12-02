@@ -26,12 +26,6 @@ metadata:
   - Force Management MEDDICC
 ---
 
-## When to use
-
-- Starting a GTM project or onboarding an agent to a company
-- Generic outputs from other GTM skills are caused by missing company context
-- Recording ICP, competitors, pricing and channels in one document
-
 # GTM Context
 
 ## Overview

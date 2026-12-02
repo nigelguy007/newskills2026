@@ -6,12 +6,6 @@ category: ABM
 license: MIT
 ---
 
-## When to use
-
-- Deciding whether a cold LinkedIn audience is too tight or too broad
-- Choosing between job title and job function plus seniority targeting
-- Setting up retargeting pools or ABM company lists below the match minimum
-
 # LinkedIn Ads Audience Strategy - Guide
 
 Audience sizing, targeting approaches, exclusion strategy, retargeting setup, and ABM list targeting for B2B campaigns on LinkedIn.

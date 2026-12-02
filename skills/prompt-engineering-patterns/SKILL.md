@@ -4,12 +4,6 @@ description: 'Covers advanced prompt patterns for production LLM apps: few-shot 
 license: MIT
 ---
 
-## When to use
-
-- Enforcing structured JSON output with a Pydantic schema on an LLM call
-- Choosing few-shot examples by similarity or by diversity
-- Debugging a prompt that gives inconsistent answers across runs
-
 # Prompt Engineering Patterns
 
 Master advanced prompt engineering techniques to maximize LLM performance, reliability, and controllability.

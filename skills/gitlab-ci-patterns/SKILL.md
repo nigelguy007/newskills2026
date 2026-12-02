@@ -4,12 +4,6 @@ description: 'Provides GitLab CI/CD pipeline patterns: multi-stage .gitlab-ci.ym
 license: MIT
 ---
 
-## When to use
-
-- Writing a multi-stage .gitlab-ci.yml from scratch
-- Adding Docker build and push jobs to GitLab CI
-- Setting up per-environment Kubernetes deploys in GitLab
-
 # GitLab CI Patterns
 
 Comprehensive GitLab CI/CD pipeline patterns for automated testing, building, and deployment.

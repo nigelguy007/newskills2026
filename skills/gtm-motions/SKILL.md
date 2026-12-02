@@ -4,12 +4,6 @@ description: Scores seven go-to-market motions (inbound, outbound, paid digital,
 license: MIT
 ---
 
-## When to use
-
-- Choosing marketing channels for a product with a limited budget
-- Weighing inbound against outbound sales for the next quarter
-- Planning which motions to combine in a cross-channel campaign
-
 # GTM Motions
 
 ## Overview

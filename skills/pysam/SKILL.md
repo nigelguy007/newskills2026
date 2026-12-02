@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Fetching reads or computing depth over a region of a BAM or CRAM file
-- Iterating, filtering or writing VCF or BCF variant records
-- Extracting reference sequences from a FASTA file by coordinates
-
 # Pysam
 
 ## Overview

@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Scaling collaborative filtering to millions of users or items
-- Learning latent factors from ratings
-- Tuning rank and regularization against validation RMSE
-
 # Matrix Factorization
 
 ## Overview

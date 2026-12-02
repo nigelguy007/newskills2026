@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Signature verification keeps failing on Intercom deliveries
-- Registering a new webhook subscription in the Developer Hub
-- Routing conversation.admin.replied or ticket.created events
-
 # Intercom Webhooks
 
 ## When to Use This Skill

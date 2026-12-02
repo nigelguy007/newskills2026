@@ -4,12 +4,6 @@ description: 'Hardens Dockerfiles toward Docker Hub Health Score grade A: a non-
 license: Apache-2.0
 ---
 
-## When to use
-
-- Writing or auditing a Dockerfile for security
-- Preparing an image for Docker Hub publication
-- Raising a Docker Hub health score that is below grade A
-
 # Docker Security (Health Score Grade A)
 
 ## When to use

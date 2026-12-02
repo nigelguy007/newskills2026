@@ -4,12 +4,6 @@ description: 'Enforces a no-em-dash and no-en-dash rule for code, comments and d
 license: MIT
 ---
 
-## When to use
-
-- Writing or reviewing code comments that contain dash characters
-- Replacing em or en dashes in source files or config
-- Checking raw data files where a dash is part of the data and should stay
-
 # em dash
 
 The **em dash** (U+2014, `\u2014`; not the hyphen-minus `-`) is the longest

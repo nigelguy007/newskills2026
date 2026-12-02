@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Adding FAQ or product markup to a page for rich results
-- Fixing structured data errors reported in Search Console
-- Choosing the most specific Schema.org type for a page
-
 # Schema.org Structured Data
 
 ## Overview

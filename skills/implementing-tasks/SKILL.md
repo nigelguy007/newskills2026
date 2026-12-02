@@ -4,12 +4,6 @@ description: Drives one planned task (Task N.M.T) through test-first implementat
 license: Apache-2.0
 ---
 
-## When to use
-
-- Implementing a single task from an existing phased plan
-- Checking coverage, lint and license headers on a finished change
-- Verifying a task's delivery before it goes to code review
-
 # Code Implementation (Gate 0)
 
 ## When to use

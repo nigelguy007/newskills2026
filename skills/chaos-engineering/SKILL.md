@@ -26,12 +26,6 @@ compatible_tools:
 - gemini-cli
 ---
 
-## When to use
-
-- Calculating how many users an experiment would touch before running it
-- Reviewing an existing chaos plan for missing abort criteria
-- Writing a post-mortem after a game day
-
 # Chaos Engineering
 
 Design experiments that surface real weaknesses in production systems — without becoming outages. Most "chaos engineering" attempts skip steady-state measurement, define no abort criteria, and have no blast-radius bound. This skill enforces the discipline that makes chaos experiments safe and useful.

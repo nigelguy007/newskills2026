@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Fetching a UniProt FASTA sequence by accession number
-- Mapping protein IDs from UniProt to Ensembl, RefSeq or PDB
-- Querying reviewed Swiss-Prot entries over the UniProt REST API
-
 # UniProt Database
 
 ## Overview

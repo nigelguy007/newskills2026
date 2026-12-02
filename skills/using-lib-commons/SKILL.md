@@ -4,12 +4,6 @@ description: 'Guides Lerian''s Go library lib-commons v5 for its non-observabili
 license: Apache-2.0
 ---
 
-## When to use
-
-- Looking up the lib-commons package or constructor for a task
-- Setting up a new Go service on the lib-commons lifecycle
-- Finding hand-rolled circuit breakers or idempotency code to replace
-
 # ring:using-lib-commons
 
 > **Scope note (lib-observability v1.0.0):** The observability layer — `log`, `metrics`, `tracing`, `zap`, `assert`, `runtime` (panic recovery), `redaction`, and OTel attribute constants — **moved out of lib-commons into `github.com/LerianStudio/lib-observability`** as of v1.0.0. lib-commons v5 keeps deprecated shims for back-compat, but this skill is no longer the canonical reference for those packages. For observability work, dispatch [[using-lib-observability]] (top-level) or its dedicated sub-skills [[using-tracing]] / [[using-runtime]] / [[using-assert]]. This skill now focuses on lib-commons's non-observability surface: lifecycle (`commons.Launcher`), outbox repository (writer side lives in [[using-lib-streaming]]), circuit breakers, tenant management, idempotency, security/TLS, database connections, messaging (RabbitMQ command queues; events go through [[using-lib-streaming]]), HTTP toolkit.

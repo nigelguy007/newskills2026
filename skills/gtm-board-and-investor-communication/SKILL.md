@@ -7,12 +7,6 @@ metadata:
   source: https://github.com/beingsmit/technical-product-gtm
 ---
 
-## When to use
-
-- Preparing a board pre-read, deck or meeting agenda
-- Writing a monthly or quarterly investor update
-- Communicating a missed quarter or bad news to the board
-
 # Board and Investor Communication
 
 Structure board meetings, investor updates, and executive communication that builds trust and drives decisions — not slide decks that nobody reads.

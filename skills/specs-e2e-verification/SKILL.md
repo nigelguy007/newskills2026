@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Grep, Glob, TodoWrite, AskUserQuestion
 license: MIT
 ---
 
-## When to use
-
-- Checking a finished REST API against its spec in a running container
-- Producing an e2e report with evidence before closing a spec
-- Verifying a web feature with browser tests after cleanup
-
 # Specs E2E Verification
 
 ## Overview

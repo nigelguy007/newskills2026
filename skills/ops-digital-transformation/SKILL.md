@@ -16,12 +16,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Planning a DX roadmap or setting up a transformation office.
-- Deciding whether an ERP or core-system upgrade counts as transformation.
-- Sequencing data platform and AI rollout after a maturity assessment.
-
 # Digital Transformation Playbook
 
 ## Positioning

@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Looking up molecular weight and XLogP for a list of drug names
-- Finding compounds structurally similar to a SMILES string
-- Converting between CID, SMILES and InChI identifiers
-
 # PubChem Database
 
 ## Overview

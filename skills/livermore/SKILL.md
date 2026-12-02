@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Judging whether a breakout in a liquid stock or futures market is buyable
-- Setting stop, entry and add-on levels for an existing trend trade
-- Deciding whether to cut or hold a position that is not acting right
-
 # Livermore Breakout
 
 Use this skill to apply Jesse Livermore-style trend following: wait for a clear line of least resistance, enter only near pivotal points, add only after the market confirms, and cut losses quickly.

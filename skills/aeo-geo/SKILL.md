@@ -4,12 +4,6 @@ description: 'Strategy module for AI visibility: tests how a brand appears in Go
 license: MIT
 ---
 
-## When to use
-
-- Checking how AI platforms describe a brand for target queries
-- Fixing conflicting facts across Wikidata, Crunchbase and LinkedIn
-- Planning structured data and content for AI answer citation
-
 # AEO/GEO Intelligence
 
 ## When to Use This Skill

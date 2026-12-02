@@ -4,12 +4,6 @@ description: 'Explains CommunityToolkit.Mvvm IMessenger pub/sub: WeakReferenceMe
 license: MIT
 ---
 
-## When to use
-
-- Letting two ViewModels react to login or theme changes without a shared reference
-- Asking another ViewModel for a value with a request message
-- Debugging a recipient that is garbage collected or never registered
-
 # CommunityToolkit.Mvvm Messenger
 
 Pub/sub messaging for ViewModels (or any objects) without forcing a shared

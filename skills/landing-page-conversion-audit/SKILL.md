@@ -4,12 +4,6 @@ description: 'Audits a landing, sales, opt-in or checkout page for conversion le
 license: MIT
 ---
 
-## When to use
-
-- Paid traffic is running and cost per acquisition is above target
-- A checkout page has a high drop-off between add-to-cart and purchase
-- Before scaling ad spend on a page that has never been audited
-
 # Landing Page Conversion Audit
 
 Audit a live page (or a mockup) for the things that actually move conversion rate on paid traffic, and return a ranked fix list. Do not return a generic "add more social proof" list - every finding must name the element, the failure mode, and what to change it to.

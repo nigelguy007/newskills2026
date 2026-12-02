@@ -4,12 +4,6 @@ description: Shows how to move Python configuration into typed settings with pyd
 license: MIT
 ---
 
-## When to use
-
-- Replacing hard-coded URLs, hosts or keys with environment-driven settings
-- Validating required configuration at application startup
-- Setting up environment-specific settings for dev, staging and production
-
 # Python Configuration Management
 
 Externalize configuration from code using environment variables and typed settings. Well-managed configuration enables the same code to run in any environment without modification.

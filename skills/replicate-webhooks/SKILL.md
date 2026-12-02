@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Writing an Express route that receives Replicate prediction callbacks
-- Debugging a Replicate webhook signature mismatch
-- Handling starting, processing, succeeded and failed prediction events
-
 # Replicate Webhooks
 
 ## When to Use This Skill

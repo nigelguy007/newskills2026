@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Choosing which users to seed a viral campaign with a fixed budget
-- Comparing greedy seeding against top-degree picks
-- Estimating the reach of a proposed seed set
-
 # Influence Maximization
 
 ## Overview

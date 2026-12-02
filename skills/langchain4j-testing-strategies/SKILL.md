@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Writing deterministic unit tests for an AiServices interface with a mocked model
-- Running an integration test against a containerised model or vector database
-- Diagnosing flaky tests in LLM-backed Java code
-
 # LangChain4J Testing Strategies
 
 ## Overview

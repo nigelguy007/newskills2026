@@ -22,12 +22,6 @@ compatible_tools:
 - gemini-cli
 ---
 
-## When to use
-
-- Sales asks for a discount beyond account executive authority
-- A customer returns a redlined MSA that needs triage
-- A multi-year deal needs a margin breakdown before CFO sign-off
-
 # deal-desk
 
 Per-deal review and discount-approval routing. Scores deal margin + risk, routes discount approval to the right human, redlines T&Cs against commercial policy. **Never auto-approves.** Every output is a score plus a routing recommendation to a named human approver.

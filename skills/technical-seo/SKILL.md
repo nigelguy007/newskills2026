@@ -4,13 +4,6 @@ description: Technical SEO knowledge module covering Core Web Vitals, crawlabili
 license: MIT
 ---
 
-## When to use
-
-- Core Web Vitals scores (LCP, INP, CLS) are failing or slow
-- Robots.txt, sitemap, canonical or noindex problems are hurting indexing
-- Planning a domain, platform or HTTPS migration with a redirect map
-- Writing JSON-LD schema markup for product, article or FAQ pages
-
 # Technical SEO
 
 ## When to Use This Skill

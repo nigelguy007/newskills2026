@@ -4,12 +4,6 @@ description: Dispatches nine default reviewer subagents in parallel, plus up to 
 license: Apache-2.0
 ---
 
-## When to use
-
-- An epic's cumulative diff needs a full multi-reviewer pass before merging
-- A branch is about to merge to main and needs severity-ranked review findings
-- A backend change needs review by security, nil-safety, perf and tenancy reviewers
-
 # Code Review (Gate 8)
 
 ## When to use

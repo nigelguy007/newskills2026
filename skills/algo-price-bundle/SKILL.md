@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Deciding whether to sell two products as a bundle
-- Setting a bundle price below the sum of single prices
-- Checking whether a current bundle should be unbundled
-
 # Bundle Pricing Strategy
 
 ## Overview

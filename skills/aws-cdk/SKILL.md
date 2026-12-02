@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Grep, Glob
 license: MIT
 ---
 
-## When to use
-
-- Creating or refactoring a CDK TypeScript app with several stacks
-- Modeling serverless or VPC infrastructure in CDK
-- Reviewing a cdk diff before a deployment
-
 # AWS CDK TypeScript
 
 ## Overview

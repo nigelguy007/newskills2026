@@ -4,12 +4,6 @@ description: 'Designs relational schemas from requirements: entities and relatio
 license: MIT
 ---
 
-## When to use
-
-- Turning a feature description into tables and constraints
-- Adding row-level security for a multi-tenant app
-- Generating TypeScript or Pydantic types from a schema
-
 # Database Schema Designer
 
 **Tier:** POWERFUL  

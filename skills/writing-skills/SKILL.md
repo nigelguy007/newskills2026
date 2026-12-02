@@ -4,12 +4,6 @@ description: 'Guides writing or revising a Ring skill''s SKILL.md: frontmatter r
 license: Apache-2.0
 ---
 
-## When to use
-
-- Editing a discipline-enforcing skill that agents keep skipping
-- Checking frontmatter and description rules before publishing a skill
-- Setting a word budget for a bootstrap or workflow skill
-
 # Writing Skills
 
 ## When to use

@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Ranking pages by link authority from a crawl graph
-- Scoring citations in a directed reference network
-- Checking that PageRank values sum to one
-
 # PageRank Algorithm
 
 ## Overview

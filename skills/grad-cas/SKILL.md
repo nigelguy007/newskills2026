@@ -14,12 +14,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Explaining emergent patterns in a market, team or community that no one designed
-- Mapping agents, local rules and feedback loops before building an agent-based model
-- Judging whether top-down intervention in a system is likely to fail
-
 # Complex Adaptive Systems (CAS)
 
 ## Overview

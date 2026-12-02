@@ -4,12 +4,6 @@ description: 'Guides testing web apps with VoiceOver, NVDA, JAWS and TalkBack: t
 license: MIT
 ---
 
-## When to use
-
-- Checking headings, landmarks and form labels with NVDA and Firefox
-- Testing dynamic content announcements with VoiceOver and Safari
-- Building a per-release screen reader checklist
-
 # Screen Reader Testing
 
 Practical guide to testing web applications with screen readers for comprehensive accessibility validation.

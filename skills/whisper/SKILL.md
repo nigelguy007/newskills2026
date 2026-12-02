@@ -21,12 +21,6 @@ dependencies:
 - torch
 ---
 
-## When to use
-
-- Transcribing a podcast, meeting recording, or video to text
-- Translating non-English speech into English text
-- Choosing a Whisper model size for a speed versus VRAM tradeoff
-
 # Whisper - Robust Speech Recognition
 
 OpenAI's multilingual speech recognition model.

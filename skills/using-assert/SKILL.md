@@ -4,12 +4,6 @@ description: Guides use of lib-observability/assert, Lerian's Go runtime asserti
 license: Apache-2.0
 ---
 
-## When to use
-
-- Auditing a Go service for zero-panic policy violations
-- Replacing hand-written invariant checks with assert helpers
-- Deciding between panic, assert, and returning an error
-
 # ring:using-assert
 
 ## Moved from lib-commons

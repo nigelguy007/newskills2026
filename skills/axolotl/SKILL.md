@@ -28,13 +28,6 @@ dependencies:
 - deepspeed
 ---
 
-## When to use
-
-- Writing or editing an Axolotl YAML config for a fine-tuning run
-- Choosing LoRA, QLoRA, or full fine-tune settings for an LLM
-- Setting up DPO, KTO, ORPO, or GRPO preference training
-- Configuring FSDP or DeepSpeed for multi-GPU training
-
 # Axolotl Skill
 
 Comprehensive assistance with axolotl development, generated from official documentation.

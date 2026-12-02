@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Finding recruiting trials for a condition or intervention
-- Retrieving protocol details and eligibility criteria for an NCT ID
-- Exporting trial search results to CSV for analysis
-
 # ClinicalTrials.gov Database
 
 ## Overview

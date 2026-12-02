@@ -4,12 +4,6 @@ description: Sets up server-side conversion reporting to Facebook, TikTok, Googl
 license: MIT
 ---
 
-## When to use
-
-- Platform-reported purchases differ sharply from the order database
-- Passing fbclid or gclid through a cross-domain checkout
-- Verifying click ID coverage and event dedupe after a CAPI rollout
-
 # Server-Side Conversion Tracking
 
 Browser pixels lose a large and unpredictable share of conversions to iOS tracking prevention, ad blockers, cookie lifetime limits and cross-domain hops. Server-side reporting fixes the *reporting*, which is what the ad platform's bidding model learns from. This skill covers the model, the setup order and how to verify it.

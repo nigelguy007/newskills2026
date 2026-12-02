@@ -4,12 +4,6 @@ description: 'Implements Stripe payment flows in web or mobile apps: Checkout Se
 license: MIT
 ---
 
-## When to use
-
-- Adding Stripe Checkout to a web app for one-time or subscription payments
-- Handling payment_intent.succeeded and refund webhooks
-- Choosing between Checkout Sessions and Payment Intents
-
 # Stripe Integration
 
 Master Stripe payment processing integration for robust, PCI-compliant payment flows including checkout, subscriptions, webhooks, and refunds.

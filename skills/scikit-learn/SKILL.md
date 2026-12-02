@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Building a preprocessing pipeline for mixed numeric and categorical data
-- Choosing a classifier or regressor for a tabular dataset
-- Tuning hyperparameters with grid or random search
-
 # Scikit-learn
 
 ## Overview

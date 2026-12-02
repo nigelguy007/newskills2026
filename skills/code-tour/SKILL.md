@@ -4,12 +4,6 @@ description: 'Creates VS Code CodeTour .tour files in .tours/: persona-targeted 
 license: MIT
 ---
 
-## When to use
-
-- Writing an onboarding walkthrough for engineers joining a repository
-- Building a tour that guides a reviewer through a pull request
-- Explaining how a feature flows across files with verified line anchors
-
 # Code Tour
 
 Create **CodeTour** files — persona-targeted, step-by-step walkthroughs of a codebase that link directly to files and line numbers. CodeTour files live in `.tours/` and work with the [VS Code CodeTour extension](https://github.com/microsoft/codetour).

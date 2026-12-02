@@ -22,11 +22,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- A merchant already uses UniversalEC and needs an invoice flow
-- Migrating e-invoice issuance from ezPay to UniversalEC
-
 # UniversalEC (汎宇電商) E-Invoice Integration
 
 > **STATUS: SKELETON** — body pending.

@@ -7,12 +7,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Writing a CARE-format case report for journal submission
-- Drafting a SOAP note, H&P or discharge summary
-- Preparing a serious adverse event report with required fields
-
 # Clinical Report Writing
 
 ## Overview

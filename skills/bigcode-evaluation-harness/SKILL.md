@@ -21,12 +21,6 @@ dependencies:
 - datasets>=2.6.1
 ---
 
-## When to use
-
-- Scoring a code model on HumanEval or MBPP with pass@k
-- Checking multi-language code generation with MultiPL-E
-- Comparing a fine-tuned code model against its base model
-
 # BigCode Evaluation Harness - Code Model Benchmarking
 
 ## Quick Start

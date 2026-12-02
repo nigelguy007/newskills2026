@@ -19,12 +19,6 @@ dependencies:
 - transformers>=4.40.0
 ---
 
-## When to use
-
-- Running GRPO-style RL post-training on a very large mixture-of-experts model
-- Choosing between miles, slime and verl for RL training at scale
-- Configuring FP8 block scaling or Megatron and SGLang settings for a miles run
-
 # miles: Enterprise-Grade RL for Large-Scale Model Training
 
 miles is a high-performance, enterprise-ready RL framework optimized for large-scale model post-training. Built as a production fork of slime, it addresses critical challenges in MoE training stability, low-precision training, and train-inference alignment.

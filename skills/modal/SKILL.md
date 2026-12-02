@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Deploying an ML model behind a GPU-backed serverless API endpoint
-- Running a parallel batch job across many containers
-- Scheduling a recurring compute task such as nightly data processing
-
 # Modal
 
 ## Overview

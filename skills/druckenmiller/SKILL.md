@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Assessing a macro theme across rates, currencies, equities or commodities
-- Deciding whether to add size to a high-conviction winning position
-- Setting loss limits and exit triggers for a concentrated macro trade
-
 # Druckenmiller Macro
 
 Use this skill to apply Stanley Druckenmiller-style macro judgment: identify the dominant factor, align with liquidity and market confirmation, concentrate when the setup is exceptional, and cut losses quickly when wrong.

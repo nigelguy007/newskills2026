@@ -15,12 +15,6 @@ metadata:
   verified: true
 ---
 
-## When to use
-
-- Listing employees or departments from SuccessFactors in a unified HRIS call
-- Porting HRIS code from SuccessFactors to another connector by changing serviceId
-- Falling back to the Apideck Proxy for a SuccessFactors endpoint the unified API lacks
-
 # SAP SuccessFactors (via Apideck)
 
 Access SAP SuccessFactors through Apideck's **HRIS, ATS** unified API — one of 58 HRIS connectors that share the same method surface. Code you write here ports to BambooHR, Workday, Deel and 54 other HRIS connectors by changing a single `serviceId` string. Apideck handles auth, pagination, rate limiting, and retries so you don't write per-tenant SAP SuccessFactors plumbing.

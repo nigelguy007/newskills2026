@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Recommending the next product for a logged-out shopper
-- Predicting the next click from a short session
-- Evaluating next-item predictions with hit rate at 20
-
 # Session-Based Recommendation
 
 ## Overview

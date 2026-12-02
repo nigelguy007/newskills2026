@@ -21,11 +21,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Adapting a global Shopify theme to Traditional Chinese and NT$ pricing
-- Choosing a Taiwan payment or convenience-store shipping app for Shopify
-
 # Shopify for Taiwan
 
 > **STATUS: SKELETON** — body pending.

@@ -21,12 +21,6 @@ dependencies:
 - torchao>=0.5.0
 ---
 
-## When to use
-
-- Writing a TOML config for single-node Llama 3.1 8B pretraining
-- Choosing FSDP2, tensor, pipeline or context parallelism degrees for a GPU cluster
-- Enabling Float8, torch.compile or distributed checkpointing in a pretraining run
-
 # TorchTitan - PyTorch Native Distributed LLM Pretraining
 
 ## Quick start

@@ -22,12 +22,6 @@ dependencies:
 - boto3
 ---
 
-## When to use
-
-- Logging hyperparameters and metrics from a scikit-learn, PyTorch or Hugging Face run
-- Comparing runs in the MLflow UI or promoting a model version in the registry
-- Enabling mlflow.autolog in a training script instead of manual logging calls
-
 # MLflow: ML Lifecycle Management Platform
 
 ## When to Use This Skill

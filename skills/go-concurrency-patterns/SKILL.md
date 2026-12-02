@@ -4,12 +4,6 @@ description: 'Covers Go concurrency with goroutines, channels, sync primitives a
 license: MIT
 ---
 
-## When to use
-
-- Building a worker pool or fan-out pipeline in Go
-- Adding graceful shutdown to goroutines
-- Debugging a race condition in Go code
-
 # Go Concurrency Patterns
 
 Production patterns for Go concurrency including goroutines, channels, synchronization primitives, and context management.

@@ -22,12 +22,6 @@ dependencies:
 - langchain-anthropic
 ---
 
-## When to use
-
-- Building a question-answering pipeline over a document set
-- Creating a tool-calling agent that may switch between OpenAI and Anthropic models
-- Prototyping a chatbot with conversation memory in Python
-
 # LangChain - Build LLM Applications with Agents & RAG
 
 The most popular framework for building LLM-powered applications.

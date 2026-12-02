@@ -9,12 +9,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Combining weight, temperature and clinical scores into one severity score per animal
-- Predicting which animals are heading for a humane endpoint
-- Writing the severity section of a 3Rs or EU 2010/63/EU report
-
 # RELSA severity assessment and humane endpoint forecasting
 
 ## Overview

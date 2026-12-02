@@ -14,12 +14,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Diagnosing silo behavior between departments or merged teams
-- Designing a superordinate identity to reduce intergroup bias
-- Analyzing identity-driven conflict in a community or fan base
-
 # Social Identity Theory (SIT)
 
 ## Overview

@@ -4,12 +4,6 @@ description: 'Guides Python project layout and module design: src or flat layout
 license: MIT
 ---
 
-## When to use
-
-- Starting a new Python project and choosing its directory layout
-- Reorganizing a tangled package into focused modules
-- Defining the public interface of a library with __all__
-
 # Python Project Structure & Module Architecture
 
 Design well-organized Python projects with clear module boundaries, explicit public interfaces, and maintainable directory structures. Good organization makes code discoverable and changes predictable.

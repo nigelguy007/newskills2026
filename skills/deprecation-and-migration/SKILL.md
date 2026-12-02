@@ -4,12 +4,6 @@ description: 'Guides removing old systems, APIs or features: deciding whether to
 license: MIT
 ---
 
-## When to use
-
-- Replacing an old API, library or service with a new one
-- Deciding whether legacy code is worth maintaining
-- Planning incremental migration of consumers before removal
-
 # Deprecation and Migration
 
 ## Overview

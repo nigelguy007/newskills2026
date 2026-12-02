@@ -4,13 +4,6 @@ description: Generates .excalidraw JSON diagrams from a plain-language descripti
 license: MIT
 ---
 
-## When to use
-
-- Asked to draw a flowchart or process diagram
-- Wants a system architecture or data flow diagram
-- Requests a mind map or ER diagram as an Excalidraw file
-- Needs a sequence or class diagram from a description
-
 # Excalidraw Diagram Generator
 
 A skill for generating Excalidraw-format diagrams from natural language descriptions. This skill helps create visual representations of processes, systems, relationships, and ideas without manual drawing.

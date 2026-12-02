@@ -7,12 +7,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Drafting or revising a methods, results or discussion section
-- Formatting citations in APA, AMA or Vancouver style
-- Following CONSORT, STROBE or PRISMA reporting for a study
-
 # Scientific Writing
 
 ## Overview

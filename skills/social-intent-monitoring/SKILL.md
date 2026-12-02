@@ -25,12 +25,6 @@ metadata:
   - ColdIQ Signal Taxonomy — Trigger-Based Selling
 ---
 
-## When to use
-
-- Setting up keyword or competitor-mention monitoring for outbound sales
-- Deciding which public posts count as a qualified outreach trigger
-- Routing signal alerts into enrichment and sequencing workflows
-
 # Social Intent Monitoring
 
 ## Overview

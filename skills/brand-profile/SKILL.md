@@ -5,12 +5,6 @@ version: 1.1.0
 license: MIT
 ---
 
-## When to use
-
-- Starting social media work for a new business or client
-- A profile exists but is older than a quarter or the offer has changed
-- Another social skill needs brand context that is not loaded yet
-
 # Brand Profile
 
 This is the foundation skill. Every other social media skill reads the brand profile

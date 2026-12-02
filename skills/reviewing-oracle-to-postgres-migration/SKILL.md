@@ -4,11 +4,6 @@ description: Checks Oracle-to-PostgreSQL migration work against documented behav
 license: MIT
 ---
 
-## When to use
-
-- Oracle procedures, triggers or refcursor clients are about to be ported to PostgreSQL
-- Migrated code and integration tests need a check against known Oracle differences
-
 # Oracle-to-PostgreSQL Database Migration
 
 Surfaces migration risks and validates migration work against known Oracle/PostgreSQL behavioral differences documented in the `references/` folder.

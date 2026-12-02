@@ -14,12 +14,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Deciding whether a campaign should lead with evidence or with credible sources
-- Diagnosing why a well-argued message did not change attitudes
-- Predicting whether attitude change will last under counter-messaging
-
 # Elaboration Likelihood Model (ELM)
 
 ## Overview

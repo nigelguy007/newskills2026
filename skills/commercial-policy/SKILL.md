@@ -21,12 +21,6 @@ compatible_tools:
 - gemini-cli
 ---
 
-## When to use
-
-- Writing a company's first formal discount policy for account executives
-- Rebuilding a discount matrix after a margin floor change
-- Reducing precedent-driven exceptions by fixing the underlying bands
-
 # commercial-policy
 
 ## Purpose

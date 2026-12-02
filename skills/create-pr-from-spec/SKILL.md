@@ -5,12 +5,6 @@ allowed-tools: Read, Grep, Glob, Bash
 license: MIT
 ---
 
-## When to use
-
-- Turning a finished spec into a reviewable pull request
-- Filling a PR body from the repository's PR template
-- Opening a PR and assigning it to its author
-
 # Create Pull Request from Specification
 
 Create a GitHub Pull Request for a specification using the pull_request_template.md template located at `${workspaceFolder}/.github/pull_request_template.md`.

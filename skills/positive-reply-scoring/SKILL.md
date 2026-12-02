@@ -4,12 +4,6 @@ description: Pulls replies from a Smartlead campaign, classifies each one with C
 license: MIT
 ---
 
-## When to use
-
-- Checking whether a cold email campaign gets the right replies, not just any replies
-- Comparing two campaigns by positive reply rate per message sent
-- Spotting hostile or unsubscribe replies as a deliverability risk signal
-
 # Positive Reply Scoring
 
 **Reply rate tells you if people are paying attention. Positive reply rate tells you if they want what you're selling.** This skill computes the second.

@@ -4,12 +4,6 @@ description: Plans, structures and audits paid media across Google, Meta, Linked
 license: MIT
 ---
 
-## When to use
-
-- Auditing an existing Meta or Google Ads account.
-- Choosing a bid strategy such as target CPA or target ROAS.
-- Splitting a monthly paid media budget across channels.
-
 # Paid Advertising
 
 ## Recent platform API changes (as of July 2026)

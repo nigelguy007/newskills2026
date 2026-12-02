@@ -4,12 +4,6 @@ description: Combines vector similarity and keyword search into one retrieval pi
 license: MIT
 ---
 
-## When to use
-
-- Improving recall in a RAG system that misses exact product codes or names
-- Choosing a fusion method such as RRF or linear weighting
-- Adding a reranker on top of combined search results
-
 # Hybrid Search Implementation
 
 Patterns for combining vector similarity and keyword-based search.

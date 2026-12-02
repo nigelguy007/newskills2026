@@ -4,12 +4,6 @@ description: 'Cookbook for signed audit trails on Claude Code tool calls: Cedar 
 license: MIT
 ---
 
-## When to use
-
-- Explaining tamper-evident agent logs to an auditor or regulator
-- Writing a Cedar policy that allows read tools and blocks destructive shell commands
-- Planning receipt verification for a CI/CD pipeline
-
 # Signed Audit Trails for Claude Code Tool Calls
 
 Cookbook-style walkthrough for cryptographically signed receipts on every

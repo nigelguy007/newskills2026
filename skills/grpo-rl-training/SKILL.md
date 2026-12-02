@@ -23,12 +23,6 @@ dependencies:
 - torch
 ---
 
-## When to use
-
-- Teaching a model to output XML-tagged reasoning using rewards
-- Writing reward functions for math or code correctness with TRL
-- Choosing GRPO over SFT or DPO for a task with a clear reward
-
 # GRPO/RL Training with TRL
 
 Expert-level guidance for implementing Group Relative Policy Optimization (GRPO) using the Transformer Reinforcement Learning (TRL) library. This skill provides battle-tested patterns, critical insights, and production-ready workflows for fine-tuning language models with custom reward functions.

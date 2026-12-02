@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash
 license: MIT
 ---
 
-## When to use
-
-- Publishing an OrderCreated event only after the database commit
-- Setting up a Kafka consumer for inventory reservation events
-- Adding an outbox table so events survive a failed publish
-
 # Spring Boot Event-Driven Patterns
 
 ## Overview

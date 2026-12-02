@@ -5,12 +5,6 @@ license: Apache-2.0
 compatibility: Requires a Resemble AI API key (https://app.resemble.ai) set as RESEMBLE_API_KEY. All media must be accessible via public HTTPS URLs — local file paths are not supported except for text detection.
 ---
 
-## When to use
-
-- Checking a suspicious audio clip or video for synthetic manipulation
-- Tracing which AI platform produced a fake voice recording
-- Checking whether a piece of text was machine-written
-
 # Resemble Detect — Deepfake Detection & Media Safety
 
 Analyze audio, image, video, and text for synthetic manipulation, AI-generated content, watermarks, speaker identity, and media intelligence using the Resemble AI platform.

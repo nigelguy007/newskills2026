@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Bash
 license: MIT
 ---
 
-## When to use
-
-- Writing a Lambda function resource with event sources in a template
-- Adding layers or environment variables to an existing stack
-- Running the validate and deploy workflow for a Lambda stack
-
 # AWS CloudFormation Lambda Functions
 
 ## Overview

@@ -4,12 +4,6 @@ description: 'Guides a blameless post-mortem for a resolved production outage or
 license: MIT
 ---
 
-## When to use
-
-- Writing up an outage after service has been restored
-- Capturing learnings from a near-miss before context fades
-- Turning contributing factors into owned, dated action items
-
 # Incident Post-Mortem
 
 Guide a team through writing a structured, blameless post-mortem after a production incident. The output is a document that builds shared understanding, identifies root causes without blame, and produces concrete action items to prevent recurrence.

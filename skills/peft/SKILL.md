@@ -21,12 +21,6 @@ dependencies:
 - bitsandbytes>=0.43.0
 ---
 
-## When to use
-
-- LoRA or QLoRA fine-tuning of a 7B to 70B model
-- Limited GPU memory for fine-tuning
-- Serving several task adapters from one base model
-
 # PEFT (Parameter-Efficient Fine-Tuning)
 
 Fine-tune LLMs by training <1% of parameters using LoRA, QLoRA, and 25+ adapter methods.

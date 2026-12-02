@@ -15,12 +15,6 @@ metadata:
   - animation-jank
 ---
 
-## When to use
-
-- An animated value passed to Modifier.alpha or Modifier.offset recomposes the screen
-- A scroll position read in a composable body causes per-pixel recomposition
-- Passing a hot value across composables as a lambda provider
-
 # Deferring State Reads — Move Hot Reads from Composition to Draw
 
 Compose runs three phases per frame — **Composition → Layout → Draw**. A state read at phase N invalidates phase N and every phase below it. The single biggest perf win in any animation- or scroll-driven UI is moving a state read from Composition down to Layout or Draw via a lambda-based modifier. This skill teaches Claude how to spot the wrong-phase read and migrate it.

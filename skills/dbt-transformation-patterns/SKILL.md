@@ -4,12 +4,6 @@ description: 'Covers dbt analytics engineering: staging, intermediate and marts 
 license: MIT
 ---
 
-## When to use
-
-- Structuring a dbt project into staging, intermediate and marts folders
-- Adding not-null, unique and relationship tests to dbt models
-- Converting a slow table model into an incremental model
-
 # dbt Transformation Patterns
 
 Production-ready patterns for dbt (data build tool) including model organization, testing strategies, documentation, and incremental processing.

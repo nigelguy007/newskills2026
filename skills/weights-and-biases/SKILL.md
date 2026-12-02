@@ -20,12 +20,6 @@ dependencies:
 - wandb
 ---
 
-## When to use
-
-- Logging loss and accuracy metrics from a PyTorch training loop to W&B
-- Running a hyperparameter sweep and comparing runs in a dashboard
-- Versioning trained models and datasets in the W&B model registry
-
 # Weights & Biases: ML Experiment Tracking & MLOps
 
 ## When to Use This Skill

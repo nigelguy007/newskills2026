@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Loading or saving an .h5ad single-cell dataset
-- Concatenating several batches of cells into one AnnData object
-- Reading a very large matrix in backed mode to save memory
-
 # AnnData
 
 ## Overview

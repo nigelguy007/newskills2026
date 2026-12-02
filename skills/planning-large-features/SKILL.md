@@ -4,12 +4,6 @@ description: Runs the 8-gate Large Track pre-development workflow for features o
 license: Apache-2.0
 ---
 
-## When to use
-
-- A feature takes two or more days or adds services, data models or dependencies
-- Work needs a PRD, TRD, API contract and schema before any coding starts
-- Not for features under two days, which use the small-track workflow
-
 # Large Track Pre-Dev Workflow (8 Gates)
 
 ## When to use

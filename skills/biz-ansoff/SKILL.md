@@ -10,12 +10,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Choosing between selling more to current customers or entering a new market
-- Comparing the risk of a new product line against geographic expansion
-- Sequencing low-risk growth moves before diversification
-
 # Ansoff Matrix (Growth Strategy)
 
 ## Overview

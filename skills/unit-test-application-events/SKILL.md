@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Testing a Spring @EventListener method in isolation
-- Verifying a service publishes the right ApplicationEvent payload
-- Mocking ApplicationEventPublisher in a service unit test
-
 # Unit Testing Application Events
 
 ## Overview

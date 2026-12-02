@@ -15,12 +15,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- A critical position has no named successor.
-- Preparing an annual talent review with a 9-box grid.
-- Planning second-generation succession in a family business.
-
 # Strategic Talent Management Toolkit
 
 ## Positioning

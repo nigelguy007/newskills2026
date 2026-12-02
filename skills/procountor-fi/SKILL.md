@@ -17,12 +17,6 @@ metadata:
   sandboxAvailable: true
 ---
 
-## When to use
-
-- Reading or creating Procountor sales invoices or purchase bills through Apideck
-- Reconciling Procountor payments against ledger accounts
-- Porting Accounting API code from another connector over to Procountor
-
 # Procountor (via Apideck)
 
 Access Procountor through Apideck's **Accounting** unified API — one of 34 Accounting connectors that share the same method surface. Code you write here ports to Access Financials, Acumatica, banqUP and 30 other Accounting connectors by changing a single `serviceId` string. Apideck handles auth, pagination, rate limiting, and retries so you don't write per-tenant Procountor plumbing.

@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Tracing which suppliers gate an AI datacenter buildout
-- Checking dilution, ATM filings and balance sheet on a small-cap component maker
-- Judging whether a chokepoint claim is backed by filings or only by posts
-
 # Serenity Supply-Chain Chokepoints
 
 Use this skill to apply Serenity / `@aleabitoreddit` style research: reverse-map an AI, semiconductor, photonics, power, neocloud, or hardware theme into its upstream supply-chain bottlenecks, then look for obscure public companies whose importance is underpriced before institutions rotate in.

@@ -13,12 +13,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Explaining a pricing anomaly such as the disposition effect or post-earnings drift
-- Diagnosing decision biases in an investment committee or portfolio process
-- Judging whether an anomaly can be exploited given limits to arbitrage
-
 # Behavioral Finance
 
 ## Overview

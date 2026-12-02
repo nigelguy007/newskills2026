@@ -4,12 +4,6 @@ description: 'Refactors existing code surgically without changing behavior: extr
 license: MIT
 ---
 
-## When to use
-
-- Functions or classes have grown too large to change safely
-- Duplicated logic appears in several places and should be shared
-- Gradual cleanup is preferred over a rewrite
-
 # Refactor
 
 ## Overview

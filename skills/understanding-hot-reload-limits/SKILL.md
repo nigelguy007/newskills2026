@@ -15,12 +15,6 @@ metadata:
   - developer-experience
 ---
 
-## When to use
-
-- Asking why a Compose HotSwan edit triggered a full rebuild
-- Reviewing a refactor that changes a signature or constructor
-- Planning edit order so a hot-reload session stays on the fast path
-
 # Understanding Hot Reload Limits: stay inside the fast path
 
 Android Runtime (ART) enforces strict rules for class redefinition: a redefined class must have an identical schema (fields, method signatures, interfaces) as the previous version. Only method bodies are mutable at runtime. HotSwan automatically detects schema changes and falls back to a full incremental build, so failures are not silent. Knowing the boundary in advance is what keeps an iteration loop sub-second instead of multi-second.

@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Adding Swagger UI to a Spring Boot 3 REST service
-- Documenting a paged list endpoint with @ParameterObject
-- Declaring a bearer JWT security scheme in the OpenAPI spec
-
 # Spring Boot OpenAPI Documentation with SpringDoc
 
 ## Overview

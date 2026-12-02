@@ -18,12 +18,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Diagnosing low morale or resignations on a team.
-- Explaining why a raise or bonus had no effect on motivation.
-- Analyzing culture change or cross-cultural friction in a case.
-
 # Organizational Behavior Diagnostic Toolkit
 
 ## Positioning

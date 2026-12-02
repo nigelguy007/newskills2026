@@ -4,12 +4,6 @@ description: Plans and performs React upgrades, class-to-hooks migration, adopti
 license: MIT
 ---
 
-## When to use
-
-- Migrating class components to functional components with hooks
-- Upgrading an older React app through versions 17 and 18
-- Adopting Suspense or transitions in an existing app
-
 # React Modernization
 
 Master React version upgrades, class to hooks migration, concurrent features adoption, and codemods for automated transformation.

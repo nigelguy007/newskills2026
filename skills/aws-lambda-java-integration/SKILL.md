@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Choosing between Micronaut and a plain Java handler
-- Reducing Java cold-start latency
-- Wiring an API Gateway or ALB event to a Java function
-
 # AWS Lambda Java Integration
 
 Patterns for creating high-performance AWS Lambda functions in Java with optimized cold starts.

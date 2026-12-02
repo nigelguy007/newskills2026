@@ -4,12 +4,6 @@ description: Runs a Python script on terraform show -json output for AzureRM res
 license: MIT
 ---
 
-## When to use
-
-- A terraform plan shows every Application Gateway listener as changed
-- Filtering order-only Set diffs out of a CI plan review
-- Confirming that a single added NSG rule is the only real change
-
 # Terraform AzureRM Set Diff Analyzer
 
 A skill to identify "false-positive diffs" in Terraform plans caused by AzureRM Provider's Set-type attributes and distinguish them from actual changes.

@@ -4,12 +4,6 @@ description: Outlines end-to-end MLOps pipelines from data ingestion and validat
 license: MIT
 ---
 
-## When to use
-
-- Designing the stages and dependencies of a new train-and-deploy pipeline
-- Adding a pre-deployment validation checklist and rollback path for models
-- Choosing canary or blue-green rollout for a served model
-
 # ML Pipeline Workflow
 
 Complete end-to-end MLOps pipeline orchestration from data preparation through model deployment.

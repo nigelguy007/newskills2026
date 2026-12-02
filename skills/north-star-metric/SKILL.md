@@ -4,12 +4,6 @@ description: Defines a North Star Metric and 3-5 input metrics for a product. It
 license: MIT
 ---
 
-## When to use
-
-- Choosing one customer-centric metric to anchor a product team's goals
-- Picking 3-5 leading input metrics that drive the north star
-- Checking whether a candidate metric is actionable and predicts revenue growth
-
 # North Star Metric
 
 Identify a North Star Metric and 3-5 Input Metrics that form a metrics constellation. Classifies the business game being played and validates against criteria for an effective North Star. Use when defining key metrics, setting up a metrics framework, or choosing what to measure.

@@ -4,13 +4,6 @@ description: 'Drafts jurisdiction-aware business documents in Markdown: freelanc
 license: MIT
 ---
 
-## When to use
-
-- Starting a fixed-price or hourly freelance engagement and needing a contract fast
-- A client asks for a proposal with pricing and a timeline
-- Sharing confidential material and needing a mutual NDA first
-- Drafting an EU or DACH project that needs GDPR data clauses
-
 # Contract & Proposal Writer
 
 **Tier:** POWERFUL  

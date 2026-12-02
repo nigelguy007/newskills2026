@@ -4,12 +4,6 @@ description: 'Guides reusable UI component design in React, Vue, and Svelte: com
 license: MIT
 ---
 
-## When to use
-
-- Designing a shared button, select, or card API for a design system
-- Refactoring a legacy component into compound components or slots
-- Choosing a styling approach such as Tailwind, CSS Modules, or Emotion
-
 # Web Component Design
 
 Build reusable, maintainable UI components using modern frameworks with clean composition patterns and styling approaches.

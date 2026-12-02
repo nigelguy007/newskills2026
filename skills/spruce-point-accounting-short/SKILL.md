@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Reconciling reported earnings to operating cash flow
-- Stress-testing non-GAAP add-backs and capitalized costs
-- Reviewing acquisition contribution versus organic growth
-
 # Spruce Point Accounting Short
 
 Use this skill to apply Spruce Point Capital-style judgment.

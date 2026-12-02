@@ -7,12 +7,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Explaining an unexpected experimental or data result with competing mechanisms
-- Writing testable predictions and a design for a planned experiment
-- Drafting the hypothesis section of a research proposal
-
 # Scientific Hypothesis Generation
 
 ## Overview

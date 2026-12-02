@@ -25,13 +25,6 @@ compatible_tools:
 - gemini-cli
 ---
 
-## When to use
-
-- Writing a controller that reconciles a custom resource
-- Validating a CRD for status subresource, scope, and printer columns
-- Linting a Go reconcile function for blocking calls and missing requeues
-- Scoring an operator against OperatorHub capability levels 1 to 5
-
 # Kubernetes Operator
 
 Build operators that reconcile correctly. Most operator bugs are not Kubernetes bugs — they are reconcile-loop bugs: missing finalizers, blocking calls, no requeue on transient errors, status drift, RBAC over-grants. This skill catches them deterministically before they reach a cluster.

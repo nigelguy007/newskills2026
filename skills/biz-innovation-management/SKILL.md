@@ -16,12 +16,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Planning a second growth curve alongside a stable core business
-- Redesigning a Stage-Gate review process for R&D projects
-- Deciding whether to build, partner, acquire or invest in a startup
-
 # Corporate Innovation Management Playbook
 
 ## Positioning

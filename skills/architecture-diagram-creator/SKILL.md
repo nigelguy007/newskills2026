@@ -4,12 +4,6 @@ description: Builds a standalone HTML architecture overview with business contex
 license: Apache-2.0
 ---
 
-## When to use
-
-- Producing a shareable HTML overview of a data pipeline
-- Drawing an SVG data flow from sources to outputs
-- Summarizing project architecture for stakeholders who will not read code
-
 # Architecture Diagram Creator
 
 Create comprehensive HTML architecture diagrams with data flows, business context, and system architecture.

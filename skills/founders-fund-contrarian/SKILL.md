@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Testing whether a startup holds a non-consensus insight
-- Reviewing a hard-tech company's ability to execute
-- Deciding whether a zero-to-one product is too crowded
-
 # Founders Fund Contrarian
 
 Use this skill to apply Founders Fund-style judgment.

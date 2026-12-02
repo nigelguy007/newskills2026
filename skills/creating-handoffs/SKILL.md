@@ -4,12 +4,6 @@ description: Creates a session handoff document that captures completed work, de
 license: Apache-2.0
 ---
 
-## When to use
-
-- Ending a session and wanting to preserve context for later
-- The context window is getting large and a fresh start would help
-- Handing work to another person or another AI session
-
 # Session Handoff Skill
 
 ## When to use

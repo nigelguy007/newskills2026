@@ -4,13 +4,6 @@ description: 'Provides FastAPI project layouts: folders for API routes, core con
 license: MIT
 ---
 
-## When to use
-
-- Starting a new FastAPI application from scratch
-- Asking how to lay out folders for a FastAPI backend
-- Setting up pytest fixtures for an async FastAPI app
-- Adding dependency injection to an existing API
-
 # FastAPI Project Templates
 
 Production-ready FastAPI project structures with async patterns, dependency injection, middleware, and best practices for building high-performance APIs.

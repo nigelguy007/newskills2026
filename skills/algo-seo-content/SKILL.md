@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Building a content brief for a target keyword
-- Mapping search intent before writing an article
-- Auditing on-page elements such as title and H2 structure
-
 # Content SEO Strategy
 
 ## Overview

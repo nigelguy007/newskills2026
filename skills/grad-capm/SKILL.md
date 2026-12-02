@@ -13,12 +13,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Estimating the cost of equity for a valuation or WACC calculation
-- Judging whether an asset's expected return compensates for its beta
-- Checking a fund's or stock's alpha against the Security Market Line
-
 # Capital Asset Pricing Model (CAPM)
 
 ## Overview

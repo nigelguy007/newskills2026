@@ -4,12 +4,6 @@ description: 'Guides building RAG systems: choosing a vector database such as Pi
 license: MIT
 ---
 
-## When to use
-
-- Choosing between Pinecone, Weaviate, Qdrant, Chroma or pgvector
-- Adding hybrid search or a reranker to an existing retriever
-- Wiring a LangGraph retrieve-and-generate flow
-
 # RAG Implementation
 
 Master Retrieval-Augmented Generation (RAG) to build LLM applications that provide accurate, grounded responses using external knowledge sources.

@@ -7,12 +7,6 @@ metadata:
   source: https://github.com/beingsmit/technical-product-gtm
 ---
 
-## When to use
-
-- Meetings in a scaling company produce status updates but few decisions
-- Setting weekly, monthly and quarterly leadership rhythms
-- Designing a weekly metric report that catches problems early
-
 # Operating Cadence
 
 The meeting structure that worked at 30 people collapses at 100. What worked at 100 collapses at 300. The failure mode is always the same: too many people in too many meetings making too few decisions.

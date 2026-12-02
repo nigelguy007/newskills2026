@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Estimating the sales impact of a 10 percent price increase
-- Checking whether demand is elastic at the current price
-- Projecting revenue change from a proposed price
-
 # Price Elasticity of Demand
 
 ## Overview

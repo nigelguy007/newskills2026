@@ -4,12 +4,6 @@ description: Pulls Bigdata.com (RavenPack) structured financials, prices, analys
 license: MIT
 ---
 
-## When to use
-
-- Building a pipeline that needs per-chunk sentiment or entity spans, which the Bigdata MCP search does not return
-- Pulling forward analyst estimates, earnings calendar or surprise data for a ticker
-- Running a company screener or universe pull through the Bigdata REST API
-
 # Bigdata.com SDK + REST Toolkit
 
 Get the structured substrate the Bigdata.com MCP server doesn't hand over. The

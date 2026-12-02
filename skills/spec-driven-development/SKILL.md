@@ -4,12 +4,6 @@ description: 'Writes a structured specification before any code: objective, comm
 license: MIT
 ---
 
-## When to use
-
-- Starting a new feature where requirements exist only as an idea
-- Writing a spec before a change that touches several modules
-- Listing assumptions for a human to confirm before coding
-
 # Spec-Driven Development
 
 ## Overview

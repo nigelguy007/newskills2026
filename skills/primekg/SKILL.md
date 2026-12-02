@@ -7,12 +7,6 @@ metadata:
   skill-author: K-Dense Inc. (PrimeKG original from Harvard MIMS)
 ---
 
-## When to use
-
-- Finding genes, drugs or phenotypes associated with a disease
-- Looking for drug repurposing candidates through graph paths
-- Requires the local PrimeKG kg.csv file to be downloaded first
-
 # PrimeKG Knowledge Graph Skill
 
 ## Overview

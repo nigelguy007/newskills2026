@@ -14,12 +14,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Writing items for a multi-item scale from a theoretical construct
-- Checking reliability and validity after a pilot test
-- Planning procedural or statistical remedies for common method bias
-
 # 問卷設計 (Survey Design)
 
 ## Overview

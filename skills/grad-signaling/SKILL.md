@@ -13,12 +13,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Judging whether a dividend or buyback conveys real private information
-- Evaluating IPO underpricing as a quality signal
-- Checking if a signal is too cheap for low-quality issuers to mimic
-
 # Signaling Theory
 
 ## Overview

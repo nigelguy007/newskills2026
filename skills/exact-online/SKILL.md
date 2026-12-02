@@ -17,13 +17,6 @@ metadata:
   sandboxAvailable: true
 ---
 
-## When to use
-
-- Create or list invoices in Exact Online through Apideck
-- Reconcile payments or bill payments in Exact Online
-- Port an accounting integration between Apideck connectors
-- Check Exact Online rate limits or token expiry
-
 # Exact Online (via Apideck)
 
 Access Exact Online through Apideck's **Accounting** unified API — one of 34 Accounting connectors that share the same method surface. Code you write here ports to Access Financials, Acumatica, banqUP and 30 other Accounting connectors by changing a single `serviceId` string. Apideck handles auth, pagination, rate limiting, and retries so you don't write per-tenant Exact Online plumbing.

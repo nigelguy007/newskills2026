@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Downloading a predicted 3D model for a protein with a known UniProt ID
-- Checking pLDDT or PAE to judge whether a predicted region is reliable
-- Bulk-fetching proteome predictions from the AlphaFold dataset
-
 # AlphaFold Database
 
 ## Overview

@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Setting up an Express or FastAPI endpoint for HubSpot webhooks
-- Debugging X-HubSpot-Signature-v3 verification failures
-- Moving HubSpot webhook verification from signature v1 or v2 to v3
-
 # HubSpot Webhooks
 
 ## When to Use This Skill

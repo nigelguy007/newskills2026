@@ -10,12 +10,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Escaping a price war by redesigning what the offer includes
-- Mapping which industry factors to eliminate, reduce, raise or create
-- Testing whether a proposed value curve is truly different from rivals
-
 # Blue Ocean Strategy
 
 ## Overview

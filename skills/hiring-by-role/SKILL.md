@@ -37,12 +37,6 @@ metadata:
   - Stacey Nordwall (Culture Amp / Pyn) — Structured onboarding handoff from hire to ramp
 ---
 
-## When to use
-
-- Writing interview questions or a scorecard for a specific role
-- Designing a work sample for an engineering, sales or CS candidate
-- Evaluating candidates systematically against role criteria
-
 # Hiring by Role
 
 ## Overview

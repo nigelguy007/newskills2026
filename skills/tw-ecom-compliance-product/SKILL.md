@@ -19,11 +19,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Listing a health food or cosmetic product on a Taiwan storefront
-- Reviewing listing copy for advertising restrictions before publishing
-
 # Product-Category Regulation
 
 > **STATUS: SKELETON** — body pending.

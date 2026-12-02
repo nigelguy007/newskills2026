@@ -20,11 +20,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Preparing listings and vouchers for a Shopee Taiwan campaign
-- Setting up Shopee Ads and reviewing their ROI
-
 # Shopee Taiwan Operations
 
 > **STATUS: SKELETON** — body pending.

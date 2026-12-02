@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Adding a vector store to a Spring Boot or Java RAG application
-- Creating a Qdrant collection and upserting embeddings from Java code
-- Running filtered similarity search with the Qdrant Java client
-
 # Qdrant Vector Database Integration
 
 ## Overview

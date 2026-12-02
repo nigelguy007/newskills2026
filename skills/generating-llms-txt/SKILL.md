@@ -4,12 +4,6 @@ description: Generates or audits a repository's llms.txt per the llmstxt.org spe
 license: Apache-2.0
 ---
 
-## When to use
-
-- Creating an llms.txt file for a repository
-- Auditing an existing llms.txt for spec compliance and dead links
-- Writing a CLAUDE.md or AGENTS.md when neither exists
-
 # LLMs.txt & AI Documentation Generator
 
 ## When to use

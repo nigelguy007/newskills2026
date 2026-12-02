@@ -4,12 +4,6 @@ description: 'Guides migration from AngularJS 1.x to Angular: hybrid ngUpgrade b
 license: MIT
 ---
 
-## When to use
-
-- Bootstrapping a hybrid AngularJS and Angular app with UpgradeModule
-- Converting an AngularJS controller and service into an Angular component
-- Choosing between big-bang, incremental and vertical-slice migration
-
 # Angular Migration
 
 Master AngularJS to Angular migration, including hybrid apps, component conversion, dependency injection changes, and routing migration.

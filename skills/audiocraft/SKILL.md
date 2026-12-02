@@ -16,12 +16,6 @@ dependencies:
 - transformers>=4.30.0
 ---
 
-## When to use
-
-- Producing a short instrumental clip from a text description
-- Generating ambient or environmental sound effects
-- Conditioning music generation on a reference melody
-
 # AudioCraft: Audio Generation
 
 Comprehensive guide to using Meta's AudioCraft for text-to-music and text-to-audio generation with MusicGen, AudioGen, and EnCodec.

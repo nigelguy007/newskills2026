@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Looking up which traits a given rs ID is associated with
-- Finding GWAS associations for a gene or disease
-- Retrieving study metadata or summary statistics by GCST ID
-
 # GWAS Catalog Database
 
 ## Overview

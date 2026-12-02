@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Building a multi-panel figure with subplots or GridSpec
-- Exporting a figure at 300 dpi for a paper or report
-- Customizing legends, ticks or axis labels in a Python plot
-
 # Matplotlib
 
 ## Overview

@@ -4,12 +4,6 @@ description: 'Wires lib-streaming event emission into a Go service through a gat
 license: Apache-2.0
 ---
 
-## When to use
-
-- A Go service has a validated instrumentation-map.json ready to wire
-- Adding streaming.NewBuilder and Emit calls to handlers
-- Not for non-Go services or repos that lack the map file
-
 # Streaming Instrumentation (lib-streaming)
 
 ## When to use

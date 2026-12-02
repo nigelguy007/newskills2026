@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Setting up a FusionAuth webhook endpoint in Express or FastAPI
-- Debugging FusionAuth signature verification failures
-- Handling user registration, login or delete events
-
 # FusionAuth Webhooks
 
 ## When to Use This Skill

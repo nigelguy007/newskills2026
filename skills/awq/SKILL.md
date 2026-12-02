@@ -20,12 +20,6 @@ dependencies:
 - torch>=2.0.0
 ---
 
-## When to use
-
-- A 7B to 70B model must fit in limited GPU memory
-- Faster 4-bit inference for vLLM serving is the goal
-- Choosing between AWQ, GPTQ and bitsandbytes
-
 # AWQ (Activation-aware Weight Quantization)
 
 4-bit quantization that preserves salient weights based on activation patterns, achieving 3x speedup with minimal accuracy loss.

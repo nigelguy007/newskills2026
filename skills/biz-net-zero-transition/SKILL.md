@@ -19,12 +19,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Starting a first Scope 1 and 2 greenhouse gas inventory
-- Responding to a supplier decarbonization questionnaire from a large customer
-- Estimating the financial impact of the Taiwan carbon fee
-
 # Net-Zero Transition Playbook
 
 ## Positioning

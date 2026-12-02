@@ -13,12 +13,6 @@ metadata:
   related-skills: fastapi-expert, devops-engineer
 ---
 
-## When to use
-
-- Adding complete type annotations and getting mypy --strict to pass
-- Writing async I/O code with asyncio or task groups
-- Writing a pytest suite with fixtures, parametrization and mocks
-
 # Python Pro
 
 Modern Python 3.11+ specialist focused on type-safe, async-first, production-ready code.

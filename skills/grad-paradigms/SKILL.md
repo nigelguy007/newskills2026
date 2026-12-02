@@ -13,12 +13,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Judging whether a field is in normal science, crisis or revolution
-- Explaining why two schools of thought in a discipline cannot agree
-- Tracing anomalies and ad hoc patches that signal a paradigm under strain
-
 # Paradigm Theory (Kuhn)
 
 ## Overview

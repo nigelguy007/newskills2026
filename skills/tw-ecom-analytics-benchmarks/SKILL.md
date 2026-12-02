@@ -21,11 +21,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- A merchant asks whether their CVR, ROAS or AOV is good for the vertical
-- Sizing revenue or ad-spend projections for a Taiwan business case
-
 # Taiwan E-Commerce Benchmarks
 
 > **STATUS: SKELETON** — body pending.

@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Debugging X-Gitlab-Token verification failures
-- Handling merge request or pipeline webhook events
-- Writing an Express or FastAPI handler for GitLab
-
 # GitLab Webhooks
 
 ## When to Use This Skill

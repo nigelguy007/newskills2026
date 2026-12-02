@@ -4,12 +4,6 @@ description: 'Designs marketing automation programs: lifecycle stages, lead scor
 license: MIT
 ---
 
-## When to use
-
-- Setting MQL and SQL thresholds together with the sales team
-- Planning which workflows a marketing platform should run
-- Deciding whether to migrate between two marketing automation platforms
-
 # Marketing Automation
 
 ## When to Use This Skill

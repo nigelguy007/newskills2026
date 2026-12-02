@@ -15,12 +15,6 @@ dependencies:
 - autogpt-platform>=0.4.0
 ---
 
-## When to use
-
-- Building a no-code or visual workflow agent with triggers
-- Setting up the AutoGPT platform with Docker
-- Creating a custom agent with the Forge toolkit
-
 # AutoGPT - Autonomous AI Agent Platform
 
 Comprehensive platform for building, deploying, and managing continuous AI agents through a visual interface or development toolkit.

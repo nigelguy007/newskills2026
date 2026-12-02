@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Receiving Twitch EventSub notifications for stream.online or channel.follow
-- Answering the webhook_callback_verification challenge from Twitch
-- The Twitch-Eventsub-Message-Signature check fails on incoming events
-
 # Twitch Webhooks
 
 Twitch delivers events through **EventSub** over the webhook transport. Twitch

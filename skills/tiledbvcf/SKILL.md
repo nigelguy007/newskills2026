@@ -6,12 +6,6 @@ metadata:
   skill-author: Jeremy Leipzig
 ---
 
-## When to use
-
-- Ingesting single-sample VCF files into a queryable variant store
-- Querying genotypes for a set of samples in specific chromosome regions
-- Adding new samples to an existing cohort dataset without re-merging
-
 # TileDB-VCF
 
 ## Overview

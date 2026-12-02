@@ -13,12 +13,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Testing whether a trading rule or chart pattern can earn abnormal returns
-- Deciding whether active management adds value over a passive index
-- Checking whether public news is already reflected in prices
-
 # Efficient Market Hypothesis (EMH)
 
 ## Overview

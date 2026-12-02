@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Deconstructing how a news outlet or company frames a controversy
-- Comparing equivalency and emphasis frames built from the same facts
-- Planning the frame for a policy or product announcement
-
 # Framing Theory
 
 ## Overview

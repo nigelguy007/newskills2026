@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Creating a product CRUD with 201 on POST and 204 on DELETE
-- Adding pagination to an existing list endpoint
-- Separating JPA entities from domain records in a feature package
-
 # Spring Boot CRUD Patterns
 
 ## Overview

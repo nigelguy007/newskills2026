@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Retrieving a KEGG pathway entry or pathway map
-- Mapping human genes to KEGG pathways
-- Converting identifiers or searching KEGG by keyword
-
 # KEGG Database
 
 ## Overview

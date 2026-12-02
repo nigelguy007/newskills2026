@@ -14,12 +14,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Capturing expertise from senior staff before they leave
-- Diagnosing why a wiki or database fails to transfer know-how
-- Designing apprenticeship or socialization routines for tacit skills
-
 # Knowledge-Based View (KBV)
 
 ## Overview

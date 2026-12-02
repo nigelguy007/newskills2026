@@ -6,12 +6,6 @@ metadata:
   skill-author: Kuan-lin Huang
 ---
 
-## When to use
-
-- Checking how often a gene is mutated or amplified in a given cancer type
-- Testing whether mutations in two genes co-occur or are mutually exclusive
-- Comparing alteration frequencies across cancer studies
-
 # cBioPortal Database
 
 ## Overview

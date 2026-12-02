@@ -4,12 +4,6 @@ description: Writes an explicit, versioned dependency manifest (dependencies.md 
 license: Apache-2.0
 ---
 
-## When to use
-
-- A validated schema is ready and exact library and infrastructure versions must be chosen
-- Checking licenses and known CVEs for a planned dependency list
-- Writing a compatibility matrix and cost table for a large feature's planning gate
-
 # Dependency Map — Explicit Technology Choices
 
 ## When to use

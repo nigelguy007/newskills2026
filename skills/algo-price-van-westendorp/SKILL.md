@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Setting an initial price for a new product or SaaS plan
-- Reading a price sensitivity survey with four questions
-- Checking that intersection points fall in the expected order
-
 # Van Westendorp Price Sensitivity Meter
 
 ## Overview

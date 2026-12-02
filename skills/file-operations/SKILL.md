@@ -4,12 +4,6 @@ description: Reports file metadata and content statistics such as byte size, mod
 license: Apache-2.0
 ---
 
-## When to use
-
-- User asks for size, timestamps, or line counts of files
-- Comparing sizes or statistics across a set of source files
-- Finding the largest files in a project directory
-
 # File Operations
 
 Analyze files and retrieve metadata using Claude's native tools without modifying files.

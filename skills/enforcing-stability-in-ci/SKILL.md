@@ -17,12 +17,6 @@ metadata:
   - github-actions
 ---
 
-## When to use
-
-- Adding a stability check to a Compose Android app's CI pipeline
-- Committing a .stability baseline after a strong-skipping migration
-- Catching an unstable shared data class before it causes jank
-
 # Enforcing Stability in CI — make stability regressions fail the build
 
 Stability is a property that silently regresses. A new `var` in a shared data class can disable skipping across dozens of screens, and nothing in the build output complains. Treat stability like binary compatibility: commit a baseline, diff it on every PR, fail the build when the diff goes the wrong way. This skill sets that gate up using the `skydoves/compose-stability-analyzer` Gradle plugin and points to `j-roskopf/ComposeGuard` for non-Android multiplatform projects.

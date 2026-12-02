@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Setting up an endpoint to receive Upollo risk-flag deliveries
-- Debugging Upollo-Signature verification that returns false
-- Mapping CHALLENGE, DENY, or PERMIT actions to login or signup flows
-
 # Upollo Webhooks
 
 ## When to Use This Skill

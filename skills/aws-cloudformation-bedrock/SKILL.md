@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Bash
 license: MIT
 ---
 
-## When to use
-
-- Deploying a Bedrock agent or RAG knowledge base through IaC
-- Adding content moderation guardrails to a model
-- Managing Bedrock prompts or flows as templates
-
 # AWS CloudFormation Amazon Bedrock
 
 ## Overview

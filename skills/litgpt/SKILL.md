@@ -23,12 +23,6 @@ dependencies:
 - transformers
 ---
 
-## When to use
-
-- Fine-tuning an open model with LoRA on a custom instruction dataset
-- Studying readable single-file implementations of LLM architectures
-- Downloading and loading a pretrained checkpoint with LitGPT
-
 # LitGPT - Clean LLM Implementations
 
 ## Quick start

@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Assessing whether an insurer's float supports compounding book value
-- Judging a contrarian or special-situation investment through a Watsa lens
-- Requests for float-driven capital allocation with explicit downside limits
-
 # Watsa Insurance Float Value
 
 Use this skill to apply Prem Watsa-style judgment.

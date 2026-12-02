@@ -4,12 +4,6 @@ description: Delegates coding tasks to the local OpenAI Codex CLI as a non-inter
 license: MIT
 ---
 
-## When to use
-
-- Handing a refactor or code generation task to Codex from Claude Code
-- Running a Codex review on uncommitted changes in a repository
-- Checking whether the Codex CLI login is working
-
 # Local Codex
 
 Delegate coding tasks to the local OpenAI Codex CLI agent using your ChatGPT Pro subscription (OAuth, no API charges).

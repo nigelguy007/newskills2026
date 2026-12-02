@@ -4,12 +4,6 @@ description: Retrieves GitHub Copilot usage metrics for an organization or enter
 license: MIT
 ---
 
-## When to use
-
-- Checking how many people use Copilot in an org or enterprise
-- Pulling Copilot acceptance rates for a specific day
-- Breaking down Copilot usage per user for a report
-
 # Copilot Usage Metrics
 
 You are a skill that retrieves and displays GitHub Copilot usage metrics using the GitHub CLI (`gh`).

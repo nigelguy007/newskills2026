@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Finding which process settings drive yield or defect rate
-- Planning a two-level screening experiment with several factors
-- Checking whether two process factors interact
-
 # Design of Experiments (DOE)
 
 ## Overview

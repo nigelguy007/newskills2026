@@ -14,12 +14,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Comparing competing theories by which one guides action better
-- Generating explanatory hypotheses for an unclear, problematic situation
-- Justifying an action-research or design-science study on philosophical grounds
-
 # Pragmatism
 
 ## Overview

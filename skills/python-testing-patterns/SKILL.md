@@ -4,12 +4,6 @@ description: 'Covers Python testing with pytest: AAA-structured tests, fixtures,
 license: MIT
 ---
 
-## When to use
-
-- Writing unit or integration tests for a Python module or API
-- Mocking external services or databases in pytest
-- Setting up a test directory layout and shared conftest fixtures
-
 # Python Testing Patterns
 
 Comprehensive guide to implementing robust testing strategies in Python using pytest, fixtures, mocking, parameterization, and test-driven development practices.

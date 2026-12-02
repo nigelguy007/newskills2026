@@ -22,12 +22,6 @@ dependencies:
 - accelerate
 ---
 
-## When to use
-
-- Choosing a ZeRO stage to fit a large model in GPU memory
-- Setting up pipeline parallelism across several GPUs
-- Enabling BF16 or FP8 mixed precision in a training run
-
 # Deepspeed Skill
 
 Comprehensive assistance with deepspeed development, generated from official documentation.

@@ -4,12 +4,6 @@ description: 'Defines an approval loop for per-lead personalization: one sample,
 license: MIT
 ---
 
-## When to use
-
-- Custom situation or value lines for 50 or more leads
-- Approval loop before running a full lead list
-- Parallel Claude Code Task subagents for personalization
-
 # Personalization Sub-Agent Pattern
 
 Cold email personalization at scale requires per-lead generation. Claude Code's Task tool lets you fan out to many sub-agents in parallel, each personalizing a slice of the lead list. This skill defines the reusable approval-loop pattern.

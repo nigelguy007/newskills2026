@@ -13,12 +13,6 @@ tags:
 dependencies: []
 ---
 
-## When to use
-
-- Generating research ideas that are not incremental extensions of prior work
-- Preparing for a research retreat or ideation session
-- Finding structural connections between two fields
-
 # Creative Thinking for Research
 
 Eight empirically grounded frameworks from cognitive science, applied to computer science and AI research. Unlike ad-hoc brainstorming, each framework here is backed by decades of creativity research — from Koestler's bisociation to Kauffman's adjacent possible. They target distinct cognitive operations: combining, reformulating, analogizing, constraining, inverting, abstracting, exploring boundaries, and holding contradictions.

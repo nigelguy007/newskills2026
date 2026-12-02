@@ -4,12 +4,6 @@ description: Guides DevOps setup with bundled generators for GitHub Actions or C
 license: MIT
 ---
 
-## When to use
-
-- Scaffolding a CI/CD pipeline with build, test and deploy stages
-- Writing Terraform modules for a containerized service on a cloud provider
-- Planning a blue-green or rollback deployment with monitoring
-
 # Senior Devops
 
 Complete toolkit for senior devops with modern tools and best practices.

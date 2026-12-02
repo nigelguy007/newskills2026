@@ -12,12 +12,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Designing a course in which learners build knowledge through authentic tasks
-- Planning scaffolding that fades from modeling to independent work
-- Evaluating whether an existing learning environment follows constructivist principles
-
 # Constructivism
 
 ## Overview

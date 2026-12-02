@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Opening CSV, HDF5, Arrow, or Parquet files larger than RAM
-- Computing fast aggregations or plots on very large tables
-- Converting large tabular files between formats
-
 # Vaex
 
 ## Overview

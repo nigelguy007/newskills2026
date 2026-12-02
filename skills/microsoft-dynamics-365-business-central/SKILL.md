@@ -14,12 +14,6 @@ metadata:
   verified: true
 ---
 
-## When to use
-
-- Listing or creating sales invoices and purchase bills in Business Central via Apideck
-- Reconciling customer or vendor payments against Business Central ledger entries
-- Moving an Accounting integration from Business Central to another Apideck connector
-
 # Microsoft Dynamics 365 Business Central (via Apideck)
 
 Access Microsoft Dynamics 365 Business Central through Apideck's **Accounting** unified API — one of 34 Accounting connectors that share the same method surface. Code you write here ports to Access Financials, Acumatica, banqUP and 30 other Accounting connectors by changing a single `serviceId` string. Apideck handles auth, pagination, rate limiting, and retries so you don't write per-tenant Microsoft Dynamics 365 Business Central plumbing.

@@ -39,11 +39,6 @@ metadata:
   - Ben Murray (The SaaS CFO) — EBITDA and SaaS P&L
 ---
 
-## When to use
-
-- A founder must decide between raising venture capital and staying bootstrapped
-- A SaaS valuation or ARR multiple needs estimating for an exit discussion
-
 # SaaS Outcomes
 
 ## Overview

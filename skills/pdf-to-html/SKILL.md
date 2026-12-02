@@ -4,12 +4,6 @@ description: Converts a PDF into one self-contained HTML file with base64-inline
 license: MIT
 ---
 
-## When to use
-
-- Reading a PDF as a web page on a phone
-- Converting a PDF report into one HTML file
-- Translating a PDF while keeping its charts and tables
-
 # PDF to HTML
 
 Turn a PDF into a single, self-contained, readable HTML file — images, tables,

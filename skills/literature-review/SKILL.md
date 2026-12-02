@@ -7,12 +7,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Writing the literature review section of a paper or thesis
-- Running a systematic search across several academic databases
-- Producing a cited research synthesis in a named citation style
-
 # Literature Review
 
 ## Overview

@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Setting up a WeChat Pay APIv3 notification endpoint
-- Debugging Wechatpay-Signature verification or platform certificate rotation
-- Handling payment success or refund-closed events from WeChat Pay
-
 # WeChat Pay Webhooks
 
 ## When to Use This Skill

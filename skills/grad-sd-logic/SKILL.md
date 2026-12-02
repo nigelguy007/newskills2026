@@ -13,12 +13,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Rewriting a value proposition around outcomes rather than product features
-- Mapping actors and resource flows in a service ecosystem
-- Diagnosing goods-dominant thinking in a product-centric firm
-
 # Service-Dominant Logic (S-D Logic)
 
 ## Overview

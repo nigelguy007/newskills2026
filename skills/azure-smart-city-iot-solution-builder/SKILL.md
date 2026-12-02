@@ -4,12 +4,6 @@ description: Plans an end-to-end Azure IoT or Smart City solution covering devic
 license: MIT
 ---
 
-## When to use
-
-- Scoping an IoT platform for traffic, lighting, parking, or waste sensors
-- Choosing between IoT Hub, Event Hubs, Event Grid, and IoT Edge
-- Writing a phased pilot-to-city-scale rollout plan with KPIs
-
 # Azure Smart City IoT Solution Builder
 
 Use this skill to rebuild and standardize a complete workflow for Azure IoT and Smart City solutions.

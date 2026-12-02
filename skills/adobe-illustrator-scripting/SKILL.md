@@ -4,12 +4,6 @@ description: 'Writes, debugs and optimizes ExtendScript (.jsx) automation for Ad
 license: MIT
 ---
 
-## When to use
-
-- Creating or fixing ExtendScript for Illustrator documents
-- Batch-processing .ai files or exporting PDF, SVG, PNG or EPS
-- Generating artwork from data with Illustrator DOM objects
-
 # Adobe Illustrator Scripting
 
 Expert guidance for automating Adobe Illustrator through ExtendScript (JavaScript/JSX). This skill covers the Illustrator scripting object model, all major API objects, code patterns, and best practices for writing production-quality `.jsx` scripts.

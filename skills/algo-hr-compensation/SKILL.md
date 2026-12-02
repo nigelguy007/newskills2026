@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Checking whether engineer salaries are competitive with market P50
-- Designing or updating salary bands
-- Screening for unexplained pay gaps across demographic groups
-
 # Compensation Benchmarking
 
 ## Overview

@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Extracting heart rate variability from raw ECG or PPG recordings
-- Decomposing electrodermal activity into tonic and phasic components
-- Computing EEG frequency band power or microstate segmentation
-
 # NeuroKit2
 
 ## Overview

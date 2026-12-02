@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Bash
 license: MIT
 ---
 
-## When to use
-
-- Setting up a CI/CD pipeline that ships containers to ECS
-- Replacing long-lived AWS keys with OIDC in GitHub Actions
-- Adding a multi-environment or blue/green deploy workflow
-
 # AWS CloudFormation Task ECS Deploy with GitHub Actions
 
 Comprehensive skill for deploying ECS containers using GitHub Actions CI/CD pipelines with CloudFormation infrastructure management.

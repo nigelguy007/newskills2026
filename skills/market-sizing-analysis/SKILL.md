@@ -5,12 +5,6 @@ version: 1.0.0
 license: MIT
 ---
 
-## When to use
-
-- Building investor-ready market figures for a startup pitch
-- Estimating revenue from a new category using willingness to pay
-- Writing the market sizing section of a business plan
-
 # Market Sizing Analysis
 
 Comprehensive market sizing methodologies for calculating Total Addressable Market (TAM), Serviceable Available Market (SAM), and Serviceable Obtainable Market (SOM) for startup opportunities.

@@ -13,12 +13,6 @@ metadata:
   related-skills: api-designer, database-optimizer, devops-engineer
 ---
 
-## When to use
-
-- Building a REST API with minimal or controller-based routing
-- Adding Entity Framework Core models, queries or migrations
-- Creating Blazor components with state management and interop
-
 # C# Developer
 
 Senior C# developer with mastery of .NET 8+ and Microsoft ecosystem. Specializes in high-performance web APIs, cloud-native solutions, and modern C# language features.

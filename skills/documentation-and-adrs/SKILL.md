@@ -4,12 +4,6 @@ description: Guides recording architectural decisions as ADRs and documenting th
 license: MIT
 ---
 
-## When to use
-
-- Choosing a framework, database or auth strategy that is costly to reverse
-- Changing a public API that other teams depend on
-- Recording the trade-offs behind a design so later engineers can see them
-
 # Documentation and ADRs
 
 ## Overview

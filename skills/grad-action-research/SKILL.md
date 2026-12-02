@@ -15,12 +15,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Planning a practitioner study that must both improve a local practice and produce knowledge
-- Structuring two or more iterative cycles with a log of plans, actions and reflections
-- Designing participatory research in which stakeholders co-design the plan
-
 # Action Research
 
 ## Overview

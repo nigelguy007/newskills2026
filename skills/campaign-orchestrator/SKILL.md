@@ -4,12 +4,6 @@ description: Produces campaign briefs, budget splits (70/20/10, efficiency-ranke
 license: MIT
 ---
 
-## When to use
-
-- Splitting a fixed budget across channels with a stated allocation model
-- Defining UTM parameter names and governance for a new campaign
-- Running a post-mortem on a finished campaign to capture learnings
-
 # Campaign Orchestrator
 
 ## When to Use This Skill

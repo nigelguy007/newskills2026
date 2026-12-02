@@ -4,12 +4,6 @@ description: Uses the Chrome DevTools MCP server to inspect the live DOM, read c
 license: MIT
 ---
 
-## When to use
-
-- Reproducing a layout or styling bug in a running page
-- Reading console errors or failed network calls during debugging
-- Requires the chrome-devtools MCP server to be configured
-
 # Browser Testing with DevTools
 
 ## Overview

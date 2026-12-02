@@ -4,12 +4,6 @@ description: Turns a natural-language project specification into a runnable star
 license: MIT
 ---
 
-## When to use
-
-- Generating a runnable starter from a one-page product spec
-- Bootstrapping a FastAPI or Next.js project from a feature list
-- Reviewing a proposed file tree before code is generated
-
 # Spec to Repo
 
 Turn a natural-language project specification into a complete, runnable starter repository. Not a template filler — a spec interpreter that generates real, working code for any stack.

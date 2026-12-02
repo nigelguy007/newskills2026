@@ -4,12 +4,6 @@ description: 'Extracts what the user actually wants through one-question-at-a-ti
 license: MIT
 ---
 
-## When to use
-
-- A request like 'build me a dashboard' lacks who it is for or why now
-- Two valid goals conflict, such as speed versus flexibility
-- Before any plan, spec, or code exists for the task
-
 # Interview Me
 
 ## Overview

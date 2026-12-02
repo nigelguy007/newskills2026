@@ -6,12 +6,6 @@ allowed-tools: Bash(*), Read, Grep, Glob, Edit, Write, mcp__codex__codex, WebSea
 license: MIT
 ---
 
-## When to use
-
-- Before submitting a manuscript to confirm every bibliography entry is real
-- A reviewer suspects a citation does not support the claim it is attached to
-- The bib file is frozen and fixes must be proposed as sentence rewrites
-
 # Citation Audit
 
 > 🔒 **Do not wrap this skill in `/loop`, `/schedule`, or `CronCreate`.** It is

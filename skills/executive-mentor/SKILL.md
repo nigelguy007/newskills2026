@@ -12,13 +12,6 @@ metadata:
   frameworks: pre-mortem, board-prep, hard-call, stress-test, postmortem
 ---
 
-## When to use
-
-- Asked to find holes in a plan before a board meeting
-- Preparing for hard investor or board questions
-- Working through a decision that keeps getting avoided
-- Running an honest postmortem after a missed quarter or lost deal
-
 # Executive Mentor
 
 Not another advisor. An adversarial thinking partner — finds the holes before your competitors, board, or customers do.

@@ -4,12 +4,6 @@ description: Generates an internal Ops update guide from the git diff between tw
 license: Apache-2.0
 ---
 
-## When to use
-
-- Preparing an Ops-facing migration or rollout guide for a release
-- Documenting rollback safety for schema or config changes
-- Writing release notes in English, pt-br or both
-
 # Release Guide — Ops Update Guide Generator
 
 ## When to use

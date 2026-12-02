@@ -8,12 +8,6 @@ license: MIT
 
 ## When to use
 
-- Writing a Remotion composition with timed sequences and spring animations
-- Adding TikTok-style captions or importing an SRT file into a video
-- Debugging a Remotion timing or render issue
-
-## When to use
-
 Use this skills whenever you are dealing with Remotion code to obtain the domain-specific knowledge.
 
 ## How to use

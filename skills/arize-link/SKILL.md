@@ -7,12 +7,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Sharing a specific trace or span with a teammate
-- Linking an evaluator version or dataset from exported data
-- Fixing a link that shows no data because the time window is wrong
-
 # Arize Link
 
 Generate deep links to the Arize UI for traces, spans, sessions, datasets, labeling queues, evaluators, and annotation configs.

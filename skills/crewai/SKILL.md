@@ -20,12 +20,6 @@ dependencies:
 - crewai-tools>=1.2.0
 ---
 
-## When to use
-
-- Building a team of specialized agents that hand work to each other
-- Creating a sequential or hierarchical multi-agent workflow
-- Scaffolding a CrewAI project with the crewai create command
-
 # CrewAI - Multi-Agent Orchestration Framework
 
 Build teams of autonomous AI agents that collaborate to solve complex tasks.

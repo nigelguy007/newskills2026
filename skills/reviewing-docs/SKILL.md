@@ -4,11 +4,6 @@ description: Reviews draft end-user or product documentation across voice and to
 license: Apache-2.0
 ---
 
-## When to use
-
-- A draft guide or API doc needs a pre-publication quality check
-- An existing docs set must be audited for style-guide compliance
-
 # Documentation Review Process
 
 ## When to use

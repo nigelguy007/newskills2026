@@ -23,12 +23,6 @@ metadata:
   - Aaron Ross — Predictable Revenue
 ---
 
-## When to use
-
-- Setting up auto-responders for interested or not-interested cold email replies
-- Defining response-time SLAs and handoff rules for positive replies
-- Writing objection responses for email replies, not live calls
-
 # Reply Handling
 
 ## Overview

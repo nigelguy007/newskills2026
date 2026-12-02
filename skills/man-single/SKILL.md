@@ -4,12 +4,6 @@ description: Generated man-page reference card for the curl command only, listin
 license: MIT
 ---
 
-## When to use
-
-- Looking up the curl -s silent option
-- Finding a basic curl command to fetch a page
-- Checking single-page man build output during testing
-
 # Golden_Man_Single Man Pages Skill
 
 Use when testing the man golden build

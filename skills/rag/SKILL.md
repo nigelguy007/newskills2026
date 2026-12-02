@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Bash
 license: MIT
 ---
 
-## When to use
-
-- Building Q&A over proprietary documents or an internal knowledge base
-- Ingesting files into a vector store with retries on embedding failures
-- Grounding chatbot answers in retrieved passages
-
 # RAG Implementation
 
 Build Retrieval-Augmented Generation systems that extend AI capabilities with external knowledge sources.

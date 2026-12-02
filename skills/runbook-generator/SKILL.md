@@ -4,11 +4,6 @@ description: Generates operational runbook skeletons from a service name, with s
 license: MIT
 ---
 
-## When to use
-
-- A service is launching and has no deployment or rollback runbook
-- On-call procedures need standardizing across several teams
-
 # Runbook Generator
 
 **Tier:** POWERFUL  

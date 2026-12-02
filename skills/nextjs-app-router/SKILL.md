@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash
 license: MIT
 ---
 
-## When to use
-
-- Scaffolding a Next.js 16 App Router project or adding layout and page files
-- Deciding where 'use client' belongs or writing a form Server Action
-- Configuring caching with 'use cache', cacheLife or cacheTag
-
 # Next.js App Router (Next.js 16+)
 
 Build modern React applications using Next.js 16+ with App Router architecture.

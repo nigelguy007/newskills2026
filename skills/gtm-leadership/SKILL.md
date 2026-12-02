@@ -49,12 +49,6 @@ metadata:
   - Laurie Ruettimann — layoff and workforce crisis humanity
 ---
 
-## When to use
-
-- Preparing a performance, PIP or termination conversation with a sales rep
-- Evaluating a VP Sales or CRO candidate
-- Approving a comp plan or drafting a holding statement for an incident
-
 **Crisis leadership disclaimer:** GTM/founder crisis playbooks in this skill are **not legal advice**. Security breach notifications, regulatory inquiries, and liability language → counsel + `deal-desk/references/legal-gtm-playbook.md` (Pattern 29) before external statements.
 
 # GTM Leadership

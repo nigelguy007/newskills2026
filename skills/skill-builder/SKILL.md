@@ -4,13 +4,6 @@ description: Builds AI skills from documentation sites, GitHub repos, PDFs, vide
 license: MIT
 ---
 
-## When to use
-
-- Converting a documentation URL or GitHub repo into a reusable skill
-- Turning a PDF, video transcript, or notebook into skill content
-- Exporting a skill to Weaviate, Chroma, FAISS, or Qdrant
-- Setting up the Skill Seekers MCP server or CLI when its tools are missing
-
 # Skill Builder
 
 This skill uses the Skill Seekers MCP server, which provides 40 tools for converting knowledge sources into AI-ready skills. If the MCP tools are not available, use the CLI fallback at the bottom of this file instead — do not stop.

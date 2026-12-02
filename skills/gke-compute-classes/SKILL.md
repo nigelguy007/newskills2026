@@ -6,12 +6,6 @@ metadata:
 license: Apache-2.0
 ---
 
-## When to use
-
-- Pods stay Pending with a ComputeClass or GPU request
-- Adding Spot VMs with an on-demand fallback
-- Targeting a specific GPU or TPU machine family
-
 <!-- disableFinding(LINE_OVER_80) -->
 
 # GKE ComputeClasses

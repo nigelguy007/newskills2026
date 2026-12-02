@@ -12,12 +12,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- A study abstract on teaching outcomes needs a news piece that reports its effect size.
-- A Ministry of Education policy or curriculum reform needs coverage with stakeholders and costs.
-- A campus incident involving students must be deidentified before publication.
-
 # Education News Reporting
 
 > **This skill specializes med-news-reporter for the education beat.** Read med-news-reporter first for the general 6-step workflow (type selection, material audit, fact-check, balance, ethics, literacy). This file adds **education-beat-specific discipline** on top: research evidence auditing, demographic integrity, effect-size verification, and education-law red lines (Taiwan's Protection of Children and Youths Welfare and Rights Act (兒少法), teacher privacy, curriculum interpretation).

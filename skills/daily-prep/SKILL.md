@@ -4,12 +4,6 @@ description: 'Prepares a next-day briefing from Outlook calendar data pulled thr
 license: MIT
 ---
 
-## When to use
-
-- Preparing for tomorrow's meetings at the end of the day
-- Checking a specific future date for conflicts and day-fit issues
-- Planning learning and deep-work blocks around meetings
-
 # Daily Prep
 
 Generate a structured prep file for the next working day with meeting details, prep bullets, linked tasks, and productivity recommendations.

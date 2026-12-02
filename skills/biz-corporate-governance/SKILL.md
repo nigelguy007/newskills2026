@@ -17,12 +17,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Designing board structure and committee duties before a listing
-- Reviewing why independent directors or audit committees fail to challenge management
-- Writing a governance section after a fraud or related-party dispute
-
 # Corporate Governance Playbook
 
 ## Positioning

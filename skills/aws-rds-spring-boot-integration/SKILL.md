@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Connecting a Spring Boot service to an Aurora or RDS database
-- Tuning connection pools and SSL for RDS
-- Moving database credentials out of config into Secrets Manager
-
 # AWS RDS Spring Boot Integration
 
 ## Overview

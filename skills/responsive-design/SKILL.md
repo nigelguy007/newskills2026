@@ -4,11 +4,6 @@ description: Guides responsive layouts with container queries, fluid typography 
 license: MIT
 ---
 
-## When to use
-
-- Making a component adapt to its container width instead of the viewport
-- Fixing horizontal overflow or tiny touch targets on mobile
-
 # Responsive Design
 
 Master modern responsive design techniques to create interfaces that adapt seamlessly across all screen sizes and device contexts.

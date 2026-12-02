@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Glob, Grep, Bash
 license: MIT
 ---
 
-## When to use
-
-- Styling a component with Tailwind utility classes
-- Making a grid or flex layout responsive across breakpoints
-- Adding dark mode or accessible focus styles to markup
-
 # Tailwind CSS Development Patterns
 
 Expert guide for building modern, responsive user interfaces with Tailwind CSS utility-first framework. Covers v4.1+ features including CSS-first configuration, custom utilities, and enhanced developer experience.

@@ -4,12 +4,6 @@ description: Converts .docx Word documents to Markdown with a bundled Python scr
 license: MIT
 ---
 
-## When to use
-
-- Summarizing or reviewing a shared Word document
-- Pulling clauses or data out of a .docx contract or proposal
-- Batch converting a folder of Word files to Markdown
-
 # Convert Word to Markdown
 
 ## When to use this skill

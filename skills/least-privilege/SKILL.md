@@ -6,12 +6,6 @@ runx:
 license: MIT
 ---
 
-## When to use
-
-- Reviewing a skill's authority before publishing or promoting it
-- After an incident, checking which scopes can be removed without breaking behaviour
-- Preparing a scope-by-scope evidence trail for a reviewer
-
 # Least Privilege Auditor
 
 Turn granted authority plus attributable observed usage into a bounded

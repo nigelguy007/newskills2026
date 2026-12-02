@@ -4,13 +4,6 @@ description: Checks factual claims in a document, such as model specs, version n
 license: MIT
 ---
 
-## When to use
-
-- Asked to 'fact-check this document' or verify claims
-- Checking AI model context windows or pricing in a doc
-- Updating outdated version numbers or statistics
-- Validating a section's claims before publishing
-
 # Fact Checker
 
 Verify factual claims in documents and propose corrections backed by authoritative sources.

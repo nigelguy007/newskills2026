@@ -21,12 +21,6 @@ dependencies:
 - transformer-engine
 ---
 
-## When to use
-
-- A model above 1B parameters needs multi-GPU training with combined parallelism strategies.
-- Tensor, pipeline, and data parallel sizes need choosing for a given GPU count.
-- Small models on one GPU are better served by a simpler training setup.
-
 # Megatron-Core - Large-Scale LLM Training
 
 ## Quick start

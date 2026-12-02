@@ -13,12 +13,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Finding complementors whose products increase the value of the focal firm's product
-- Deciding where to partner with and where to compete against the same company
-- Setting information boundaries with a partner that is also a rival
-
 # Co-opetition: The Value Net (Brandenburger & Nalebuff, 1996)
 
 ## Overview

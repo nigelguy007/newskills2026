@@ -21,12 +21,6 @@ dependencies:
 - docker
 ---
 
-## When to use
-
-- Scoring a self-hosted vLLM model on a standard academic benchmark suite
-- Running containerized, reproducible evaluations across a Slurm cluster
-- Choosing which benchmark tasks to add to an evaluation config
-
 # NeMo Evaluator SDK - Enterprise LLM Benchmarking
 
 ## Quick Start

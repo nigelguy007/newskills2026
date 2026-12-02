@@ -14,12 +14,6 @@ dependencies:
 - torch>=2.0.0
 ---
 
-## When to use
-
-- Locating which activations causally drive a model's output with activation patching
-- Inspecting attention patterns or residual streams in a transformer
-- Reverse-engineering a circuit such as induction heads
-
 # TransformerLens: Mechanistic Interpretability for Transformers
 
 TransformerLens is the de facto standard library for mechanistic interpretability research on GPT-style language models. Created by Neel Nanda and maintained by Bryce Meyer, it provides clean interfaces to inspect and manipulate model internals via HookPoints on every activation.

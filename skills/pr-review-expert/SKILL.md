@@ -4,12 +4,6 @@ description: Reviews pull requests and diffs for blast radius, security issues, 
 license: MIT
 ---
 
-## When to use
-
-- Reviewing a PR over 200 lines or one that touches shared code or schema
-- Checking an auth, payments or PII change for security issues
-- Assessing whether a diff breaks an API contract or migration
-
 # PR Review Expert
 
 **Tier:** POWERFUL

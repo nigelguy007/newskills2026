@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Ranking candidate drug targets for a disease using association evidence.
-- Checking tractability or safety liabilities for a gene.
-- Finding approved or clinical-stage drugs linked to a target or disease.
-
 # Open Targets Database
 
 ## Overview

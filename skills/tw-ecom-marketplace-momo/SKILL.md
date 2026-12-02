@@ -20,11 +20,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Onboarding a product line to momo through buyer negotiation
-- Planning participation in a momo campaign or price-match event
-
 # momo Shopping (momo購物網) Operations
 
 > **STATUS: SKELETON** — body pending.

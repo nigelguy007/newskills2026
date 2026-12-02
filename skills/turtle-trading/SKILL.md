@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Sizing a breakout trade by ATR-based N units and portfolio heat limits
-- Reviewing a 20-day or 55-day Donchian breakout system
-- Checking whether a position should add, hold or exit under fixed rules
-
 # Turtle Trading
 
 Use this skill to apply Turtle-style systematic breakout trading: buy/sell breakouts, size by ATR, add by N units, control portfolio heat, and follow rules without discretion.

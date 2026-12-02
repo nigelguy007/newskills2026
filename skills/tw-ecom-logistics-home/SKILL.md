@@ -18,11 +18,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Choosing a home-delivery carrier by region and parcel volumetric size
-- Scheduling a second delivery attempt after a failed home delivery
-
 # Home Delivery Logistics (Home Delivery, 宅配)
 
 > **STATUS: SKELETON** — body pending.

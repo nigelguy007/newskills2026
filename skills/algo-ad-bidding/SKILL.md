@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Choosing between manual CPC and automated bidding for a campaign
-- Setting a target CPA or target ROAS value
-- Judging whether conversion volume is enough for smart bidding
-
 # Ad Bidding Strategies
 
 ## Overview

@@ -6,12 +6,6 @@ allowed-tools: Bash(*), Read, Grep, Glob, Edit, Write
 license: MIT
 ---
 
-## When to use
-
-- Keeping a local paper copy in step with an Overleaf project.
-- Reviewing collaborator edits from Overleaf before merging them locally.
-- Pushing local audit fixes back to a shared Overleaf project.
-
 # Overleaf Sync
 
 Bridge a local paper directory with an Overleaf project so that:

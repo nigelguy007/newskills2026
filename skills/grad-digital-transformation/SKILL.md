@@ -14,12 +14,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Deciding whether a project is digitization, process digitalization or business-model change
-- Scoring digital maturity across strategy, leadership, culture and skills
-- Building a phased DX roadmap with level-specific metrics
-
 # Digital Transformation: Digitization, Digitalization, and DX
 
 ## Overview

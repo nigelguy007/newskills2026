@@ -21,12 +21,6 @@ dependencies:
 - torch
 ---
 
-## When to use
-
-- Generating local embeddings for a RAG or semantic search index
-- Choosing a multilingual or domain-specific embedding model
-- Computing cosine similarity or clustering sentences
-
 # Sentence Transformers - State-of-the-Art Embeddings
 
 Python framework for sentence and text embeddings using transformers.

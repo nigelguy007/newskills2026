@@ -6,12 +6,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Deciding where a second product should live under an existing brand domain
-- Choosing between a subdomain and a subfolder for an app or docs site
-- Planning hub-and-spoke links between a company domain and a product domain
-
 # Strategy: Domain Architecture
 
 Guides domain structure decisions for multiple products or brands: subfolder (subdirectory), subdomain, or independent domain. Covers brand architecture (Branded House vs House of Brands) and Hub-Spoke principles when multiple domains coexist. See **domain-selection** for initial domain choice (Brand/PMD/EMD, TLD); **website-structure** for single-domain page planning; **rebranding-strategy** for domain change and migration; **multi-domain-brand-seo** for brand search optimization.

@@ -14,12 +14,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Explaining why an industry's founding and failure rates are rising or falling
-- Assessing whether new entrants or incumbents are favored by current conditions
-- Evaluating how structural inertia limits incumbent adaptation
-
 # Organizational Ecology (Hannan & Freeman)
 
 ## Overview

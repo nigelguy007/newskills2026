@@ -4,12 +4,6 @@ description: 'Architecture guidance for production React Native apps built with 
 license: MIT
 ---
 
-## When to use
-
-- Starting a new Expo or React Native project and choosing its structure
-- Adding native modules or offline sync to a mobile app
-- Setting up auth and tab navigation groups in Expo Router
-
 # React Native Architecture
 
 Production-ready patterns for React Native development with Expo, including navigation, state management, native modules, and offline-first architecture.

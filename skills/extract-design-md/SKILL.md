@@ -10,13 +10,6 @@ allowed-tools:
 license: Apache-2.0
 ---
 
-## When to use
-
-- Asked to pull the design system out of a frontend repo
-- Wants a DESIGN.md written from Tailwind or CSS source
-- Needs design tokens extracted from theme files
-- Migrating an existing app's visual identity into a design tool
-
 # Extract Design System from Frontend Code
 
 Analyze frontend source code to extract a comprehensive design system document

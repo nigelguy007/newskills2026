@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Glob, Grep, Task, AskUserQuestion
 license: MIT
 ---
 
-## When to use
-
-- Joining an unfamiliar repository and wanting its conventions written down
-- Generating .claude/rules files from existing code before a large feature
-- Checking which discovered patterns existing rules do not already cover
-
 # Learn
 
 Autonomously analyzes a project's codebase to discover development patterns, conventions, and architectural decisions, then generates project rule files in `.claude/rules/` for Claude Code to follow.

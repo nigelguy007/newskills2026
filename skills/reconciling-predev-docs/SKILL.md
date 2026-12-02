@@ -4,12 +4,6 @@ description: Cross-checks pre-development artifacts such as research, PRD, TRD, 
 license: Apache-2.0
 ---
 
-## When to use
-
-- A PRD, TRD and OpenAPI spec may disagree before implementation starts
-- Checking that the schema matches the entities the TRD describes
-- Not for code review or end-user documentation
-
 # Deep Doc Review
 
 ## When to use

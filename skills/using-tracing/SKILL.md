@@ -4,12 +4,6 @@ description: 'Explains lib-observability/tracing for Go services: OpenTelemetry 
 license: Apache-2.0
 ---
 
-## When to use
-
-- Bootstrapping OpenTelemetry tracing for a new Go service
-- Checking trace propagation across HTTP, gRPC, or queue boundaries
-- Finding DIY PII redaction in span attributes
-
 # ring:using-tracing
 
 ## When to use

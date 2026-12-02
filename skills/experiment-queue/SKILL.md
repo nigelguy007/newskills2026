@@ -6,13 +6,6 @@ allowed-tools: Bash(*), Read, Grep, Glob, Edit, Write, Skill(run-experiment), Sk
 license: MIT
 ---
 
-## When to use
-
-- Running a multi-seed sweep across several GPUs
-- Chaining a teacher run before a student run
-- Retrying jobs that failed with out-of-memory errors
-- Asked to run a grid of ten or more experiments
-
 # Experiment Queue
 
 > ⏱ **External cadence: visibility only.** This skill already runs its own

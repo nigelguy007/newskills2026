@@ -21,12 +21,6 @@ dependencies:
 - torch
 ---
 
-## When to use
-
-- Serving a Llama-class model on NVIDIA GPUs at high throughput
-- Choosing FP8 or INT4 quantization to lower inference latency
-- Scaling inference across multiple GPUs with tensor parallelism
-
 # TensorRT-LLM
 
 NVIDIA's open-source library for optimizing LLM inference with state-of-the-art performance on NVIDIA GPUs.

@@ -4,12 +4,6 @@ description: 'Designs LLM applications on LangChain 1.x and LangGraph: stateful 
 license: MIT
 ---
 
-## When to use
-
-- Designing a LangGraph StateGraph with typed state and checkpoints
-- Choosing a multi-agent pattern such as supervisor routing or plan-and-execute
-- Structuring an LLM app that needs shared memory and tool access
-
 # LangChain & LangGraph Architecture
 
 Master modern LangChain 1.x and LangGraph for building sophisticated LLM applications with agents, state management, memory, and tool integration.

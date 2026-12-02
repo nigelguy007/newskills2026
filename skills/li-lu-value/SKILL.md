@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Underwriting a long-term holding in a high-quality company, including China-listed names
-- Deciding whether a company sits inside the investor's circle of competence
-- Writing a downside-first verdict on a concentrated position idea
-
 # Li Lu Value
 
 Use this skill to apply Li Lu-style value investing: deeply understand a high-quality business inside the circle of competence, demand downside protection, and hold concentrated positions through long compounding periods.

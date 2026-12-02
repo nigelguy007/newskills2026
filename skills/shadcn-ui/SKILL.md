@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Bash, Edit, Glob
 license: MIT
 ---
 
-## When to use
-
-- Initializing shadcn/ui in a Next.js or existing React project
-- Building a validated login or contact form with Zod and Hook Form
-- Customizing component themes through CSS variables
-
 # shadcn/ui Component Patterns
 
 Build accessible, customizable UI components with shadcn/ui, Radix UI, and Tailwind CSS.

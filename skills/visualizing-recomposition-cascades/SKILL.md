@@ -17,12 +17,6 @@ metadata:
   - compose-stability-analyzer
 ---
 
-## When to use
-
-- Estimating the blast radius of changing a shared Jetpack Compose function
-- Counting how often composables recompose during a scroll or animation on a device
-- Triaging a recomposition spike with inlays and the cascade tree in Android Studio
-
 # Visualizing Recomposition Cascades — static blast radius and live heatmap inside the IDE
 
 Passive gutter icons answer "is this composable skippable" (covered by `../using-stability-analyzer-ide-plugin/SKILL.md`). The active investigation tools answer two harder questions. The Cascade visualizer walks the static call graph from a root `@Composable` and shows what else might recompose if the root recomposes. The Live Heatmap subscribes to the device's logcat and renders the actual recomposition counts as block inlays above each instrumented composable in the editor. Together they close the loop between static analysis and runtime evidence.

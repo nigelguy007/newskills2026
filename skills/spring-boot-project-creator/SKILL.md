@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Glob, Grep, AskUserQuestion
 license: MIT
 ---
 
-## When to use
-
-- Bootstrapping a microservice with PostgreSQL in Docker Compose
-- Choosing a DDD or layered package layout for a new Java backend
-- Generating a Maven project with SpringDoc and Testcontainers
-
 # Spring Boot Project Creator
 
 ## Overview

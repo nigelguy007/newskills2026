@@ -15,12 +15,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Setting bonus, commission or piece-rate pay where effort is hard to observe
-- Designing deductibles or screening menus for insurance or procurement contracts
-- Checking whether a contract is incentive compatible and meets participation constraints
-
 # Contract Theory: Moral Hazard, Adverse Selection, and Incentive Design
 
 ## Overview

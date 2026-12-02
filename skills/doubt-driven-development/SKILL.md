@@ -4,12 +4,6 @@ description: Has a fresh-context reviewer try to disprove a non-trivial decision
 license: MIT
 ---
 
-## When to use
-
-- Before committing non-trivial logic that touches branching, concurrency or invariants
-- Before an irreversible step such as a production deploy or data migration
-- When working in unfamiliar code and a confident answer needs cross-examination
-
 # Doubt-Driven Development
 
 ## Overview

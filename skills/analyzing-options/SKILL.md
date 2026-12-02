@@ -6,12 +6,6 @@ argument-hint: <task-or-problem-description>
 license: Apache-2.0
 ---
 
-## When to use
-
-- Choosing between architecture options with effort and risk trade-offs
-- Comparing strategic approaches before committing to a plan
-- Not for trivial choices or decisions that are already settled
-
 # Analyzing Options
 
 ## When to use

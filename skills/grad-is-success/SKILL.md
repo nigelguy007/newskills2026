@@ -14,12 +14,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Running a post-implementation review of an ERP, CRM or internal tool
-- Diagnosing why users are dissatisfied even though usage is high
-- Measuring net benefits of an IS investment by stakeholder group
-
 # IS Success Model (DeLone & McLean)
 
 ## Overview

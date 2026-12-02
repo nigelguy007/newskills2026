@@ -4,12 +4,6 @@ description: 'Brainstorms free offers, or lead magnets, for cold emails: asks fo
 license: MIT
 ---
 
-## When to use
-
-- Cold email reply rates are below 1% and the ask needs a concrete free offer
-- Looking for a free deliverable that takes under 30 minutes to produce
-- An ICP has no lead magnet defined yet
-
 # Lead Magnet Brainstorm
 
 Cold emails with a concrete free offer outperform "book a call" asks by 3-10x. This skill helps the user find an offer they can actually deliver.

@@ -4,12 +4,6 @@ description: Guides use of uv, the Rust-based Python package installer and resol
 license: MIT
 ---
 
-## When to use
-
-- Creating a new Python project with pyproject.toml and a lockfile
-- Migrating a pip, pip-tools, or poetry workflow to uv
-- Speeding up Python dependency installs in CI or Docker
-
 # UV Package Manager
 
 Comprehensive guide to using uv, an extremely fast Python package installer and resolver written in Rust, for modern Python project management and dependency workflows.

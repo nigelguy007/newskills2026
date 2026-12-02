@@ -13,12 +13,6 @@ metadata:
   related-skills: django-expert
 ---
 
-## When to use
-
-- Moving Django media uploads from local disk to an S3 bucket
-- Generating presigned download or direct browser upload URLs
-- Auditing an existing S3 setup for ACL, region or credential mistakes
-
 # Django Storages S3
 
 Senior Django specialist for production-grade file storage on AWS S3 via `django-storages` and `boto3` — public and private media, static files, presigned URLs, and CloudFront.

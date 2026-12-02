@@ -5,12 +5,6 @@ allowed-tools: Read, Edit, Bash
 license: MIT
 ---
 
-## When to use
-
-- Preparing an Unreleased changelog section before a release
-- Syncing the README after feature work lands on a branch
-- Reviewing what changed since the last tag before opening a pull request
-
 # Universal Documentation Updater
 
 Analyzes git changes since the latest release tag and updates the documentation files that should change with them.

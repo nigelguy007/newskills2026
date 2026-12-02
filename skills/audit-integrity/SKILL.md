@@ -7,12 +7,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Running a SAST, SCA, or threat-model agent and checking its output quality
-- Requiring evidence citations and gap reporting before delivery
-- Recording lessons from false positives in a security scan
-
 # Audit Integrity Skill
 
 Enforces output quality, intellectual honesty, and continuous improvement across all AppSec agents.

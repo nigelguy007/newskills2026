@@ -4,12 +4,6 @@ description: 'Describes authentication and authorization patterns: JWT, OAuth2, 
 license: MIT
 ---
 
-## When to use
-
-- Implementing user login or session handling
-- Adding OAuth2, social login or SSO
-- Securing REST or GraphQL endpoints with roles
-
 # Authentication & Authorization Implementation Patterns
 
 Build secure, scalable authentication and authorization systems using industry-standard patterns and modern best practices.

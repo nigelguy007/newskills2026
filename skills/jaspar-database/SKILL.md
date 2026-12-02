@@ -6,12 +6,6 @@ metadata:
   skill-author: Kuan-lin Huang
 ---
 
-## When to use
-
-- Finding the JASPAR matrix for a transcription factor such as CTCF
-- Scanning a promoter or enhancer sequence for predicted TF sites
-- Checking whether a GWAS variant disrupts a TF binding motif
-
 # JASPAR Database
 
 ## Overview

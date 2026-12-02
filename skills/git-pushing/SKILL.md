@@ -4,12 +4,6 @@ description: Stages all changes, creates a conventional commit through a bundled
 license: Apache-2.0
 ---
 
-## When to use
-
-- Committing and pushing the current work in one step
-- Saving a finished feature to its remote branch
-- Pushing with an auto-generated conventional commit message
-
 # Git Push Workflow
 
 Stage all changes, create a conventional commit, and push to the remote branch.

@@ -4,12 +4,6 @@ description: Guides Lerian's Go lib-observability v1.1.0 foundation for logging,
 license: Apache-2.0
 ---
 
-## When to use
-
-- Replacing direct zap or slog setup with the shared logger
-- Building counters, gauges, or histograms through MetricsFactory
-- Finding hard-coded OpenTelemetry attribute or metric names
-
 # ring:using-lib-observability
 
 ## When to use

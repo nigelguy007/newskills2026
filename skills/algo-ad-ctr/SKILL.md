@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Predicting click probability for ads from impression logs
-- Checking whether predicted CTR matches observed clicks by bucket
-- Scoring an ad with a trained logistic regression model
-
 # CTR Prediction Model
 
 ## Overview

@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Reviewing a distressed bond or equity after a credit panic
-- Assessing whether a government backstop protects bank creditors
-- Checking which security in a capital structure is the real fulcrum
-
 # Tepper Distressed Macro
 
 Use this skill to apply David Tepper-style distressed macro judgment: buy when panic prices in disaster, policy backstops improve survival odds, and the capital structure offers asymmetric recovery.

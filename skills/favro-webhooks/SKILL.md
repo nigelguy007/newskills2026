@@ -8,13 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Favro X-Favro-Webhook signature check is failing
-- Responding to the Favro setup ping
-- Handling card.created or card.moved events
-- Handling comment.created or comment.deleted events
-
 # Favro Webhooks
 
 ## When to Use This Skill

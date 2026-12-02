@@ -25,12 +25,6 @@ metadata:
   - Gartner Buying Committee Research
 ---
 
-## When to use
-
-- Ranking a TAM list or ABM target accounts by fit
-- Weighting technographic must-haves and disqualifying technologies
-- Calibrating attribute weights from past win and loss data
-
 # ICP Scoring
 
 ## Overview

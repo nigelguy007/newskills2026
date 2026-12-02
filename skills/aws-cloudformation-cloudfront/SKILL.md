@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Bash
 license: MIT
 ---
 
-## When to use
-
-- Putting an S3 or ALB origin behind CloudFront from a template
-- Path-based cache behaviors or a custom domain with ACM
-- Attaching WAF to a distribution
-
 # AWS CloudFormation CloudFront CDN
 
 ## Overview

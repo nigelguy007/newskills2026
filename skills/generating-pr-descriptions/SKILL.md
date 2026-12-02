@@ -6,12 +6,6 @@ argument-hint: '[base-branch]'
 license: Apache-2.0
 ---
 
-## When to use
-
-- Preparing a PR for review from the current feature branch
-- Classifying a change as bug fix, feature or breaking
-- Regenerating a description after the branch changes
-
 # Generating PR Descriptions
 
 ## When to use

@@ -4,12 +4,6 @@ description: 'Plans influencer and creator campaigns: creator vetting for audien
 license: MIT
 ---
 
-## When to use
-
-- Planning a creator launch with a budget split between fees and seeding
-- Checking sponsored posts against FTC or UK ASA disclosure rules
-- Structuring a UGC or ambassador contract with usage rights
-
 # Influencer & Creator Marketing
 
 ## When to Use This Skill

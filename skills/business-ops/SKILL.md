@@ -6,12 +6,6 @@ runx:
 license: MIT
 ---
 
-## When to use
-
-- Prototyping a team's operations graph before wiring real provider tools
-- Showing how a signal fans out into planning lanes with stop points
-- Not for a live launch, payout or customer reply without real lanes
-
 # Business Ops
 
 Turn one business signal into a replayable operations graph.

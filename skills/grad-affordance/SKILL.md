@@ -14,12 +14,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Explaining why users fail to use an interface feature that does exist
-- Mapping affordances and constraints of an IT system across different user groups
-- Analyzing IT-enabled organizational change through affordance actualization
-
 # Affordance Theory (Gibson / Norman)
 
 ## Overview

@@ -33,12 +33,6 @@ metadata:
   - Donna Weber — Onboarding Matters
 ---
 
-## When to use
-
-- Building an onboarding program for enterprise or mid-market accounts
-- Writing a sales-to-CS handoff for a newly closed customer
-- Scaling onboarding from founder-led to team-led
-
 # Customer Onboarding
 
 ## Overview

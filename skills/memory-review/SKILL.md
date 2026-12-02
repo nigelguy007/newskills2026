@@ -4,12 +4,6 @@ description: Audits Claude Code auto-memory, including MEMORY.md and topic files
 license: MIT
 ---
 
-## When to use
-
-- MEMORY.md is approaching the 200-line startup limit and needs pruning.
-- Repeated lessons should be promoted into CLAUDE.md or .claude/rules.
-- A quick summary with the top three candidates is wanted, using the --quick option.
-
 # /si:memory-review — Analyze Auto-Memory
 
 Performs a comprehensive audit of Claude Code's auto-memory and produces actionable recommendations.

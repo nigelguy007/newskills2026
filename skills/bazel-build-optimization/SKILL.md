@@ -4,12 +4,6 @@ description: Describes how to configure Bazel for a large monorepo, covering wor
 license: MIT
 ---
 
-## When to use
-
-- Migrating a monorepo to Bazel or restructuring its BUILD files
-- Turning on remote cache or remote execution for a team's builds
-- Writing a custom Bazel rule for an internal tool
-
 # Bazel Build Optimization
 
 Production patterns for Bazel in large-scale monorepos.

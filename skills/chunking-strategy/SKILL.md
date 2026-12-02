@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Bash
 license: MIT
 ---
 
-## When to use
-
-- Choosing chunk size and overlap for a new retrieval pipeline
-- Retrieval precision or recall is low after indexing documents
-- Splitting Markdown, code or PDFs before embedding them
-
 # Chunking Strategy for RAG Systems
 
 ## Overview

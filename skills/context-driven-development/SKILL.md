@@ -5,12 +5,6 @@ version: 1.0.0
 license: MIT
 ---
 
-## When to use
-
-- Scaffolding product and tech-stack documents for a new project
-- Onboarding to an existing codebase and capturing its context
-- Checking that workflow and track files match the current project
-
 # Context-Driven Development
 
 Guide for implementing and maintaining context as a managed artifact alongside code, enabling consistent AI interactions and team alignment through structured project documentation.

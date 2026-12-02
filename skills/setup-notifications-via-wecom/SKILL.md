@@ -4,12 +4,6 @@ description: Stores a WeCom (Enterprise WeChat) group-bot webhook, tests it, and
 license: MIT
 ---
 
-## When to use
-
-- Announcing a finished nightly backup sync to a WeCom group
-- Setting up a webhook alert for a failing cron job
-- Rewriting an ambiguous status message before it is sent
-
 # Setup Notifications via WeCom
 
 ## Overview

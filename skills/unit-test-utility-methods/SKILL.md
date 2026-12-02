@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Writing tests for a StringUtils-style helper or other static utility class
-- Testing a pure function's null, empty and boundary inputs
-- Checking a validator or formatter utility with parameterized inputs
-
 # Unit Testing Utility Classes and Static Methods
 
 ## Overview

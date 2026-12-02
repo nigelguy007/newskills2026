@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Predicting solubility, toxicity or binding activity from SMILES or molecular graphs
-- Building custom GNN models for protein sequences or PDB structures
-- Retrosynthesis planning or biomedical knowledge-graph link prediction
-
 # TorchDrug
 
 ## Overview

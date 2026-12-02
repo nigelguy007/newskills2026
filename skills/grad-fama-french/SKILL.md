@@ -13,12 +13,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Checking whether a fund's alpha survives after controlling for size and value tilts
-- Estimating how much of a portfolio's return comes from small-cap or value exposure
-- Comparing CAPM alpha with three-factor alpha for an investment strategy
-
 # Fama-French Three-Factor Model
 
 ## Overview

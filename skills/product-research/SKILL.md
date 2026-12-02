@@ -22,12 +22,6 @@ compatible_tools:
 - gemini-cli
 ---
 
-## When to use
-
-- Choosing between an interview, usability test, or concept test for a goal
-- Deciding how many participants a usability or thematic study needs
-- Turning coded interview notes into insights without over-claiming from one quote
-
 # product-research
 
 Product / user research as an operational discipline: choosing the right method, sizing it honestly, and synthesizing findings into governed insights. The core rule: **method must match the goal**, and **an insight requires recurrence across independent participants** — a single quote is an anecdote.

@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Bash
 license: MIT
 ---
 
-## When to use
-
-- Writing an EC2 or ALB template with security groups and an instance profile
-- Adding Spot instances to a stack
-- Wiring parameters and outputs for cross-stack references
-
 # AWS CloudFormation EC2 Infrastructure
 
 ## Overview

@@ -34,12 +34,6 @@ metadata:
   - 'Guillermo Rauch (Vercel) — v0: generative UI for the next billion developers'
 ---
 
-## When to use
-
-- A non-engineer needs a landing page or pricing page shipped within hours
-- Choosing among v0, Lovable, Bolt, Replit Agent, or Claude Code for a GTM asset
-- Teaching a non-technical team member to iterate on an AI-built page
-
 # Vibe Coding for GTM
 
 ## Overview

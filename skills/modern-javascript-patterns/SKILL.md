@@ -4,12 +4,6 @@ description: 'Covers ES6+ JavaScript idioms for refactoring legacy code: async/a
 license: MIT
 ---
 
-## When to use
-
-- Converting callback or .then chains to async/await with try/catch
-- Replacing loops and mutation with array methods and spread in a refactor
-- Reviewing a JavaScript module for this-binding or leaked listener bugs
-
 # Modern JavaScript Patterns
 
 Comprehensive guide for mastering modern JavaScript (ES6+) features, functional programming patterns, and best practices for writing clean, maintainable, and performant code.

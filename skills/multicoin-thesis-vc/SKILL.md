@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Judging whether a layer-1 or layer-2 network captures value for its token
-- Writing a crypto investment note with explicit invalidation conditions
-- Deciding whether a sector bet is clear enough to size
-
 # Multicoin Thesis VC
 
 Use this skill to apply Multicoin Capital-style judgment.

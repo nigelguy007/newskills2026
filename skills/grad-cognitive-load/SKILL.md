@@ -14,12 +14,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Reviewing a tutorial or onboarding flow that learners find overwhelming
-- Finding split-attention or redundancy problems in slides or documentation
-- Sequencing complex material with worked examples and gradual fading
-
 # Cognitive Load Theory (CLT)
 
 ## Overview

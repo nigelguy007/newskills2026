@@ -6,12 +6,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Separating buyer and follower roles for B2B content
-- Collecting verbatim customer phrases for copy and content
-- Replacing an assumed persona with evidence-based segments
-
 # Audience Research
 
 Knowing the audience deeply is the highest-leverage input to good content. You can have perfect

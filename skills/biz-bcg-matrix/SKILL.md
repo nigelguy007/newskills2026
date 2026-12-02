@@ -10,12 +10,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Deciding which product lines to fund, harvest or cut
-- Checking whether a portfolio has enough cash cows and growth pipeline
-- Comparing market share against the largest competitor's share
-
 # BCG Growth-Share Matrix
 
 ## Overview

@@ -25,12 +25,6 @@ dependencies:
 - peft
 ---
 
-## When to use
-
-- Fine-tuning Llama, Mistral, Gemma, or Qwen with LoRA or QLoRA
-- Training runs that run out of GPU memory on a single card
-- Debugging Unsloth, trl, or peft code in a fine-tuning script
-
 # Unsloth Skill
 
 Comprehensive assistance with unsloth development, generated from official documentation.

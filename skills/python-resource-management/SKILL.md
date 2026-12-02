@@ -4,12 +4,6 @@ description: 'Covers deterministic resource cleanup in Python: class-based and g
 license: MIT
 ---
 
-## When to use
-
-- Managing database connections, pools or sockets that must always be closed
-- Writing custom sync or async context managers for a resource
-- Building a streaming response that accumulates state across chunks
-
 # Python Resource Management
 
 Manage resources deterministically using context managers. Resources like database connections, file handles, and network sockets should be released reliably, even when exceptions occur.

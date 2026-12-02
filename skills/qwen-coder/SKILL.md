@@ -5,12 +5,6 @@ allowed-tools: Bash, Read, Write
 license: MIT
 ---
 
-## When to use
-
-- The user explicitly asks to route a coding task to Qwen Coder
-- A second opinion from a different model is wanted on a refactor or bug
-- Resuming an earlier Qwen Coder session by its session id
-
 # Qwen Coder CLI Delegation
 
 Delegate selected tasks from Claude Code to Qwen Coder CLI using non-interactive commands, explicit model selection, safe permission flags, and shareable outputs.

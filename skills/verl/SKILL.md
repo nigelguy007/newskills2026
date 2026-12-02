@@ -19,12 +19,6 @@ dependencies:
 - transformers>=4.40.0
 ---
 
-## When to use
-
-- Setting up GRPO or PPO post-training for an LLM on a multi-GPU cluster
-- Choosing between FSDP, Megatron-LM, vLLM, or SGLang backends for RL training
-- Writing reward functions and parquet datasets for a math-reasoning verl run
-
 # verl: Volcano Engine Reinforcement Learning for LLMs
 
 verl is a flexible, efficient, and production-ready RL training library for large language models from ByteDance's Seed team. It implements the HybridFlow framework (EuroSys 2025) and powers models like Doubao-1.5-pro achieving O1-level performance on math benchmarks.

@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Predicting how a new policy will shift sector incentives
-- Checking whether macro data confirms an interest-based macro call
-- Deciding to stand aside when stakeholder interests conflict
-
 # Shi Hanbing (时寒冰) Macro Interest Analysis
 
 Use this skill to apply Shi Hanbing (时寒冰)-style judgment.

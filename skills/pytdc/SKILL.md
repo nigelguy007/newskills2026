@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Loading ADME, toxicity or screening datasets for molecular property prediction
-- Creating scaffold or cold splits for a drug-discovery model benchmark
-- Using a TDC benchmark or molecular oracle in a generation or optimization task
-
 # PyTDC (Therapeutics Data Commons)
 
 ## Overview

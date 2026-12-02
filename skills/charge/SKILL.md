@@ -6,11 +6,6 @@ runx:
 license: MIT
 ---
 
-## When to use
-
-- Defining the price and challenge for a paid tool call
-- Checking that a returned credential reference matches the expected amount and currency
-
 # Charge
 
 `charge` is the canonical seller-side settlement boundary for a paid tool call. It binds one

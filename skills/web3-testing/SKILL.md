@@ -4,12 +4,6 @@ description: 'Writes smart contract test suites with Hardhat and Foundry: unit t
 license: MIT
 ---
 
-## When to use
-
-- Adding unit and integration tests to Solidity contracts before deployment
-- Forking mainnet to test a DeFi protocol against live chain state
-- Setting up gas reports, coverage, and fuzzing for a contract repository
-
 # Web3 Smart Contract Testing
 
 Master comprehensive testing strategies for smart contracts using Hardhat, Foundry, and advanced testing patterns.

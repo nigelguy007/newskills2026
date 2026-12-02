@@ -13,12 +13,6 @@ metadata:
   related-skills: fullstack-guardian
 ---
 
-## When to use
-
-- Building a vanilla JavaScript or Node.js module with async flows
-- Reviewing .js, .mjs or .cjs files for correctness
-- Moving a project from CommonJS to ESM
-
 # JavaScript Pro
 
 ## When to Use This Skill

@@ -4,13 +4,6 @@ description: Generates a D2 database diagram (.d2 source, optionally rendered to
 license: MIT
 ---
 
-## When to use
-
-- Documenting the database schema of an ASP.NET Core or .NET project
-- Visualizing foreign keys and many-to-many join tables from EF Core mappings
-- Producing a .d2 file that renders to SVG with the d2 CLI
-- Checking table names against migration snapshots
-
 # EF Core D2 Database Diagram Generator
 
 ## When to Use

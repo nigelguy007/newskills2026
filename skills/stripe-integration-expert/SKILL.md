@@ -4,12 +4,6 @@ description: 'Builds production Stripe billing: subscription trials and proratio
 license: MIT
 ---
 
-## When to use
-
-- Debugging duplicate or missed Stripe webhook events
-- Adding proration for plan upgrades and downgrades
-- Adding metered usage billing to an existing subscription
-
 # Stripe Integration Expert
 
 **Tier:** POWERFUL  

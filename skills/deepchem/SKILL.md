@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Predicting solubility, toxicity or other molecular properties
-- Choosing fingerprints, descriptors or graph featurizers for a dataset
-- Splitting molecular data by scaffold to avoid leakage
-
 # DeepChem
 
 ## Overview

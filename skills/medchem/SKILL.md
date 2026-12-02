@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- A compound library in SMILES form needs drug-likeness or structural alert filtering.
-- Compounds need ranking for lead optimization using rule-based scores.
-- Rule outputs are guidelines that still need domain review before a compound is dropped.
-
 # Medchem
 
 ## Overview

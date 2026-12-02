@@ -5,12 +5,6 @@ allowed-tools: Bash, Read, Write
 license: MIT
 ---
 
-## When to use
-
-- The user explicitly asks to run an analysis through Gemini CLI
-- Broad analysis across a large repository or long document
-- Choosing between a fast Flash run and a deeper Pro run
-
 # Gemini CLI Delegation
 
 Delegate specific tasks to the `gemini` CLI when the user explicitly requests Gemini, especially for large-context analysis workflows.

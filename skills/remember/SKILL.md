@@ -4,12 +4,6 @@ description: Saves one concise note to the project's MEMORY.md auto-memory file 
 license: MIT
 ---
 
-## When to use
-
-- A debugging insight or gotcha should persist across sessions
-- Recording an architecture decision that is not yet in CLAUDE.md
-- A project convention should be remembered for future sessions
-
 # /si:remember — Save Knowledge Explicitly
 
 Writes an explicit entry to auto-memory when something is important enough that you don't want to rely on Claude noticing it automatically.

@@ -14,12 +14,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Designing months of immersion in a workplace, community or subculture
-- Writing thick description that interprets practices in their local meaning
-- Adapting ethnographic observation to an online community through netnography
-
 # Ethnography
 
 ## Overview

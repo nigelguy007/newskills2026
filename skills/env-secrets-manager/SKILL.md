@@ -4,12 +4,6 @@ description: Audits repositories and .env files for committed secrets, reviews .
 license: MIT
 ---
 
-## When to use
-
-- Scanning a repository for committed API keys or passwords
-- Planning rotation of credentials that may have been exposed
-- Choosing a cloud secret store for production configuration
-
 # Env & Secrets Manager
 
 **Tier:** POWERFUL

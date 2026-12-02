@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Estimating willingness to pay for a product feature
-- Ranking attribute importance for a laptop or service configuration
-- Designing a choice survey with several attributes
-
 # Conjoint Analysis
 
 ## Overview

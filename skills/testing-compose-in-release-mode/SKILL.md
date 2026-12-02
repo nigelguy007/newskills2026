@@ -17,12 +17,6 @@ metadata:
   - profiling
 ---
 
-## When to use
-
-- A startup time or jank number was measured on a debug build
-- Setting up a Macrobenchmark or CI performance gate for a Compose app
-- Reading Compose Compiler reports before filing a performance bug
-
 # Testing Compose in Release Mode — Debug Builds Lie About Performance
 
 Compose ships unbundled — its UI runtime is loaded from app code, runs interpreted in debug, and the Live Literals plugin turns every constant into a getter. Debug recomposition counts, debug startup numbers, and debug compiler reports are not what users experience. This skill teaches Claude how to set up a release-with-symbols build for honest measurement before any perf claim is made.

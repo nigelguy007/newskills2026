@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Judging whether a retailer such as Amazon or Costco shares scale benefits with customers
-- Reviewing a low-turnover, long-runway holding for a long-term portfolio
-- Checking whether a business model's customer flywheel is still intact
-
 # Nick Sleep Scale Economies Shared
 
 Use this skill to apply Nick Sleep-style long-term compounding: find businesses that share scale economies with customers, widen their moat by lowering prices, and compound for years with minimal trading.

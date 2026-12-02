@@ -4,12 +4,6 @@ description: 'Shows Jest and Vitest setup and test patterns for JavaScript and T
 license: MIT
 ---
 
-## When to use
-
-- Setting up Jest or Vitest config with coverage thresholds
-- Mocking APIs or modules in a JavaScript test
-- Writing React component tests with Testing Library
-
 # JavaScript Testing Patterns
 
 Comprehensive guide for implementing robust testing strategies in JavaScript/TypeScript applications using modern testing frameworks and best practices.

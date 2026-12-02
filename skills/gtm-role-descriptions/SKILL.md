@@ -45,12 +45,6 @@ metadata:
   - Tito Bohrt (AltiSales) — SDR economics & cost-per-meeting comp logic
 ---
 
-## When to use
-
-- Writing a job description for an SDR, AE, VP Sales, RevOps or GTM Engineer
-- Setting OTE and quota for a sales role at a given ARR stage
-- Designing a revenue org chart for a company at a given ARR
-
 # GTM Role Descriptions
 
 ## Overview

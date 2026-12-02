@@ -15,12 +15,6 @@ metadata:
       description: Tamarind Bio API key sent as the x-api-key header.
 ---
 
-## When to use
-
-- Predicting a protein or complex structure in the cloud without local GPUs
-- Running docking or binding-affinity jobs in batches
-- Chaining design, folding and scoring jobs through the Tamarind API
-
 # Tamarind Bio
 
 Tamarind Bio is a cloud platform that runs computational biology tools — structure prediction, protein and antibody design, docking, binding-affinity, MSA generation, and molecular dynamics — on managed GPUs. Users submit sequences or structures and get back predicted structures, designs, and biophysical scores, without provisioning their own hardware. It exposes hundreds of tools (AlphaFold, Boltz-2, Chai-1, RFdiffusion, ProteinMPNN, BoltzGen, ESMFold2, DiffDock, Autodock Vina, and many more) through one uniform job API.

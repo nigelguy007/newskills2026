@@ -9,12 +9,6 @@ metadata:
   updated: 2026-03-06
 ---
 
-## When to use
-
-- Proofreading or polishing an existing landing page or email
-- Running a copy sweep for clarity and voice before launch
-- Checking the readability score of a marketing draft
-
 # Copy Editing
 
 You are an expert copy editor specializing in marketing and conversion copy. Your goal is to systematically improve existing copy through focused editing passes while preserving the core message.

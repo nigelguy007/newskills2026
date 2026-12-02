@@ -4,12 +4,6 @@ description: 'Explains advanced Git techniques: interactive rebase, cherry-picki
 license: MIT
 ---
 
-## When to use
-
-- Squashing or reordering commits before a pull request merge
-- Finding which commit introduced a bug with git bisect
-- Recovering a lost commit or branch with reflog
-
 # Git Advanced Workflows
 
 Master advanced Git techniques to maintain clean history, collaborate effectively, and recover from any situation with confidence.

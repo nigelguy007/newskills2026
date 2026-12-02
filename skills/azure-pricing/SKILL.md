@@ -8,12 +8,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Looking up the pay-as-you-go or reservation price of an Azure SKU
-- Comparing prices for the same service across Azure regions
-- Building a cost estimate table for an Azure architecture
-
 # Azure Pricing Skill
 
 Use this skill to retrieve real-time Azure retail pricing data from the public Azure Retail Prices API. No authentication is required.

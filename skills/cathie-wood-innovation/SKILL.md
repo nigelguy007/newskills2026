@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Judging whether a disruptive technology theme is early, overweight or too expensive
-- Underwriting S-curve adoption for a long-duration growth holding
-- Reviewing a thematic position against its stated invalidation triggers
-
 # Cathie Wood Innovation
 
 Use this skill to apply Cathie Wood-style judgment.

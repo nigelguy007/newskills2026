@@ -6,12 +6,6 @@ allowed-tools: Bash(*), Read, Write, Edit, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- A process, architecture, or data model needs a diagram written as Mermaid source.
-- Syntax must be verified by rendering with mmdc before the diagram is delivered.
-- Diagrams already embedded in a markdown file should go to mermaid-tools instead.
-
 # Mermaid Diagram Generator
 
 Generate high-quality Mermaid diagram code based on user requirements, with file output and verification.

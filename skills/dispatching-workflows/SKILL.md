@@ -4,12 +4,6 @@ description: 'Runs each plan phase as one multi-agent workflow: implements tasks
 license: Apache-2.0
 ---
 
-## When to use
-
-- A written phased plan should execute wave by wave with review inside each wave
-- Each phase needs an adversarial pass before its work is accepted
-- One supervised subagent per wave would give too little scrutiny
-
 # Dispatching Workflows
 
 ## When to use

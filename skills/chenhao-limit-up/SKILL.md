@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Judging whether an A-share limit-up board has genuine demand or retail chasing
-- Diagnosing whether market sentiment is in fear, recovery, greed or euphoria
-- Ranking sector boards to find the strongest leader for a momentum trade
-
 # Chen Hao Limit-Up Sentiment
 
 Use this skill to apply Chen Hao (陈浩)-style judgment.

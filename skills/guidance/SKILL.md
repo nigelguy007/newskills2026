@@ -19,12 +19,6 @@ dependencies:
 - transformers
 ---
 
-## When to use
-
-- Forcing an LLM to emit valid JSON, XML or code
-- Constraining output to a regex, date, email or ID format
-- Building a multi-step prompt workflow with Python control flow
-
 # Guidance: Constrained LLM Generation
 
 ## When to Use This Skill

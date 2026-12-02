@@ -17,12 +17,6 @@ metadata:
   - editor-feedback
 ---
 
-## When to use
-
-- Installing the Compose stability plugin from disk in Android Studio
-- Reading red, yellow, green, or gray gutter icons on composables
-- Deciding whether a NonSkippableComposable suppression is justified
-
 # Using the Stability Analyzer IDE Plugin — live in-editor stability feedback
 
 The Compose Compiler reports tell the developer about stability after a build completes. The `skydoves/compose-stability-analyzer` IntelliJ plugin tells them while they edit. Gutter icons mark every `@Composable` with a color, hover docs render the per-parameter table with reasons, inline hints render colored badges next to each parameter type, and the `UnstableComposable` weak-warning inspection surfaces actionable problems with quick fixes.

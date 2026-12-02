@@ -21,12 +21,6 @@ dependencies:
 - datasets
 ---
 
-## When to use
-
-- Training a custom BPE, WordPiece or Unigram tokenizer on a text corpus
-- Encoding batches with padding, truncation or token alignment
-- Loading a pretrained tokenizer from the Hub for a transformers model
-
 # HuggingFace Tokenizers - Fast Tokenization for NLP
 
 Fast, production-ready tokenizers with Rust performance and Python ease-of-use.

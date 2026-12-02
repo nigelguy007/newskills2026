@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Testing a client service that calls an external REST API
-- Simulating a timeout or 500 response from a third-party endpoint
-- Verifying the outgoing request includes the expected headers and query
-
 # Unit Testing REST APIs with WireMock
 
 ## Overview

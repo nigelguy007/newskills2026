@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Running a literature review of recent preprints in one life-science category
-- Tracking new bioRxiv papers by a particular author over a date range
-- Retrieving DOI and abstract metadata for citation management
-
 # bioRxiv Database
 
 ## Overview

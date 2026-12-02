@@ -14,12 +14,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Choosing between English, Dutch or sealed-bid formats for selling assets or ad slots
-- Checking whether risk aversion or asymmetric bidders change expected revenue
-- Setting an optimal reserve price for an auction
-
 # Auction Theory: Four Canonical Formats and Revenue Equivalence
 
 ## Overview

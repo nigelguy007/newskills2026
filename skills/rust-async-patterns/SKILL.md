@@ -4,11 +4,6 @@ description: 'Shows production patterns for async Rust with the Tokio runtime: t
 license: MIT
 ---
 
-## When to use
-
-- A Tokio service needs bounded concurrency, cancellation or task management
-- Async Rust code deadlocks or blocks and the cause must be found
-
 # Rust Async Patterns
 
 Production patterns for async Rust programming with Tokio runtime, including tasks, channels, streams, and error handling.

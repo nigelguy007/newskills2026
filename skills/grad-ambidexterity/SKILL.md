@@ -13,12 +13,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Diagnosing a competency trap or failure trap in a firm's R&D or product portfolio
-- Restructuring so exploration units and operations each get resources and metrics
-- Setting triggers for rebalancing toward exploration or toward exploitation
-
 # Organizational Ambidexterity: Exploration vs Exploitation
 
 ## Overview

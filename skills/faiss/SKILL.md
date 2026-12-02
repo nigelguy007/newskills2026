@@ -22,13 +22,6 @@ dependencies:
 - numpy
 ---
 
-## When to use
-
-- Building a k-NN search over a large embedding set
-- Choosing between Flat, IVF and HNSW indexes
-- Needs GPU-accelerated vector search
-- Wants pure similarity search without metadata filters
-
 # FAISS - Efficient Similarity Search
 
 Facebook AI's library for billion-scale vector similarity search.

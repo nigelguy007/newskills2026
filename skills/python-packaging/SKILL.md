@@ -4,12 +4,6 @@ description: 'Explains how to package a Python library or CLI: src layout, pypro
 license: MIT
 ---
 
-## When to use
-
-- Turning a Python project into an installable, distributable package
-- Adding a command-line entry point to a Python package
-- Preparing a first release to TestPyPI or PyPI
-
 # Python Packaging
 
 Comprehensive guide to creating, structuring, and distributing Python packages using modern packaging tools, pyproject.toml, and publishing to PyPI.

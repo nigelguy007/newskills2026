@@ -4,12 +4,6 @@ description: Runs the project's lint command, groups issues into independent str
 license: Apache-2.0
 ---
 
-## When to use
-
-- Lint errors are spread across many files or components
-- Running make lint, eslint, ruff, or golangci-lint failures to zero
-- A single lint error that can be fixed directly, which this skill skips
-
 # Linting Codebase
 
 ## When to use

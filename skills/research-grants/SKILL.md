@@ -7,12 +7,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Drafting specific aims or a project description for an NSF or NIH submission
-- Writing broader impacts or a budget justification for a grant
-- Responding to reviewer comments on a resubmission
-
 # Research Grant Writing
 
 ## Overview

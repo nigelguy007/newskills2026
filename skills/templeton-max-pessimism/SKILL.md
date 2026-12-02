@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Judging whether a crisis-hit country or sector is a contrarian buy
-- Asking for a Templeton-style recovery trade view with invalidation rules
-- Planning how to scale in as market fear peaks
-
 # Templeton Max Pessimism
 
 Use this skill to apply John Templeton-style judgment.

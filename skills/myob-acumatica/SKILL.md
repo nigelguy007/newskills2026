@@ -15,12 +15,6 @@ metadata:
   status: beta
 ---
 
-## When to use
-
-- Reading or writing AR invoices, AP bills or purchase orders in MYOB Acumatica
-- Checking which Acumatica resources need the Apideck proxy API
-- Handling multi-branch or multi-entity Acumatica records
-
 # MYOB Acumatica (via Apideck)
 
 Access MYOB Acumatica through Apideck's **Accounting** unified API — one of 34 Accounting connectors that share the same method surface. Code you write here ports to Access Financials, Acumatica, banqUP and 30 other Accounting connectors by changing a single `serviceId` string. Apideck handles auth, pagination, rate limiting, and retries so you don't write per-tenant MYOB Acumatica plumbing.

@@ -4,12 +4,6 @@ description: Locks a strategic decision for a cooldown period by writing a freez
 license: MIT
 ---
 
-## When to use
-
-- A layoff, pricing change, or pivot needs a cooling-off period
-- An advisor split vote should not be re-debated next week
-- Recording an early release with /cs:unfreeze and a reason
-
 # /cs:freeze — Cooldown Lock on a Decision
 
 **Command:** `/cs:freeze <decision-path> <days>`

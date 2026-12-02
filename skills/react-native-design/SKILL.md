@@ -4,12 +4,6 @@ description: 'Styling and animation guidance for React Native: StyleSheet patter
 license: MIT
 ---
 
-## When to use
-
-- Styling a React Native card, list item or screen layout
-- Adding press-scale or spring animations with Reanimated 3
-- Choosing platform-specific shadow and elevation styles
-
 # React Native Design
 
 Master React Native styling patterns, React Navigation, and Reanimated 3 to build performant, cross-platform mobile applications with native-quality user experiences.

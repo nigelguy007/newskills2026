@@ -4,12 +4,6 @@ description: 'Preflight and diagnosis for ten known DGX Spark ML training failur
 license: MIT
 ---
 
-## When to use
-
-- Running a preflight before a multi-epoch job on GB10
-- Matching an undefined-symbol error to a known Spark failure mode
-- Deciding between FP8 and NVFP4 for a Spark-hosted run
-
 # Spark Training Gotchas
 
 DGX Spark's GB10 chip (Grace Blackwell, SM121, 128GB unified

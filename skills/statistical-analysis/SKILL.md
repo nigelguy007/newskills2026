@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Choosing between a t-test, ANOVA, or Mann-Whitney for research data
-- Checking normality and variance assumptions before a test
-- Writing APA-style results with effect sizes and confidence intervals
-
 # Statistical Analysis
 
 ## Overview

@@ -42,12 +42,6 @@ metadata:
   - Tito Bohrt (AltiSales) — Leading-indicator SDR ramp & call-recording coaching
 ---
 
-## When to use
-
-- A new SDR, AE, or RevOps hire starts and needs a day-one access checklist
-- Sales rep ramp is too slow and certification gates are missing
-- A sales bootcamp or Slack setup for a new revenue team is being planned
-
 # Revenue Team Onboarding
 
 ## Overview

@@ -13,12 +13,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Measuring the market reaction to an earnings, M&A or regulatory announcement
-- Choosing estimation and event windows for a CAR calculation
-- Checking whether confounding news or thin trading distorts the results
-
 # 事件研究法 (Event Study)
 
 ## Overview

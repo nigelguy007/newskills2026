@@ -13,12 +13,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- A UN resolution, diplomatic statement, or foreign government communique needs news coverage.
-- Claims arrive through wire reports or translations, and the source chain must stay visible.
-- A domestic political story with an international angle belongs to med-political.
-
 # International News Reporting
 
 > **This skill specializes med-news-reporter for the international beat.** Read med-news-reporter first for the general 6-step workflow (type selection, material audit, fact-check, balance, ethics, literacy). This file adds **international-affairs-specific** discipline on top: primary-source verification for distant events, translation accuracy, regional context, and conflict-side audit.

@@ -16,12 +16,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Interviewing people about their firsthand experience of a chronic illness or loss
-- Writing up an IPA study with individual cases and cross-case themes
-- Recording researcher preconceptions before analyzing participant accounts
-
 # Phenomenology
 
 ## Overview

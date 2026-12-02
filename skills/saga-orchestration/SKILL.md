@@ -4,11 +4,6 @@ description: 'Designs saga patterns for distributed transactions without two-pha
 license: MIT
 ---
 
-## When to use
-
-- A workflow spans inventory, payment and shipping services and must roll back
-- Sagas get stuck in a compensating state and compensation steps never finish
-
 # Saga Orchestration
 
 Patterns for managing distributed transactions and long-running business processes without two-phase commit.

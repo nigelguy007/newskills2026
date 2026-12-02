@@ -6,11 +6,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- A robots.txt file blocks pages it should not, or allows paths it should block
-- A site needs a policy for AI training crawlers versus AI search bots
-
 # SEO Technical: robots.txt
 
 Guides configuration and auditing of robots.txt for search engine and AI crawler control.

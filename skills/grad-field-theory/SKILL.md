@@ -13,12 +13,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Mapping which agents dominate an industry or profession and through which forms of capital
-- Explaining why newcomers struggle to convert credentials into status
-- Identifying doxa and symbolic violence in a professional field
-
 # Bourdieu's Field Theory
 
 ## Overview

@@ -27,12 +27,6 @@ metadata:
   - Microsoft SNDS
 ---
 
-## When to use
-
-- Checking SPF, DKIM and DMARC records across sending domains
-- Reviewing DMARC aggregate reports for unauthorized senders
-- Setting alert thresholds for bounce and spam complaint rates
-
 # Deliverability Monitoring
 
 ## Overview

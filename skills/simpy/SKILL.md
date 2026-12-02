@@ -6,13 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Modeling entities that compete for servers, machines, or bandwidth over time
-- Estimating queue wait times and throughput before changing staffing
-- Testing a logistics or manufacturing process before implementing it
-- Skip for fixed time-step continuous models, which suit SciPy ODE solvers
-
 # SimPy - Discrete-Event Simulation
 
 ## Overview

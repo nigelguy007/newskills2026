@@ -4,12 +4,6 @@ description: Creates standalone HTML flowcharts and process diagrams as inline S
 license: Apache-2.0
 ---
 
-## When to use
-
-- Documenting a business process as a flowchart
-- Drawing a decision tree with labeled branches
-- Producing a workflow visual as a single HTML file
-
 # Flowchart Creator
 
 Create interactive HTML flowcharts and process diagrams.

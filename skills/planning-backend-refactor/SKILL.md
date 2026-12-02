@@ -4,12 +4,6 @@ description: Audits an existing Go or TypeScript backend against Ring and Lerian
 license: Apache-2.0
 ---
 
-## When to use
-
-- A legacy Go or Node backend must meet a team's coding standards
-- A project audit of an existing backend service is requested before changes
-- Not for greenfield services, single-file fixes or React and Next.js frontends
-
 # Dev Refactor Skill
 
 ## When to use

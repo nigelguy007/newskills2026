@@ -20,11 +20,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Calculating import duty and VAT on goods shipped into Taiwan
-- Classifying products by HS code before customs declaration
-
 # Cross-Border Compliance
 
 > **STATUS: SKELETON** — body pending.

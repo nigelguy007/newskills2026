@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Glob, Grep, Bash
 license: MIT
 ---
 
-## When to use
-
-- Choosing NestJS or a minimal typed handler for an API Lambda
-- Shrinking bundle size and cold-start time
-- Writing APIGatewayProxyEvent handlers
-
 # AWS Lambda TypeScript Integration
 
 Patterns for creating high-performance AWS Lambda functions in TypeScript with optimized cold starts.

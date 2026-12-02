@@ -6,12 +6,6 @@ runx:
 license: MIT
 ---
 
-## When to use
-
-- Building a documentation site from an existing OpenAPI spec
-- Rebuilding docs in CI from committed markdown without changing prose
-- Stopping when repository evidence is too thin for real docs pages
-
 # Sourcey
 
 Generate a documentation site for a project using Sourcey. Sourcey is a static

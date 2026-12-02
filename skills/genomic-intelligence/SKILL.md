@@ -15,12 +15,6 @@ metadata:
       description: Optional gi_ bearer key for the REST /v1 API and a higher MCP quota. The hosted MCP demo runs keyless; request a key at contact@genomicintelligence.ai.
 ---
 
-## When to use
-
-- Predicting promoter or splice-site positions from a DNA sequence
-- Scoring enhancer or chromatin state for a genomic region
-- Estimating expression from a 9,198 bp TSS-centred window
-
 # Genomic Intelligence — DNA Sequence Models
 
 Genomic Intelligence (GI) serves transformer DNA language models over six

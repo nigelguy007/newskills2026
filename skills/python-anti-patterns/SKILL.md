@@ -4,12 +4,6 @@ description: Provides a checklist of common Python anti-patterns, including scat
 license: MIT
 ---
 
-## When to use
-
-- Reviewing a Python diff or module before merge
-- Debugging a problem that may come from a known bad practice
-- Refactoring legacy Python code and looking for architecture smells
-
 # Python Anti-Patterns Checklist
 
 A reference checklist of common mistakes and anti-patterns in Python code. Review this before finalizing implementations to catch issues early.

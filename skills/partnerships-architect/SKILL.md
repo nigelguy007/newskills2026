@@ -22,12 +22,6 @@ compatible_tools:
 - gemini-cli
 ---
 
-## When to use
-
-- A partner asks for reseller, OEM or strategic alliance terms
-- Setting revshare percentages against direct margin
-- Reviewing an underperforming partnership for unwind
-
 # partnerships-architect
 
 ## Purpose

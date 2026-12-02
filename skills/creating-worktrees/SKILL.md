@@ -4,12 +4,6 @@ description: Creates an isolated git worktree on a new branch, checks .gitignore
 license: Apache-2.0
 ---
 
-## When to use
-
-- Starting a feature that needs isolation from the main workspace
-- Working on several features in parallel from one repository
-- Before executing a written implementation plan
-
 # Using Git Worktrees
 
 ## When to use

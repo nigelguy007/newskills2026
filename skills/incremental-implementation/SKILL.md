@@ -4,12 +4,6 @@ description: 'Describes how to deliver multi-file changes in thin vertical slice
 license: MIT
 ---
 
-## When to use
-
-- Implementing a feature that touches more than one file
-- Refactoring existing code in steps that each keep tests passing
-- Noticing that more than about 100 lines would be written before any test runs
-
 # Incremental Implementation
 
 ## Overview

@@ -6,11 +6,6 @@ allowed-tools: Bash(*), Read, Write, Edit, Grep, Glob, mcp__codex__codex, mcp__c
 license: MIT
 ---
 
-## When to use
-
-- A rejected paper must move to another venue within one or two weeks
-- Absorbing prior reviewer concerns without new experiments or theorems
-
 # Resubmit Pipeline: Text-Only Microedit Mode
 
 Compose a polished paper into a new venue under text-only constraints: **$ARGUMENTS**

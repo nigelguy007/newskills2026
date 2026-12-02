@@ -4,12 +4,6 @@ description: 'Generates SHA-256 INTEGRITY.json manifests for agent plugin and to
 license: MIT
 ---
 
-## When to use
-
-- Creating an integrity manifest before promoting a plugin
-- Detecting modified or untracked files in tool directories
-- Adding a CI check that files still match a reviewed manifest
-
 # Agent Supply Chain Integrity
 
 Generate and verify integrity manifests for AI agent plugins and tools. Detect tampering, enforce version pinning, and establish supply chain provenance.

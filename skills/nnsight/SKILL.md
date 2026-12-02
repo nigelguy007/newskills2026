@@ -15,12 +15,6 @@ dependencies:
 - torch>=2.0.0
 ---
 
-## When to use
-
-- Saving hidden states or attention patterns from a LanguageModel trace
-- Running interpretability experiments on a 70B-class model through NDIF
-- Intervening on a layer's output to test a causal hypothesis
-
 # nnsight: Transparent Access to Neural Network Internals
 
 nnsight (/ɛn.saɪt/) enables researchers to interpret and manipulate the internals of any PyTorch model, with the unique capability of running the same code locally on small models or remotely on massive models (70B+) via NDIF.

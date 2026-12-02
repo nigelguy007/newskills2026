@@ -4,12 +4,6 @@ description: Guides configuring GitHub secret scanning, push protection, custom 
 license: MIT
 ---
 
-## When to use
-
-- Turning on secret scanning or push protection for a GitHub repository
-- Resolving a git push that GitHub blocked because it found a secret
-- Triaging or dismissing an existing secret scanning alert
-
 # Secret Scanning
 
 This skill provides procedural guidance for configuring GitHub secret scanning — detecting leaked credentials, preventing secret pushes, defining custom patterns, and managing alerts.

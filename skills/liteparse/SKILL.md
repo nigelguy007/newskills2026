@@ -9,12 +9,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Extracting positioned text from PDFs for layout-aware retrieval
-- Running OCR on scanned documents without sending them to a cloud service
-- Rendering PDF pages to images for a multimodal agent
-
 # LiteParse — Local Document Parsing
 
 ## Overview

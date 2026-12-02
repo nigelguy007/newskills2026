@@ -4,12 +4,6 @@ description: Creates a workshop, a root folder holding desks, a bench, CAIRN.md,
 license: MIT
 ---
 
-## When to use
-
-- Starting a shared workspace for several desks or agents
-- Turning an existing local folder into a workshop without running git init
-- Creating a private GitHub-backed workshop repository
-
 # Create a Workshop
 
 Set up a new workshop — the root directory where desks live.

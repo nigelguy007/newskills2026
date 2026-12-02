@@ -4,12 +4,6 @@ description: Generates a commit message that starts with the single gitmoji matc
 license: MIT
 ---
 
-## When to use
-
-- Writing a commit message in a gitmoji-style repository
-- Choosing which gitmoji fits a staged change
-- Adding an emoji prefix to a plain commit message
-
 # Gitmoji
 
 Generates commit messages that follow the [gitmoji](https://gitmoji.dev/) convention: every commit starts with an emoji that identifies the intent of the change at a glance. Given a diff, a list of staged files, or a plain description of a change, this skill picks the single most appropriate gitmoji and writes a concise, well-formed commit message around it.

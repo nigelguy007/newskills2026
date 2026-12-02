@@ -22,12 +22,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- A customer files a credit card chargeback on a Taiwan online order
-- A refund must be issued after the bimonthly invoice period has closed
-- Drafting an internal dispute SOP with evidence packets for an acquirer
-
 # Payment Dispute Handling
 
 > **STATUS: SKELETON** — body pending.

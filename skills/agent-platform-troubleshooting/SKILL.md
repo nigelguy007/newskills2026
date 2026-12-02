@@ -6,12 +6,6 @@ metadata:
 license: Apache-2.0
 ---
 
-## When to use
-
-- Diagnosing 403 egress errors from agents calling Cloud Run
-- Investigating Agent Runtime 500s or gateway permission errors
-- Not for generic GCP IAM or Cloud Storage access problems
-
 # Agent Platform Troubleshooting
 
 > [!IMPORTANT] **CRITICAL RULE**: You MUST ONLY use the reference files located

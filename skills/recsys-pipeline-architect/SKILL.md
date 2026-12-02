@@ -4,12 +4,6 @@ description: 'Designs and scaffolds ranking and feed pipelines in six stages: so
 license: MIT
 ---
 
-## When to use
-
-- Building a personalized content feed or top-K list for each user
-- Adding a cheap-retrieval then expensive-rerank stage to a RAG system
-- Deciding between a single relevance score and multi-action weights
-
 # Recsys Pipeline Architect
 
 A spec-and-scaffold skill for building composable recommendation, ranking, and feed pipelines. Encodes the six-stage pattern popularized by xAI's open-sourced [For You algorithm](https://github.com/xai-org/x-algorithm) (Apache 2.0) and applies it to any "top K for (user, context)" problem.

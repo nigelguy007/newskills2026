@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Grep, Glob
 license: MIT
 ---
 
-## When to use
-
-- Adding optimistic updates with useOptimistic to a mutation
-- Writing a Server Action with input validation and a form
-- Deciding when to memoize manually or rely on the React Compiler
-
 # React 19 Development Patterns
 
 ## Overview

@@ -17,12 +17,6 @@ metadata:
   - stability
 ---
 
-## When to use
-
-- Kicking off a performance sprint on a Compose app with no named symptom
-- Running a pre-release performance gate with Macrobenchmark
-- Onboarding onto a Compose codebase with known slowness
-
 # Auditing Compose Performance — the Measure → Diagnose → Fix → Verify orchestrator
 
 This is the highest-level entry point in the `compose-performance-skills` library. When the developer's symptom is broad — "the app feels sluggish", "scroll is rough everywhere", "we're starting a perf sprint", "where do we even start?" — Claude enters here. The orchestrator does **NOT** replace the 25 focused skills; it sequences them through a four-phase loop and produces a written audit report at the end.

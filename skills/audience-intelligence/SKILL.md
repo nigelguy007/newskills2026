@@ -4,12 +4,6 @@ description: Builds buyer personas, Jobs-to-be-Done maps, RFM, behavioral, and l
 license: MIT
 ---
 
-## When to use
-
-- Defining three to five personas across demographic and behavioral dimensions
-- Mapping the roles in a B2B buying committee
-- Writing anti-persona exclusion criteria for ad targeting
-
 # Audience Intelligence
 
 ## When to Use This Skill

@@ -13,12 +13,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Explaining why a buyer keeps a familiar supplier despite a cheaper bid
-- Mapping trust and network position in a buyer-supplier or inter-firm network
-- Judging when strong ties have become lock-in or groupthink
-
 # Embeddedness Theory (Granovetter)
 
 ## Overview

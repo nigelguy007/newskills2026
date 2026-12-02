@@ -4,12 +4,6 @@ description: Runs a Blitz API script that takes company domains and returns deci
 license: MIT
 ---
 
-## When to use
-
-- Finding the owner or founder of each domain in an SMB list
-- Adding one or two extra contacts at accounts already built in Prospeo
-- Preparing a named-account (ABM) contact list for outreach
-
 # Blitz List Builder
 
 Prospeo is title-first: "all VPs of Marketing in B2B SaaS." Blitz is domain-first: "for each of these 500 restaurant domains, find the owner."

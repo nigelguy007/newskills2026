@@ -4,12 +4,6 @@ description: 'Guides how to contribute commands in a VS Code extension: required
 license: MIT
 ---
 
-## When to use
-
-- Adding a new command to a VS Code extension's package.json contributions
-- Adding a button to a Side Bar view title or item context menu
-- Deciding whether a command should appear in the Command Palette
-
 # VS Code extension command contribution
 
 This skill helps you to contribute commands in VS Code extensions

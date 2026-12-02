@@ -5,12 +5,6 @@ allowed-tools: Read, Write, AskUserQuestion, Glob
 license: MIT
 ---
 
-## When to use
-
-- Recording a root cause and fix options before implementing a bug fix
-- Keeping bug fix records uniform in the docs/bfb folder
-- After diagnosis, before the code change begins
-
 # Bug Fix Brief (BFB)
 
 ## Overview

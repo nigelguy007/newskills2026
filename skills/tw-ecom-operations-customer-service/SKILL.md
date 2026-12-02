@@ -20,11 +20,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Writing a customer service SOP and SLA targets for a Taiwan store
-- Drafting a public reply to a viral negative review on PTT or Dcard
-
 # Taiwan E-Commerce Customer Service
 
 > **STATUS: SKELETON** — body pending.

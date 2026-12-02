@@ -16,12 +16,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Planning succession from founder to a returning second-generation successor
-- Resolving a dispute between family members and professional managers
-- Choosing priorities for a company with limited capital and staff
-
 # SME & Family Business Management
 
 ## Positioning

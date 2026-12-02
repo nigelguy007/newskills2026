@@ -28,12 +28,6 @@ metadata:
   - Michael Seibel — Startup Advice
 ---
 
-## When to use
-
-- Preparing a Y Combinator application or interview answers
-- Finding free YC resources and co-founder matching options
-- Planning a launch timed around Hacker News or Demo Day
-
 # YC Ecosystem
 
 ## Overview

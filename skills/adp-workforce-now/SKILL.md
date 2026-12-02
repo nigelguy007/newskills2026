@@ -15,12 +15,6 @@ metadata:
   status: beta
 ---
 
-## When to use
-
-- Listing or syncing ADP Workforce Now employees through Apideck
-- Checking connector coverage before calling an HRIS method
-- Falling back to the Apideck Proxy for an unsupported ADP endpoint
-
 # ADP Workforce Now (via Apideck)
 
 Access ADP Workforce Now through Apideck's **HRIS** unified API — one of 58 HRIS connectors that share the same method surface. Code you write here ports to BambooHR, Workday, Deel and 54 other HRIS connectors by changing a single `serviceId` string. Apideck handles auth, pagination, rate limiting, and retries so you don't write per-tenant ADP Workforce Now plumbing.

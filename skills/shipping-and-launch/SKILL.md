@@ -4,12 +4,6 @@ description: 'Pre-launch checklist and rollout plan for production deploys: code
 license: MIT
 ---
 
-## When to use
-
-- Preparing a first production release of a feature
-- Planning a staged rollout with feature flags and monitoring at each stage
-- Writing a rollback strategy for a risky data or infrastructure migration
-
 # Shipping and Launch
 
 ## Overview

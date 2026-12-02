@@ -4,12 +4,6 @@ description: Guides product KPI selection, metric dashboards, and cohort or rete
 license: MIT
 ---
 
-## When to use
-
-- Defining KPIs and a metric hierarchy for a pre-PMF or growth-stage product
-- Building a cohort retention matrix from event data
-- Checking whether feature adoption or retention is improving over time
-
 # Product Analytics
 
 Define, track, and interpret product metrics across discovery, growth, and mature product stages.

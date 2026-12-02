@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Screening a stock universe for prices below book value
-- Checking debt and asset quality before adding a value position
-- Deciding when a cheap holding should be sold
-
 # Schloss Cigar-Butt Value
 
 Use this skill to apply Walter Schloss-style judgment.

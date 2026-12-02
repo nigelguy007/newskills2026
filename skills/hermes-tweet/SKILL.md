@@ -8,12 +8,6 @@ metadata:
   homepage: https://github.com/Xquik-dev/hermes-tweet#readme
 ---
 
-## When to use
-
-- Installing the Hermes Tweet plugin in a Hermes Agent runtime
-- Researching an X account or tracking mentions of a launch
-- Preparing a tweet action that waits for explicit approval
-
 # Hermes Tweet
 
 Hermes Tweet adds an X/Twitter toolset to Hermes Agent. It is useful for social

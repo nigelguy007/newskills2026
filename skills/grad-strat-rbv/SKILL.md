@@ -12,12 +12,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Auditing which internal assets create lasting advantage
-- Deciding whether to invest in, protect, or divest a resource
-- Testing whether a claimed moat is rare and costly to imitate
-
 # Resource-Based View (RBV)
 
 ## Overview

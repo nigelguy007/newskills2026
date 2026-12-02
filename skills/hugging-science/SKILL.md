@@ -7,12 +7,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Looking up a scientific dataset or pretrained model on the Hugging Face Hub
-- Choosing between candidate models for a chemistry, biology or climate task
-- Calling a scientific demo Space from Python with gradio_client
-
 # Hugging Science
 
 Hugging Science is a curated, LLM-friendly index of scientific datasets, models, blog posts, and interactive demos for ML researchers. Use it when a scientific ML question lands in front of you — it's much higher signal than generic search and the entries are pre-filtered for quality and openness.

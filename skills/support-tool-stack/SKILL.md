@@ -32,12 +32,6 @@ metadata:
   - Klaus/Maestro QA — Support Quality Framework
 ---
 
-## When to use
-
-- Picking a help desk tool for a team at a given revenue stage
-- Migrating support from one platform to another
-- Designing ticket routing, macros and saved replies
-
 # Support Tool Stack
 
 ## Overview

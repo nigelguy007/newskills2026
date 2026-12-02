@@ -4,12 +4,6 @@ description: Test-driven development helper for writing unit tests, generating f
 license: MIT
 ---
 
-## When to use
-
-- Writing unit tests for an existing function or module
-- Working through red-green-refactor on a new feature
-- Generating test fixtures or mocks for a data model
-
 # TDD Guide
 
 Test-driven development skill for generating tests, analyzing coverage, and guiding red-green-refactor workflows across Jest, Pytest, JUnit, and Vitest.

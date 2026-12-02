@@ -6,12 +6,6 @@ allowed-tools: Bash(*), Read, Write, Edit, Grep, Glob, mcp__codex__codex
 license: MIT
 ---
 
-## When to use
-
-- Predicting the strongest rejection paragraph before submitting a theory paper
-- Preparing rebuttal responses to a likely reviewer objection
-- Checking whether headline claims match the proven theorems
-
 # Kill Argument Exercise: Adversarial Attack-Defense Review
 
 > 🔒 **Do not wrap this skill in `/loop`, `/schedule`, or `CronCreate`.** It is

@@ -4,12 +4,6 @@ description: Presents six proven n8n workflow architectures (webhook processing,
 license: MIT
 ---
 
-## When to use
-
-- Choosing a starting architecture before building a new n8n automation
-- Restructuring a slow workflow that processes thousands of items
-- Adding batch splitting and accumulation for a rate-limited API
-
 # n8n Workflow Patterns
 
 Proven architectural patterns for building n8n workflows.

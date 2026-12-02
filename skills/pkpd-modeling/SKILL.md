@@ -10,12 +10,6 @@ metadata:
   last-reviewed: '2026-07-27'
 ---
 
-## When to use
-
-- Deriving AUC, Cmax, lambda_z and clearance from concentration-time data
-- Fitting one- to three-compartment models and checking parameter identifiability
-- Checking an exposure-response relationship or a bioequivalence 90% confidence interval
-
 # Pharmacokinetic and Pharmacodynamic Modelling
 
 ## When to use

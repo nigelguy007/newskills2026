@@ -21,12 +21,6 @@ dependencies:
 - pillow
 ---
 
-## When to use
-
-- Asking an open-source model questions about an uploaded image
-- Generating captions for a batch of product or scene photos
-- Choosing a LLaVA model size against available GPU memory
-
 # LLaVA - Large Language and Vision Assistant
 
 Open-source vision-language model for conversational image understanding.

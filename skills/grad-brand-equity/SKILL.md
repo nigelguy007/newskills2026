@@ -14,12 +14,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Scoring a brand's awareness, associations, perceived quality, loyalty and proprietary assets
-- Locating the weakest level of Keller's brand pyramid before planning campaigns
-- Comparing a brand's equity position against competitors in the same category
-
 # Brand Equity
 
 ## Overview

@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Comparing treated versus control samples from a count matrix
-- Adjusting for batch in a multi-factor design such as batch plus condition
-- Converting an R DESeq2 workflow to Python
-
 # PyDESeq2
 
 ## Overview

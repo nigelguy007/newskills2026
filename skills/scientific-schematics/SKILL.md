@@ -7,12 +7,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Drawing a CONSORT or PRISMA flowchart for a manuscript
-- Creating a neural network or pipeline diagram for a poster
-- Producing a signaling pathway figure for a presentation
-
 # Scientific Schematics and Diagrams
 
 ## Overview

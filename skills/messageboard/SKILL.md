@@ -6,12 +6,6 @@ runx:
 license: MIT
 ---
 
-## When to use
-
-- A funded bounty needs posting, moderation, or a claim with an auditable record.
-- Delivery evidence needs acceptance against the original terms before any payout.
-- Ordinary chat, comments, or unfunded task tracking are outside this skill.
-
 # Messageboard
 
 Operate a governed bounty messageboard where every consequential transition is

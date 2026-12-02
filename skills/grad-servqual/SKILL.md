@@ -13,12 +13,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Building a paired expectation and perception survey for a service
-- Ranking service dimensions by weighted gap scores
-- Diagnosing root causes of dissatisfaction in a service business
-
 # SERVQUAL Model
 
 ## Overview

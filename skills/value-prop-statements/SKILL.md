@@ -4,12 +4,6 @@ description: Generates segment-specific value proposition statements for marketi
 license: MIT
 ---
 
-## When to use
-
-- Writing marketing copy from an existing value proposition
-- Creating segment-specific messages for sales decks
-- Drafting onboarding messages tied to a target segment
-
 # Value Proposition Statements
 
 Generate value proposition statements from existing value propositions for marketing, sales, and onboarding. Creates statements that address target segments, emphasize benefits, and highlight capabilities. Perfect for crafting targeted marketing content, sales presentations, and customer onboarding messages.

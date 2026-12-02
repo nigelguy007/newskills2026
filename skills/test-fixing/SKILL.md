@@ -4,12 +4,6 @@ description: 'Runs the test suite, groups failures by error type, module and roo
 license: Apache-2.0
 ---
 
-## When to use
-
-- A refactor left many ImportError or AttributeError failures
-- CI is red because of test failures and needs a fast fix
-- Asked to make failing tests pass again after a code change
-
 # Test Fixing
 
 Systematically identify and fix all failing tests using smart grouping strategies.

@@ -4,12 +4,6 @@ description: Runs a five-axis code review of a change before merge (correctness,
 license: MIT
 ---
 
-## When to use
-
-- Reviewing a pull request before it merges into a shared branch
-- Evaluating code written by another agent or a teammate
-- Reviewing a bug fix together with its regression test
-
 # Code Review and Quality
 
 ## Overview

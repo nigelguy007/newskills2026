@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Evaluating an investigative short thesis on a company
-- Mapping promoters, related parties or stock promotion around a stock
-- Building an evidence chain for a suspected disclosure failure
-
 # Hindenburg Investigation
 
 Use this skill to apply Hindenburg Research-style judgment.

@@ -4,12 +4,6 @@ description: 'Guides building WCAG 2.2 AA interfaces: semantic HTML, ARIA patter
 license: MIT
 ---
 
-## When to use
-
-- Making a custom dropdown or dialog keyboard accessible
-- Labeling form fields and announcing dynamic updates
-- Honoring reduced-motion and contrast preferences
-
 # Accessibility Compliance
 
 Master accessibility implementation to create inclusive experiences that work for everyone, including users with disabilities.

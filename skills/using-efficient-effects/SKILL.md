@@ -15,12 +15,6 @@ metadata:
   - side-effects
 ---
 
-## When to use
-
-- A LaunchedEffect restarts unexpectedly or holds a stale callback
-- A non-Compose listener needs setup and teardown in a composable
-- Each LazyColumn row needs its own ViewModel instance
-
 # Using Efficient Effects — pick the cheapest correct effect API
 
 Compose ships three effect APIs by default: `LaunchedEffect` (coroutine, restarts on key change), `DisposableEffect` (setup/teardown with a cleanup block), and `SideEffect` (runs on every successful composition). The `skydoves/compose-effects` library adds `RememberedEffect` — a non-coroutine analog of `LaunchedEffect`. Picking the wrong API wastes a coroutine scope, leaks a listener, or silently drops the latest version of a callback. This skill is the decision tree.

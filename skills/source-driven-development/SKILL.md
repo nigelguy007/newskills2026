@@ -4,12 +4,6 @@ description: 'Grounds framework-specific code in official documentation: detects
 license: MIT
 ---
 
-## When to use
-
-- Implementing a form or auth flow in a framework whose APIs changed
-- Checking a Next.js or React pattern against its official reference
-- Adding a dependency where version-specific behavior matters
-
 # Source-Driven Development
 
 ## Overview

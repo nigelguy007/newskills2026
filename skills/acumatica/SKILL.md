@@ -15,12 +15,6 @@ metadata:
   status: beta
 ---
 
-## When to use
-
-- Creating or listing AR invoices and AP bills in Acumatica
-- Posting journal entries through a unified accounting API
-- Checking whether manufacturing data needs the Proxy API
-
 # Acumatica (via Apideck)
 
 Access Acumatica through Apideck's **Accounting** unified API — one of 34 Accounting connectors that share the same method surface. Code you write here ports to Access Financials, banqUP, Campfire and 30 other Accounting connectors by changing a single `serviceId` string. Apideck handles auth, pagination, rate limiting, and retries so you don't write per-tenant Acumatica plumbing.

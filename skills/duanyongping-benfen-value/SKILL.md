@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Deciding whether a business is understandable and worth a long hold
-- Checking whether a quality company's price leaves a margin of safety
-- Writing an investment view with explicit invalidation conditions
-
 # Duan Yongping Benfen Value
 
 Use this skill to apply Duan Yongping (段永平) -style judgment.

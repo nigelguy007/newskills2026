@@ -6,12 +6,6 @@ metadata:
   skill-author: Kuan-lin Huang
 ---
 
-## When to use
-
-- An AnnData object has spliced and unspliced layers from velocyto or STARsolo
-- Inferring which way cells are differentiating from a single snapshot
-- Ordering cells by latent time or finding velocity driver genes
-
 # scVelo — RNA Velocity Analysis
 
 ## Overview

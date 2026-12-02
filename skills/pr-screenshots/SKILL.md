@@ -4,12 +4,6 @@ description: Shows how to embed before-and-after screenshots and annotated image
 license: MIT
 ---
 
-## When to use
-
-- A PR changes layout, styling, charts or UI components
-- Preparing before-and-after pairs at the same viewport width
-- Uploading PR images to Azure DevOps or a GitHub pr-assets branch
-
 # PR Screenshots
 
 Embed before/after screenshots in pull request descriptions so reviewers can see the visual change without checking out the branch.

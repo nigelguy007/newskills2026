@@ -8,12 +8,6 @@ metadata:
   homepage: https://getsocialclaw.com
 ---
 
-## When to use
-
-- Queuing one announcement to several connected accounts for tomorrow
-- Running a five-day drip campaign across X and LinkedIn
-- Pulling post engagement figures 24-48 hours after publishing
-
 # Social Publishing
 
 Agent-first social media publishing via [SocialClaw](https://getsocialclaw.com). One workspace API key, 13 platforms, zero per-platform OAuth setup.

@@ -11,7 +11,7 @@ license: MIT
 
 - Reading or writing items in an existing SharePoint list
 - Creating a new list with typed columns and lookups
-- Connecting a document library to a mobile app
+- Connecting a document library to a Power Apps code app
 
 **📋 Shared Instructions: [shared-instructions.md](${PLUGIN_ROOT}/shared/shared-instructions.md)** - Cross-cutting concerns.
 

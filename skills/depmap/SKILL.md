@@ -6,12 +6,6 @@ metadata:
   skill-author: Kuan-lin Huang
 ---
 
-## When to use
-
-- Checking whether a candidate oncology target is broadly or selectively essential
-- Finding biomarkers that predict knockout sensitivity
-- Comparing co-essentiality of gene pairs
-
 # DepMap — Cancer Dependency Map
 
 ## Overview

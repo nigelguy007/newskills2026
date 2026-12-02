@@ -4,12 +4,6 @@ description: 'Guides contract-first design for REST and GraphQL endpoints, modul
 license: MIT
 ---
 
-## When to use
-
-- Defining endpoints and error responses before implementing a service
-- Reviewing a change to an existing public API for breaking behavior
-- Setting validation boundaries between frontend and backend code
-
 # API and Interface Design
 
 ## Overview

@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Rating players from one-on-one match results
-- Ranking items from pairwise A-versus-B preference votes
-- Choosing a K-factor for faster or steadier rating updates
-
 # Elo Rating System
 
 ## Overview

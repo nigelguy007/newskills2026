@@ -13,12 +13,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Deciding whether to defer or stage an uncertain investment
-- Valuing an abandon or expansion option alongside a near-zero NPV
-- Comparing committed and staged investment strategies
-
 # Real Options
 
 ## Overview

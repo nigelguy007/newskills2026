@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Verifying the x-hookdeck-signature header on a forwarded webhook
-- Debugging a Hookdeck signature verification failure
-- Using Hookdeck event and attempt headers for idempotency
-
 # Hookdeck Event Gateway Webhooks
 
 When webhooks flow through the [Hookdeck Event Gateway](https://github.com/hookdeck/webhook-skills/tree/main/skills/hookdeck-event-gateway), Hookdeck queues and delivers them to your app. Each forwarded request is signed with an `x-hookdeck-signature` header (HMAC SHA-256, base64). Your handler verifies this signature to confirm the request came from Hookdeck.

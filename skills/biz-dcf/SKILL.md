@@ -10,12 +10,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Valuing a company or business unit for an acquisition decision
-- Testing how WACC and terminal growth assumptions move the intrinsic value
-- Estimating fair value per share from projected cash flows
-
 # Discounted Cash Flow (DCF) Valuation
 
 ## Overview

@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Grep, Glob
 license: MIT
 ---
 
-## When to use
-
-- Adding JSDoc comments and TypeDoc configuration to a TypeScript package
-- Writing an architecture decision record for a TypeScript project
-- Setting up a documentation build step in CI for a NestJS or React codebase
-
 # TypeScript Documentation
 
 Generate production-ready TypeScript documentation with layered architecture for multiple audiences. Supports API docs with TypeDoc, ADRs, and framework-specific patterns.

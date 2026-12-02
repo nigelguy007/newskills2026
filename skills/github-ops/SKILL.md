@@ -4,12 +4,6 @@ description: 'Covers day-to-day GitHub work with the gh CLI and the REST and Gra
 license: MIT
 ---
 
-## When to use
-
-- Creating, reviewing or merging a pull request with gh
-- Querying a GitHub REST or GraphQL endpoint
-- Triggering or watching a GitHub Actions workflow run
-
 # GitHub Operations
 
 ## Overview

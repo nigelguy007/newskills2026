@@ -22,12 +22,6 @@ compatible_tools:
 - gemini-cli
 ---
 
-## When to use
-
-- Building the next-year headcount request for a support or CX team
-- Checking whether sustained utilization above 80% puts SLA at risk
-- Sequencing hires across four quarters with ramp and attrition
-
 # capacity-planner
 
 Sizing tool for **ops teams that handle queued work** — Support, CX,

@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Splitting one ad budget across search, social and display campaigns
-- Finding where campaigns hit diminishing returns
-- Rebalancing spend after performance changes
-
 # Ad Budget Allocation Optimization
 
 ## Overview

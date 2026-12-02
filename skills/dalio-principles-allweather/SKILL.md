@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Reviewing an all-weather or risk-parity allocation
-- Positioning a portfolio against the current debt-cycle stage
-- Checking how a holding fits Dalio-style regime analysis
-
 # Dalio Principles All-Weather
 
 Use this skill to apply Ray Dalio-style judgment.

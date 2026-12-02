@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- @ConfigurationProperties values do not bind from application.yml
-- Testing default values or Duration and DataSize conversion
-- Verifying that @Validated configuration fails on a bad value
-
 # Unit Testing Configuration Properties and Profiles
 
 ## Overview

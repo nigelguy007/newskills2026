@@ -4,12 +4,6 @@ description: Scans a Go service to map its services, modules, and per-module Pos
 license: Apache-2.0
 ---
 
-## When to use
-
-- Listing the databases and queues a Go service needs for dispatch registration
-- Generating missing MongoDB index migration files for each module
-- Preparing a new Go service for tenant provisioning
-
 # Service Discovery
 
 ## When to use

@@ -4,12 +4,6 @@ description: Reviews code through documented principles of named engineers (Torv
 license: MIT
 ---
 
-## When to use
-
-- Getting pre-merge feedback on an architecture change through a documented lens
-- Adding a UX-focused reviewer alongside engineering reviewers
-- Checking that generic review findings name a real, sourced principle
-
 # Named-Persona Adversarial Review
 
 > **TL;DR:** Abstract roles find abstract problems. Named engineers with *documented, sourced* philosophies find problems you would actually fix — as long as you cite the real principle and never invent the quote.

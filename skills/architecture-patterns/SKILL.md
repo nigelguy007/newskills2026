@@ -4,12 +4,6 @@ description: Implements Clean Architecture, Hexagonal (ports and adapters), and 
 license: MIT
 ---
 
-## When to use
-
-- Breaking dependency cycles between domain and infrastructure code
-- Designing a new microservice with use cases and ports
-- Writing unit tests that run without a database
-
 # Architecture Patterns
 
 Master proven backend architecture patterns including Clean Architecture, Hexagonal Architecture, and Domain-Driven Design to build maintainable, testable, and scalable systems.

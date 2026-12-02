@@ -13,12 +13,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Judging whether a new entrant with an inferior product is a real disruptive threat
-- Identifying overserved customer segments that an incumbent is ignoring
-- Choosing whether an incumbent should build a separate low-end unit or acquire the entrant
-
 # Disruptive Innovation (Christensen, 1997)
 
 ## Overview

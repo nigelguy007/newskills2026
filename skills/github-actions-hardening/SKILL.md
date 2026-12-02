@@ -4,12 +4,6 @@ description: Security reviewer for .github/workflows files covering script injec
 license: MIT
 ---
 
-## When to use
-
-- Reviewing a workflow for script injection or unsafe triggers
-- Pinning third-party actions to commit SHAs
-- Restricting GITHUB_TOKEN permissions in CI
-
 # GitHub Actions Hardening
 
 A focused security reviewer for GitHub Actions workflows. It reasons about the *Actions-specific*

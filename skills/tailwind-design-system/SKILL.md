@@ -4,12 +4,6 @@ description: Builds a Tailwind CSS v4 design system with CSS-first @theme tokens
 license: MIT
 ---
 
-## When to use
-
-- Defining color, radius and animation tokens with @theme
-- Migrating a tailwind.config file to Tailwind v4 CSS
-- Standardizing button, card or input variants across a codebase
-
 # Tailwind Design System (v4)
 
 Build production-ready design systems with Tailwind CSS v4, including CSS-first configuration, design tokens, component variants, responsive patterns, and accessibility.

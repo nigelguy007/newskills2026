@@ -4,12 +4,6 @@ description: 'Designs multi-agent systems by scoring orchestration patterns (sin
 license: MIT
 ---
 
-## When to use
-
-- Choosing a supervisor, pipeline or swarm pattern for a new agent system
-- Generating provider-ready tool schemas from plain descriptions
-- Finding cost and latency bottlenecks in agent execution logs
-
 # Agent Designer — Multi-Agent System Architecture
 
 Design, schema-generate, and evaluate multi-agent systems with three deterministic tools. The scripts are the workflow — do not freehand an architecture when the planner can score one from requirements.

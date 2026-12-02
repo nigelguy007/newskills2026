@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Grep, Glob, Task, AskUserQuestion, TodoW
 license: MIT
 ---
 
-## When to use
-
-- Resolving issue #42 from fetch through pull request
-- Implementing a GitHub issue from a pasted issue URL
-- Closing an issue with a pull request
-
 # GitHub Issue Resolution Workflow
 
 Structured 8-phase workflow for resolving GitHub issues from description to pull request. Uses `gh` CLI for GitHub API, Context7 for documentation, and coordinates sub-agents for exploration and review.

@@ -4,12 +4,6 @@ description: 'Guides agent context setup for coding work: a persistent rules fil
 license: MIT
 ---
 
-## When to use
-
-- An agent ignores project conventions or invents APIs
-- Setting up CLAUDE.md or AGENTS.md rules for a new repository
-- Deciding what context to load before editing a file
-
 # Context Engineering
 
 ## Overview

@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Building an endpoint that processes Mailgun delivery events
-- Debugging a Mailgun webhook that fails signature verification
-- Separating permanent and temporary bounces from failed events
-
 # Mailgun Webhooks
 
 ## When to Use This Skill

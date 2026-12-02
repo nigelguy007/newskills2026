@@ -14,12 +14,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Checking an ESG claim or net-zero pathway for substance
-- Mapping a business's activities to relevant SDGs
-- Redesigning a product or model toward circular reuse and repair
-
 # Sustainability
 
 ## Overview

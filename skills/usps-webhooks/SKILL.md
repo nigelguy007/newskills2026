@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Setting up a listener for USPS package tracking notifications
-- Debugging X-HMAC verification on USPS deliveries
-- Creating a tracking subscription by Mailer ID or tracking number
-
 # USPS Webhooks
 
 USPS delivers webhooks through the **Subscriptions - Tracking API (v3.2)**. You

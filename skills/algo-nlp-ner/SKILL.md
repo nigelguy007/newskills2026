@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Pulling company and person names out of news or filings
-- Preparing text for a knowledge graph by extracting entities
-- Evaluating entity precision and recall for a specific domain
-
 # Named Entity Recognition
 
 ## Overview

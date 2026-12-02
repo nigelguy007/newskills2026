@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Setting up a webhook endpoint for Bridge open-banking events
-- Debugging a BridgeApi-Signature verification failure
-- Handling payment.transaction.created or user.deleted events
-
 # Bridge API Webhooks
 
 > **Which Bridge?** This skill is for **Bridge API** (`bridgeapi.io`), the

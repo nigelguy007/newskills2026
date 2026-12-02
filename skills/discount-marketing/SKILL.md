@@ -6,12 +6,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Planning a Black Friday or Cyber Monday promotion with margin guardrails
-- Deciding whether a lifetime deal on AppSumo fits cold-start goals
-- Designing redeem codes with unique tracking per campaign
-
 # Strategies: Discount Marketing
 
 Guides discount and promotional pricing strategy for SaaS, e-commerce, and tools. Covers discount structures, lifetime deals (LTD), redeem codes, Black Friday / Cyber Monday, and campaign design. Aligns with **pricing-strategy** (base price structure); discounts apply on top of base pricing.

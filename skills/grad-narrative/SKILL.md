@@ -16,12 +16,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Analyzing an interview in which a participant narrates a career change
-- Examining how a narrator positions themselves as survivor, agent or victim
-- Reading an oral history for turning points, causality and silences
-
 # Narrative Research
 
 ## Overview

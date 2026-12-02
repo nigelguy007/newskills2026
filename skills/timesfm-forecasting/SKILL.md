@@ -8,12 +8,6 @@ metadata:
   skill-version: 1.0.0
 ---
 
-## When to use
-
-- Forecasting weekly demand or sales for many series without custom training
-- Getting prediction intervals for sensor or energy readings
-- Checking that a machine has enough RAM before loading a forecasting model
-
 # TimesFM Forecasting
 
 ## Overview

@@ -13,12 +13,6 @@ tags:
 dependencies: []
 ---
 
-## When to use
-
-- Choosing a new research direction or pivoting between projects
-- Testing whether a half-formed research idea has real potential
-- Preparing a brainstorming session with collaborators on open problems
-
 # Research Idea Brainstorming
 
 Structured frameworks for discovering the next research idea. This skill provides ten complementary ideation lenses that help researchers move from vague curiosity to concrete, defensible research proposals. Each framework targets a different cognitive mode—use them individually or combine them for comprehensive exploration.

@@ -15,12 +15,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Choosing between convergent and explanatory sequential designs for a study
-- Building a joint display that links a survey result with interview themes
-- Using qualitative interviews to develop survey items for a quantitative strand
-
 # Mixed Methods Research
 
 ## Overview

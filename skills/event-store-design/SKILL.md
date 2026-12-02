@@ -4,13 +4,6 @@ description: 'Guides design of event stores for event-sourced systems: stream na
 license: MIT
 ---
 
-## When to use
-
-- Choosing between EventStoreDB, PostgreSQL, Kafka or DynamoDB for events
-- Designing stream IDs and optimistic concurrency for an aggregate
-- Planning event schema versioning and idempotent writes
-- Setting up event store schemas for a scaling system
-
 # Event Store Design
 
 Comprehensive guide to designing event stores for event-sourced applications.

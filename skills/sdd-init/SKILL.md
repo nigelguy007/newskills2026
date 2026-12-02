@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Grep, Glob, Bash, AskUserQuestion
 license: MIT
 ---
 
-## When to use
-
-- Starting Spec-Driven Development in a repository that has no docs/specs folder yet
-- Detecting a project's languages, frameworks and folder conventions before writing specs
-- Re-checking the constitution files after the tech stack changes
-
 # SDD Init Skill
 
 Initialize Spec-Driven Development (SDD) in the current project. Detects tech stack, conventions, architecture patterns, and bootstraps all persistence backends (Constitution + Knowledge Graph).

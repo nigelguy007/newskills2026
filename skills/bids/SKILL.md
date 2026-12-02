@@ -7,12 +7,6 @@ metadata:
   skill-author: Yaroslav Halchenko
 ---
 
-## When to use
-
-- Converting scanner DICOM output into a BIDS-compliant dataset
-- Validating a dataset before uploading it to OpenNeuro or DANDI
-- Querying subjects, sessions, and tasks with PyBIDS
-
 # Brain Imaging Data Structure (BIDS)
 
 ## Overview

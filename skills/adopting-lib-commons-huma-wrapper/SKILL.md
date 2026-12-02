@@ -4,12 +4,6 @@ description: 'Guides a gated migration of a Lerian Go service onto the shared li
 license: Apache-2.0
 ---
 
-## When to use
-
-- Adding Huma OpenAPI 3.1 with RFC 9457 errors to a Go HTTP service
-- Replacing a local openapi or humaerr wrapper with the lib-commons version
-- Not for non-Go services or work with no HTTP API
-
 # Adopt the lib-commons Huma OpenAPI Wrapper
 
 ## When to use

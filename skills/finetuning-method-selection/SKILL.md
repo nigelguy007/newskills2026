@@ -4,12 +4,6 @@ description: 'Decides whether fine-tuning is the right tool and which method fit
 license: MIT
 ---
 
-## When to use
-
-- Deciding whether to fine-tune or use RAG or prompt engineering
-- Choosing between DPO-family preference training and GRPO
-- Sizing continued pretraining from the amount of domain text
-
 # Fine-Tuning Method Selection
 
 This is the router skill for the fine-tuning

@@ -7,13 +7,6 @@ model: opus
 license: MIT
 ---
 
-## When to use
-
-- Changing screens, navigation or design of a generated Power Apps mobile app
-- Adding a Dataverse table or create form to an existing generated app
-- Adding a native capability such as barcode scanning or signature capture
-- Regenerating the static preview after UI changes
-
 **Shared instructions: [shared-instructions.md](../../shared/shared-instructions.md)** — read first.
 
 # Edit App (`/edit-app`)

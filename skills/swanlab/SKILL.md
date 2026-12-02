@@ -21,12 +21,6 @@ dependencies:
 - soundfile>=0.12.0
 ---
 
-## When to use
-
-- Logging loss curves and hyperparameters for a training run
-- Running a local or self-hosted experiment dashboard
-- Comparing runs across seeds, checkpoints or hyperparameters
-
 # SwanLab: Open-Source Experiment Tracking
 
 ## When to Use This Skill

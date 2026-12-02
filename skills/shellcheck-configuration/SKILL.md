@@ -4,12 +4,6 @@ description: 'Configures and runs ShellCheck static analysis for shell scripts: 
 license: MIT
 ---
 
-## When to use
-
-- Adding ShellCheck to a CI pipeline or pre-commit hook
-- Deciding which ShellCheck rules to enable or suppress for a project
-- Working through a batch of shell script warnings
-
 # ShellCheck Configuration and Static Analysis
 
 Comprehensive guidance for configuring and using ShellCheck to improve shell script quality, catch common pitfalls, and enforce best practices through static code analysis.

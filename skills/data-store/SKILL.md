@@ -6,12 +6,6 @@ runx:
 license: MIT
 ---
 
-## When to use
-
-- A graph must keep queue position, review status, or sync cursors between turns
-- A transition must be appended with idempotency and an expected version
-- Switching a logical data source between native SQLite and a hosted provider
-
 # Data Store
 
 Operate durable event state through Runx's typed data operations. This skill

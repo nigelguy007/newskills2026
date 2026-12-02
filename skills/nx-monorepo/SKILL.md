@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Scaffolding a new Nx workspace or generating an app or library
-- Running only affected lint, test and build targets in CI
-- Finding and breaking circular dependencies shown by nx graph
-
 # Nx Monorepo
 
 ## Overview

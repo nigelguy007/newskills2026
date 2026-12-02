@@ -4,12 +4,6 @@ description: 'Read-only checklist that verifies UX specs are complete before tec
 license: Apache-2.0
 ---
 
-## When to use
-
-- Checking wireframes for missing empty, loading, or error states
-- Confirming responsive and accessibility specs exist before the TRD
-- Checking a UI feature's wireframes before writing the technical design
-
 # UX Completeness Validation
 
 Standalone utility — not a gate in any pre-dev track. Verifies that UX specifications are COMPLETE before investing in technical architecture. This is a VALIDATION pass — it checks existing artifacts, does not create new ones.

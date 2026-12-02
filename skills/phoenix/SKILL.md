@@ -17,12 +17,6 @@ dependencies:
 - arize-phoenix>=12.0.0
 ---
 
-## When to use
-
-- Setting up the Phoenix server for LLM tracing
-- Evaluating an LLM app on a dataset
-- Comparing prompts or models in Phoenix experiments
-
 # Phoenix - AI Observability Platform
 
 Open-source AI observability and evaluation platform for LLM applications with tracing, evaluation, datasets, experiments, and real-time monitoring.

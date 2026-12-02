@@ -4,12 +4,6 @@ description: 'Runs the lightweight 4-gate Small Track pre-development workflow f
 license: Apache-2.0
 ---
 
-## When to use
-
-- A single-developer feature under two days that adds no new dependency or data model
-- Running research, PRD and TRD gates before a short implementation
-- Not for features that add services, schemas or new architecture
-
 # Small Track Pre-Dev Workflow (4 Gates)
 
 ## When to use

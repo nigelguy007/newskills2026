@@ -20,11 +20,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Adding a 7-11 or FamilyMart store selector to Taiwan checkout
-- Reconciling cash-on-delivery payments collected at pickup stores
-
 # Convenience Store Pickup (超商取貨)
 
 > **STATUS: SKELETON** — body pending.

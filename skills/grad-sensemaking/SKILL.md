@@ -13,12 +13,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Reviewing how an organization responded to a crisis or failure
-- Explaining why early warning signals were dismissed
-- Tracing how a team's story about an event formed and held
-
 # Weick's Sensemaking Theory
 
 ## Overview

@@ -4,12 +4,6 @@ description: Downloads YouTube videos and HLS (m3u8) streams from hosts such as 
 license: MIT
 ---
 
-## When to use
-
-- Saving a YouTube video at a chosen quality or as audio-only MP3
-- Downloading an m3u8 stream that needs authentication headers
-- Troubleshooting yt-dlp 403 or 'Sign in to confirm' errors
-
 # YouTube Downloader
 
 ## Overview

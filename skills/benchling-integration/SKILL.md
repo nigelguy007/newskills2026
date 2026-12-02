@@ -7,12 +7,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Creating or updating DNA or protein sequences in a Benchling registry
-- Automating inventory transfers or sample containers in Benchling
-- Querying the Benchling Data Warehouse for lab analytics
-
 # Benchling Integration
 
 ## Overview

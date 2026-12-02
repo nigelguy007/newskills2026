@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Finding a protein structure by name or sequence
-- Downloading an mmCIF or PDB coordinate file
-- Pulling resolution or experimental method for an entry
-
 # PDB Database
 
 ## Overview

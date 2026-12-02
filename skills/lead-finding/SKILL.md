@@ -26,12 +26,6 @@ metadata:
   - Gartner Buying Committee Research
 ---
 
-## When to use
-
-- Building a first target list from an ICP definition with no leads yet
-- A current lead source has dried up and new discovery channels are needed
-- Finding two to four decision makers at each target account
-
 # Lead Finding
 
 ## Overview

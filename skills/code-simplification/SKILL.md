@@ -4,12 +4,6 @@ description: Simplifies working code for readability without changing behavior, 
 license: MIT
 ---
 
-## When to use
-
-- A feature works and tests pass but the implementation is hard to follow
-- Deeply nested conditionals or long functions come up in a review
-- Consolidating duplicated logic that built up under deadline pressure
-
 # Code Simplification
 
 > Inspired by the [Claude Code Simplifier plugin](https://github.com/anthropics/claude-plugins-official/blob/main/plugins/code-simplifier/agents/code-simplifier.md). Adapted here as a model-agnostic, process-driven skill for any AI coding agent.

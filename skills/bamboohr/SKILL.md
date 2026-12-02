@@ -14,12 +14,6 @@ metadata:
   verified: true
 ---
 
-## When to use
-
-- Pulling employee or time-off data from BambooHR into an app
-- Troubleshooting missing sensitive fields with a BambooHR API key
-- Writing HRIS unified API code that can switch connectors later
-
 # BambooHR (via Apideck)
 
 Access BambooHR through Apideck's **HRIS** unified API — one of 58 HRIS connectors that share the same method surface. Code you write here ports to Workday, Deel, Hibob and 54 other HRIS connectors by changing a single `serviceId` string. Apideck handles auth, pagination, rate limiting, and retries so you don't write per-tenant BambooHR plumbing.

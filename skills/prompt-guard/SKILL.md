@@ -18,12 +18,6 @@ dependencies:
 - torch
 ---
 
-## When to use
-
-- Screening user chat messages for jailbreak attempts before the LLM call
-- Filtering retrieved RAG documents for embedded instructions
-- Setting a block threshold for user input and a stricter one for third-party data
-
 # Prompt Guard - Prompt Injection & Jailbreak Detection
 
 Prompt Guard is an 86M parameter classifier that detects prompt injections and jailbreak attempts in LLM applications.

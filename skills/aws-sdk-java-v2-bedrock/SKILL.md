@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Adding a foundation model call to a Java service through Bedrock
-- Streaming model output to a client in real time
-- Creating embeddings for a retrieval pipeline in Java
-
 # AWS SDK for Java 2.x - Amazon Bedrock
 
 ## Overview

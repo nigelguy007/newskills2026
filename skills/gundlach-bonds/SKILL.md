@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Reviewing a bond allocation or a duration and curve position
-- Deciding between credit and rates exposure
-- Assessing fixed-income risk with a Gundlach-style lens
-
 # Gundlach Bonds
 
 Use this skill to apply Jeffrey Gundlach-style judgment.

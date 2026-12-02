@@ -13,12 +13,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Deciding whether a startup should target foreign markets from its first year
-- Checking whether a firm has knowledge intensity, founder international experience and a niche focus
-- Choosing which foreign markets to prioritize with limited resources
-
 # Born Global: Resource-Constrained Rapid Internationalization
 
 ## Overview

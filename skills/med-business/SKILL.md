@@ -13,12 +13,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Earnings results, guidance, or an investor-conference transcript needs a news piece.
-- An IPO, merger, or acquisition announcement needs coverage with every figure sourced and labeled.
-- Press releases go to pr-press-release, and investment advice goes to fin-investment-thesis.
-
 # Business & Finance News Reporting
 
 > **This skill specializes med-news-reporter for the business beat.** Read med-news-reporter first for the general 6-step workflow (type selection, material audit, fact-check, balance, ethics, literacy). This file adds **business-beat-specific** discipline on top.

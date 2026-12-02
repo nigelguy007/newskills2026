@@ -4,12 +4,6 @@ description: Explains the transactional outbox pattern across lib-streaming and 
 license: Apache-2.0
 ---
 
-## When to use
-
-- Checking that a database write and its event commit together
-- Finding broker calls made inside database transactions
-- Wiring the outbox relay loop or the OutboxEnvelope format
-
 # ring:using-outbox
 
 ## When to use

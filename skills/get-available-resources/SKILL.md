@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Before loading a dataset that may not fit in memory
-- Choosing a worker count for joblib or multiprocessing
-- Checking whether a GPU backend is available for training
-
 # Get Available Resources
 
 ## Overview

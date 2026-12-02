@@ -4,12 +4,6 @@ description: Finds lookalike companies from three to ten seed domains or a natur
 license: MIT
 ---
 
-## When to use
-
-- Expanding three to ten known customer domains into a larger target list
-- Excluding existing customers and competitors from a lookalike pull
-- Running a 50 to 100 company sample before scaling a discovery pull
-
 # Disco-Like
 
 Lookalike company discovery. Give it 3-10 seed domains you know are a good fit; it returns hundreds of similar companies by domain, industry, and business characteristics. Useful for expanding from a small known-good list to a much bigger TAM without manual research.

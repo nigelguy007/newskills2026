@@ -16,12 +16,6 @@ metadata:
   - compose-stability-analyzer
 ---
 
-## When to use
-
-- A composable re-runs on every parent update instead of skipping
-- Reading Changed, Uncertain or Unknown argument reasons in Layout Inspector
-- Confirming that a stability fix worked in a release build
-
 # Debugging Recompositions — make the invisible visible, then map status to action
 
 Recomposition is invisible by default. A composable that re-runs sixty times a second to redraw an animation looks identical in source to one that should re-run zero times when its parent ticks. Three layers of instrumentation make it visible: **Layout Inspector** recomposition counts and skip counts (Android Studio, debug build), Layout Inspector **Argument Change Reasons** (Hedgehog and later, per-parameter Changed / Unchanged / Uncertain / Static / Unknown classifications), and runtime **`@TraceRecomposition`** from `compose-stability-analyzer` for release / R8 / real-device measurement.

@@ -4,12 +4,6 @@ description: 'Writes Kubernetes security configuration: default-deny and allow-l
 license: MIT
 ---
 
-## When to use
-
-- Adding a default-deny NetworkPolicy to a production namespace
-- Applying restricted Pod Security Standards labels to a namespace
-- Scoping RBAC roles for a service account
-
 # Kubernetes Security Policies
 
 Comprehensive guide for implementing NetworkPolicy, PodSecurityPolicy, RBAC, and Pod Security Standards in Kubernetes.

@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Combining collaborative and content-based recommenders
-- Switching to content features when a user has little history
-- Choosing a hybrid architecture for a production feed
-
 # Hybrid Recommendation System
 
 ## Overview

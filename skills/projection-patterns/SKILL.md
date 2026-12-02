@@ -4,12 +4,6 @@ description: 'Explains building CQRS read models and projections from event stre
 license: MIT
 ---
 
-## When to use
-
-- Building a materialized view for a dashboard from an event store
-- Rebuilding a read model after a schema change
-- Choosing inline versus persistent projections for consistency needs
-
 # Projection Patterns
 
 Comprehensive guide to building projections and read models for event-sourced systems.

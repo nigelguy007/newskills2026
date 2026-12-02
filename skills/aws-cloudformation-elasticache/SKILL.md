@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Bash
 license: MIT
 ---
 
-## When to use
-
-- Adding a Redis cache tier with failover and encryption to a stack
-- Choosing between a single-node cache and a replicated cluster
-- Exporting cache endpoints to application stacks
-
 # AWS CloudFormation ElastiCache
 
 ## Overview

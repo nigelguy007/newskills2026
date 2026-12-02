@@ -23,12 +23,6 @@ dependencies:
 - cosmos-policy @ git+https://github.com/NVlabs/cosmos-policy.git
 ---
 
-## When to use
-
-- Running a LIBERO smoke evaluation of Cosmos Policy on a GPU
-- Setting up headless EGL rendering for robot simulation on a cluster
-- Profiling Cosmos Policy inference latency
-
 # Cosmos Policy Evaluation
 
 Evaluation workflows for NVIDIA Cosmos Policy on LIBERO and RoboCasa simulation environments from the public `cosmos-policy` repository. Covers blank-machine setup, headless GPU evaluation, and inference profiling.

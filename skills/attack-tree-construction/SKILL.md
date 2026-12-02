@@ -4,12 +4,6 @@ description: Builds attack trees that break a root security goal into AND and OR
 license: MIT
 ---
 
-## When to use
-
-- Mapping how an attacker could reach a specific asset
-- Prioritizing defensive spend across attack paths
-- Preparing a red team or penetration test plan
-
 # Attack Tree Construction
 
 Systematic attack path visualization and analysis.

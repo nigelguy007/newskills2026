@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Building a scorecard for loan approval decisions
-- Calibrating predicted default rates by decile
-- Monitoring a credit model for population drift
-
 # Credit Scoring Model
 
 ## Overview

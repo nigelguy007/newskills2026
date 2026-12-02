@@ -4,12 +4,6 @@ description: 'Provides templates for incident response runbooks: a severity tabl
 license: MIT
 ---
 
-## When to use
-
-- Building a payment service outage runbook for on-call use
-- Writing database runbooks for connection pool exhaustion or replication lag
-- Standardizing escalation paths across several engineering teams
-
 # Incident Runbook Templates
 
 Production-ready templates for incident response runbooks covering detection, triage, mitigation, resolution, and communication.

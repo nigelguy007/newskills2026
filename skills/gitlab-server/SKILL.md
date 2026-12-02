@@ -15,12 +15,6 @@ metadata:
   status: beta
 ---
 
-## When to use
-
-- Creating a ticket in an on-prem GitLab server
-- Commenting on an existing GitLab issue through Apideck
-- Calling an unsupported GitLab endpoint through the Apideck proxy
-
 # GitLab server (on-prem) (via Apideck)
 
 Access GitLab server (on-prem) through Apideck's **Issue Tracking** unified API — one of 6 Issue Tracking connectors that share the same method surface. Code you write here ports to Jira, GitHub, GitLab and 2 other Issue Tracking connectors by changing a single `serviceId` string. Apideck handles auth, pagination, rate limiting, and retries so you don't write per-tenant GitLab server (on-prem) plumbing.

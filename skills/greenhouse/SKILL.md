@@ -17,12 +17,6 @@ metadata:
   sandboxAvailable: true
 ---
 
-## When to use
-
-- Listing open jobs or applicants from a Greenhouse account
-- Moving an applicant between pipeline stages through code
-- Checking Greenhouse auth limits before building a sync
-
 # Greenhouse (via Apideck)
 
 Access Greenhouse through Apideck's **ATS** unified API — one of 11 ATS connectors that share the same method surface. Code you write here ports to Workday, Lever, Workable and 7 other ATS connectors by changing a single `serviceId` string. Apideck handles auth, pagination, rate limiting, and retries so you don't write per-tenant Greenhouse plumbing.

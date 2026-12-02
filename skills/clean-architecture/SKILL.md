@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Restructuring a Spring Boot monolith into domain, application and adapter layers
-- Defining ports and adapters for swappable persistence or messaging
-- Modeling entities, value objects and aggregates in Java
-
 # Clean Architecture, Hexagonal Architecture & DDD for Spring Boot
 
 ## Overview

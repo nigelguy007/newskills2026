@@ -4,12 +4,6 @@ description: Parses Conventional Commits from git ranges, computes the next sema
 license: MIT
 ---
 
-## When to use
-
-- Cutting a release and needing the version bump computed from commits
-- Generating CHANGELOG.md entries for a tag range in CI
-- Blocking pull requests whose commit messages break the format
-
 # Changelog Generator
 
 **Tier:** POWERFUL  

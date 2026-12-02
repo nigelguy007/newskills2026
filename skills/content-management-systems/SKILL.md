@@ -4,12 +4,6 @@ description: 'Guides work on CMS platforms (WordPress, Shopify, Drupal, Webflow,
 license: MIT
 ---
 
-## When to use
-
-- Changing a WordPress, Drupal, or Shopify theme template or plugin
-- Adding a field to a CMS editor and tracing it to the render path
-- Fixing media upload or static export permalink problems
-
 # Content Management Systems
 
 Use this skill when the user is working on a content management system or on software that behaves like one.

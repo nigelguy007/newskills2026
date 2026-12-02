@@ -10,12 +10,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Diagnosing a year-over-year drop in return on equity
-- Comparing two retailers or banks on margin, turnover and leverage
-- Deciding which operational lever to pull to raise returns
-
 # DuPont Analysis
 
 ## Overview

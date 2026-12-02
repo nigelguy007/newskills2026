@@ -6,12 +6,6 @@ description: 'Measures and improves models and agents with the Agent Platform Ge
 license: Apache-2.0
 ---
 
-## When to use
-
-- Building an eval dataset from session traces or a DataFrame
-- Choosing or writing LLM-as-judge metrics for an agent
-- Comparing eval results before and after a prompt or code fix
-
 # Agent Platform Eval Flywheel Skill
 
 Help users evaluate and iteratively improve GenAI models and agents using the

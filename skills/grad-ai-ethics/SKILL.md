@@ -15,12 +15,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Reviewing a deployed or planned model for disparate outcomes across groups
-- Deciding which fairness metric to prioritize and documenting the trade-off
-- Specifying the explanations that affected people, regulators and developers each need
-
 # AI Ethics
 
 ## Overview

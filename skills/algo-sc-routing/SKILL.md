@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Planning daily delivery routes for a van fleet
-- Reducing total driving distance across routes
-- Checking vehicle loads against capacity
-
 # Vehicle Routing Problem (VRP)
 
 ## Overview

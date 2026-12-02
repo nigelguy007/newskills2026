@@ -4,12 +4,6 @@ description: 'Writes a markdown development report for a completed epic: collect
 license: Apache-2.0
 ---
 
-## When to use
-
-- After an epic finishes in a dev cycle, at the Gate 10 handoff
-- When a user asks for a development feedback summary
-- Explaining a score below 70 with a root-cause section
-
 # Dev Report — Feedback Loop
 
 ## When to use

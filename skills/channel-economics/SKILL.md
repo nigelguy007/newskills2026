@@ -21,12 +21,6 @@ compatible_tools:
 - gemini-cli
 ---
 
-## When to use
-
-- Quarterly channel review when pipeline is split between direct and partner sales
-- Deciding whether to hire a channel manager
-- Checking whether a partner program's MDF spend paid off
-
 # channel-economics
 
 ## Purpose

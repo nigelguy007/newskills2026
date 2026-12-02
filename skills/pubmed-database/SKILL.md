@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Building a MeSH-based query for a systematic review
-- Batch-downloading abstracts by PMID through E-utilities
-- Filtering to free full-text randomized controlled trials from 2023 to 2024
-
 # PubMed Database
 
 ## Overview

@@ -4,12 +4,6 @@ description: Generated man-page reference card listing options, examples and SEE
 license: MIT
 ---
 
-## When to use
-
-- Looking up git-log or git-diff option syntax
-- Checking the curl -s silent flag or a basic fetch command
-- Verifying the man golden build output during testing
-
 # Golden_Man Man Pages Skill
 
 Use when testing the man golden build

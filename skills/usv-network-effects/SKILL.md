@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Diligence on a marketplace or platform startup
-- Assessing whether a protocol or network has real network effects
-- Screening a network business for defensibility before investing
-
 # USV Network Effects
 
 Use this skill to apply Union Square Ventures-style judgment.

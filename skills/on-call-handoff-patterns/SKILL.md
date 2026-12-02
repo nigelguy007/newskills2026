@@ -4,12 +4,6 @@ description: 'Sets out on-call shift handoff practice: what the outgoing enginee
 license: MIT
 ---
 
-## When to use
-
-- Writing a shift summary that lists active incidents and open investigations
-- Handing off mid-incident so the incoming commander has full context
-- Onboarding an engineer to the on-call rotation for the first time
-
 # On-Call Handoff Patterns
 
 Effective patterns for on-call shift transitions, ensuring continuity, context transfer, and reliable incident response across shifts.

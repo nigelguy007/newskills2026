@@ -6,12 +6,6 @@ runx:
 license: MIT
 ---
 
-## When to use
-
-- Running a multi-week mandate with a defined roster and spend caps
-- Dispatching members under scoped grants with human approval gates
-- Not for one-shot tasks; call the member skills directly
-
 # Agency
 
 Run a standing, accountable team toward a mandate, one governed turn at a time.

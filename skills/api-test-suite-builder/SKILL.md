@@ -4,12 +4,6 @@ description: Scans Next.js, Express, FastAPI and Django REST route files to list
 license: MIT
 ---
 
-## When to use
-
-- Generating baseline tests for an API that has no test coverage
-- Creating an auth test matrix for every authenticated endpoint
-- Scaffolding route tests before implementing a new endpoint
-
 # API Test Suite Builder
 
 **Tier:** POWERFUL

@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Bash
 license: MIT
 ---
 
-## When to use
-
-- Creating an RDS instance or Aurora cluster inside a VPC stack
-- Setting multi-AZ, backups and encryption in a template
-- Keeping the master password out of the template
-
 # AWS CloudFormation RDS Database
 
 ## Overview

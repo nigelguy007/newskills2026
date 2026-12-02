@@ -4,12 +4,6 @@ description: Analyzes a repository with codebase_analyzer.py and fills an onboar
 license: MIT
 ---
 
-## When to use
-
-- Preparing an onboarding packet for a new hire or contractor
-- Writing a briefing for a tech lead taking over an unfamiliar service
-- Refreshing stale project docs after a large refactor
-
 # Codebase Onboarding
 
 **Tier:** POWERFUL  

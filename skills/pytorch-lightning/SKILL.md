@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Converting a raw PyTorch training script into a LightningModule and Trainer
-- Scaling training across several GPUs or TPUs with a chosen strategy
-- Adding checkpointing, early stopping or experiment logging to training
-
 # PyTorch Lightning
 
 ## Overview

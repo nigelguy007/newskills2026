@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Checking whether paid acquisition channels return more than they cost
-- Estimating payback months for a new customer segment
-- Preparing unit-economics figures for a fundraising or board discussion
-
 # CAC and LTV Analysis
 
 ## Overview

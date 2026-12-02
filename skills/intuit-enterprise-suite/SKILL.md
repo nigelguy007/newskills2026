@@ -14,12 +14,6 @@ metadata:
   verified: true
 ---
 
-## When to use
-
-- Reconciling payments against invoices in Intuit Enterprise Suite
-- Pulling profit-and-loss or balance sheet reports for a multi-entity customer
-- Porting an accounting integration to another Apideck connector
-
 # Intuit Enterprise Suite (via Apideck)
 
 Access Intuit Enterprise Suite through Apideck's **Accounting** unified API — one of 34 Accounting connectors that share the same method surface. Code you write here ports to Access Financials, Acumatica, banqUP and 30 other Accounting connectors by changing a single `serviceId` string. Apideck handles auth, pagination, rate limiting, and retries so you don't write per-tenant Intuit Enterprise Suite plumbing.

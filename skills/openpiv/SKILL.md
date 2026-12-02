@@ -10,12 +10,6 @@ metadata:
   tested-against: openpiv 0.25.4
 ---
 
-## When to use
-
-- Computing a velocity field from a pair of PIV images.
-- Choosing window size, overlap and search area for a PIV run.
-- Deriving vorticity or strain rate from measured velocity data.
-
 # OpenPIV
 
 ## Overview

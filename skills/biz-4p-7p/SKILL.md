@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Planning a product launch or go-to-market for a defined target segment
-- Auditing whether price, channel and promotion tell the same story
-- Extending the mix with People, Process and Physical Evidence for a service business
-
 # Marketing Mix: 4P / 7P
 
 ## Overview

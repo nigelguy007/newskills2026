@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Uploading or downloading objects from a Java service
-- Generating presigned URLs for temporary access
-- Moving large files with multipart uploads or Transfer Manager
-
 # AWS SDK for Java 2.x - Amazon S3
 
 ## Overview

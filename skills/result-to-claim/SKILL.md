@@ -6,11 +6,6 @@ allowed-tools: Bash(*), Read, Grep, Glob, Write, Edit, mcp__codex__codex, mcp__c
 license: MIT
 ---
 
-## When to use
-
-- Experiments are done and the paper's claims need a verdict
-- Finding which claims lack evidence before writing or running ablations
-
 # Result-to-Claim Gate
 
 > 🔒 **Do not wrap this skill in `/loop`, `/schedule`, or `CronCreate`.** It is

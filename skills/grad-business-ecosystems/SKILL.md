@@ -14,12 +14,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Identifying whether a platform ecosystem is expanding, in its authority stage or due for renewal
-- Mapping which partners act as keystone, dominator or niche players
-- Assessing whether a dominant player is eroding the ecosystem's health
-
 # Business Ecosystems (Moore)
 
 ## Overview

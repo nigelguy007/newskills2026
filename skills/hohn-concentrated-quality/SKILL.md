@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Reviewing a concentrated, high-ROIC long position
-- Judging whether a business has real pricing power
-- Considering shareholder engagement on governance or capital allocation
-
 # Hohn Concentrated Quality
 
 Use this skill to apply Chris Hohn-style judgment.

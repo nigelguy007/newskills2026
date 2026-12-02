@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Converting aligned BAM files to normalized bigWig tracks
-- Checking replicate correlation or ChIP enrichment with QC plots
-- Making heatmaps or profiles around genes or peaks
-
 # deepTools: NGS Data Analysis Toolkit
 
 ## Overview

@@ -36,12 +36,6 @@ metadata:
   - Avo — Tracking plan governance and code generation
 ---
 
-## When to use
-
-- Writing an event catalog with triggers, properties and destinations for a SaaS product
-- Aligning marketing pixels and product analytics on one event taxonomy
-- Auditing ad-hoc tracking that fires inconsistently or has no owners
-
 # Analytics Tracking Plan
 
 ## Overview

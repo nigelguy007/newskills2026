@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Pulling image pixel data from an OMERO dataset for analysis
-- Adding ROIs or tags to microscopy images on an OMERO server
-- Batch-processing a plate or dataset with an OMERO script
-
 # OMERO Integration
 
 ## Overview

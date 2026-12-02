@@ -4,12 +4,6 @@ description: Writes and maintains Architecture Decision Records in MADR format, 
 license: MIT
 ---
 
-## When to use
-
-- Recording a database, framework, or integration pattern choice
-- Documenting trade-offs for a security or API design decision
-- Marking an older ADR as deprecated or superseded
-
 # Architecture Decision Records
 
 Comprehensive patterns for creating, maintaining, and managing Architecture Decision Records (ADRs) that capture the context and rationale behind significant technical decisions.

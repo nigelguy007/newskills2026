@@ -26,12 +26,6 @@ dependencies:
 - deepspeed
 ---
 
-## When to use
-
-- Setting up a Ray cluster and submitting an OpenRLHF PPO or GRPO job.
-- Training a reward model for an RLHF pipeline.
-- Tuning ZeRO-3, vLLM engines or batch sizes for a large RLHF run.
-
 # OpenRLHF - High-Performance RLHF Training
 
 ## Quick start

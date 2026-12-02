@@ -4,12 +4,6 @@ description: Executes an implementation plan by dispatching a fresh implementer 
 license: MIT
 ---
 
-## When to use
-
-- A plan has mostly independent tasks that can run in the current session
-- Each task should get a fresh subagent with its own context and a review afterward
-- Tightly coupled tasks that need manual execution instead
-
 # Subagent-Driven Development
 
 Execute plan by dispatching a fresh implementer subagent per task, a task review (spec compliance + code quality) after each, and a broad whole-branch review at the end.

@@ -5,12 +5,6 @@ argument-hint: File, package, or module to migrate
 license: MIT
 ---
 
-## When to use
-
-- Upgrading a servlet or JPA app to Tomcat 11 or Jakarta EE 10
-- Replacing javax.persistence or javax.validation imports
-- Updating web.xml namespaces during a Jakarta migration
-
 # javax → jakarta Migration Skill
 
 ## When to Use

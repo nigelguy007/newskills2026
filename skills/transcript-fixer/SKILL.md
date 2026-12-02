@@ -4,12 +4,6 @@ description: 'Corrects speech-to-text errors in transcripts and meeting notes: a
 license: MIT
 ---
 
-## When to use
-
-- Cleaning ASR output from meeting recordings, lectures or interviews
-- Fixing garbled person names or product terms in speech-recognized text
-- Saving recurring transcription corrections to a domain dictionary
-
 # Transcript Fixer
 
 **Default mode: Claude's built-in AI (Native AI Correction) — no external API key required.**

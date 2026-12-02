@@ -5,12 +5,6 @@ license: MIT
 compatibility: Requires a free Transloadit account (https://transloadit.com/signup). Uses the @transloadit/mcp-server MCP server or the @transloadit/node CLI.
 ---
 
-## When to use
-
-- Converting uploaded video into adaptive HLS or MP4 renditions
-- Batch-resizing or watermarking product images through a processing pipeline
-- Running OCR on scanned PDFs or extracting audio tracks
-
 # Transloadit Media Processing
 
 Process, transform, and encode media files using Transloadit's cloud infrastructure.

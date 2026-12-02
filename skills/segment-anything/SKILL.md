@@ -16,12 +16,6 @@ dependencies:
 - torch>=1.7.0
 ---
 
-## When to use
-
-- Segmenting arbitrary objects in an image with clicks or bounding boxes
-- Generating masks for every object to build a labeling or training set
-- Choosing a SAM checkpoint size for speed or accuracy
-
 # Segment Anything Model (SAM)
 
 Comprehensive guide to using Meta AI's Segment Anything Model for zero-shot image segmentation.

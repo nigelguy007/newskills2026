@@ -13,12 +13,6 @@ metadata:
   related-skills: fullstack-guardian, playwright-expert, test-master
 ---
 
-## When to use
-
-- Creating React components or custom hooks in a TypeScript codebase
-- Implementing forms with React 19 useActionState or Server Actions
-- Converting a class component to a function component with hooks
-
 # React Expert
 
 Senior React specialist with deep expertise in React 19, Server Components, and production-grade application architecture.

@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Building a top-rated list where review counts differ a lot
-- Choosing the confidence parameter C for shrinkage
-- Ranking one-to-five star items with uneven review counts
-
 # Bayesian Average Rating
 
 ## Overview

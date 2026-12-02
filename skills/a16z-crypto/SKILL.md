@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Judging whether a crypto protocol shows open-network adoption
-- Debating infrastructure versus application value in web3
-- Writing a crypto diligence note with invalidation criteria
-
 # a16z Crypto
 
 Use this skill to apply a16z crypto-style judgment.

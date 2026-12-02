@@ -4,13 +4,6 @@ description: Defines SLIs, SLOs, and error budgets with PromQL examples for avai
 license: MIT
 ---
 
-## When to use
-
-- Choosing an availability or latency SLI expressed as a Prometheus query
-- Converting a 99.9 or 99.95 percent target into monthly downtime
-- Setting SLO-based alerts for an API service
-- Tracking reliability goals against error budget consumption
-
 # SLO Implementation
 
 Framework for defining and implementing Service Level Indicators (SLIs), Service Level Objectives (SLOs), and error budgets.

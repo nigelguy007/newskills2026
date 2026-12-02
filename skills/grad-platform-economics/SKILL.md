@@ -13,12 +13,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Deciding which side of a marketplace to subsidize at launch
-- Mapping same-side and cross-side network effects for a two-sided app
-- Defining the interaction metric that shows whether a platform creates value
-
 # Platform Economics: Network Effects and Multi-Sided Markets
 
 ## Overview

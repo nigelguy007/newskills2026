@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Building a handler for Circle CPN v2 payment or transaction notifications
-- Signature verification fails on X-Circle-Signature or X-Circle-Key-Id
-- Adding HEAD endpoint support for Circle subscription validation
-
 # Circle Webhooks
 
 ## When to Use This Skill

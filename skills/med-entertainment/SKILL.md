@@ -12,12 +12,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Embargoed review material or a screening needs a review that stays within the embargo date.
-- Studio press kits, junket interviews, or PR photos need their source disclosed.
-- Fan content, movie marketing copy, and press releases are outside this skill.
-
 # Entertainment News Reporting
 
 > **This skill specializes med-news-reporter for the entertainment / film & TV beat.** Read med-news-reporter first for the general 6-step workflow (type selection, material audit, fact-check, balance, ethics, literacy). This file adds **entertainment-beat-specific** discipline on top.

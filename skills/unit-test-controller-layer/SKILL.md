@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Testing a REST controller's status code and JSON response with MockMvc
-- Checking that a POST endpoint returns 201 and validates the request body
-- Testing controller request mapping with mocked service dependencies
-
 # Unit Testing REST Controllers with MockMvc
 
 ## Overview

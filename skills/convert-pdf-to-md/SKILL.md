@@ -4,12 +4,6 @@ description: 'Converts .pdf files to Markdown with a bundled script: text and ta
 license: MIT
 ---
 
-## When to use
-
-- Summarizing a PDF paper, report or contract
-- Extracting tables or data from an invoice or form PDF
-- Batch converting a folder of PDFs to Markdown
-
 # Convert PDF to Markdown
 
 ## When to use this skill

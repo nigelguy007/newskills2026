@@ -18,12 +18,6 @@ metadata:
   sandboxAvailable: true
 ---
 
-## When to use
-
-- Creating or reconciling invoices and bills in FreeAgent
-- Listing ledger accounts or journal entries for a UK business
-- Porting an accounting integration across Apideck connectors
-
 # FreeAgent (via Apideck)
 
 Access FreeAgent through Apideck's **Accounting** unified API — one of 34 Accounting connectors that share the same method surface. Code you write here ports to Access Financials, Acumatica, banqUP and 30 other Accounting connectors by changing a single `serviceId` string. Apideck handles auth, pagination, rate limiting, and retries so you don't write per-tenant FreeAgent plumbing.

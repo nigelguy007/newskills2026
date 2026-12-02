@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Evaluating a memecoin's liquidity and holder distribution
-- Comparing a layer-1 with an application token on relative valuation
-- Deciding whether a crypto trade is already crowded and needs an exit
-
 # Ansem Crypto
 
 Use this skill to apply an Ansem-style crypto judgment framework: combine long-term crypto theses, ecosystem rotation, app-token discovery, comparative valuation, technical confirmation, and attention/liquidity reflexivity before the broader market fully prices it.

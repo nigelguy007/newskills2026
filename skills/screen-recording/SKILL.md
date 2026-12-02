@@ -4,12 +4,6 @@ description: 'Creates annotated animated GIF demos of a UI workflow: captures Pl
 license: MIT
 ---
 
-## When to use
-
-- Showing a bug reproduction or fix as a GIF in a pull request
-- Building an annotated walkthrough for release notes
-- Varying frame timing so typing moves fast and final frames linger
-
 # Screen Recording
 
 Create animated GIF demos that show a feature or workflow in action — with annotations, variable timing, and proper pacing. Useful for PR descriptions, documentation, and release notes.

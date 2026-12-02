@@ -4,12 +4,6 @@ description: Runs every quality check on a Go project (lint, vet, imports, forma
 license: Apache-2.0
 ---
 
-## When to use
-
-- Before creating a pull request in a Go module
-- The user wants a quick is-this-ready check on Go code
-- Not for running one command, or inside a dev cycle that already has its own gates
-
 # Code Verification
 
 ## When to use

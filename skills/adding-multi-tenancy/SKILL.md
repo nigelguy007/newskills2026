@@ -4,12 +4,6 @@ description: 'Runs an 11-gate cycle that adds database-per-tenant isolation to a
 license: Apache-2.0
 ---
 
-## When to use
-
-- Adding tenant isolation to an existing Go service
-- Moving routing to tenantId from the JWT with lib-commons v5
-- Not for non-Go projects or organization_id-based soft tenancy
-
 # Multi-Tenant Development Cycle
 
 ## When to use

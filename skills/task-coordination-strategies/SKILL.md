@@ -5,12 +5,6 @@ version: 1.0.2
 license: MIT
 ---
 
-## When to use
-
-- Splitting a large task into parts that agents can run in parallel
-- Mapping which tasks block others and finding the critical path
-- Writing task descriptions with owned files and acceptance criteria
-
 # Task Coordination Strategies
 
 Strategies for decomposing complex tasks into parallelizable units, designing dependency graphs, writing effective task descriptions, and monitoring workload across agent teams.

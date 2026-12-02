@@ -19,12 +19,6 @@ dependencies:
 - torch
 ---
 
-## When to use
-
-- Sharding a model whose parameters and optimizer state exceed one GPU's memory
-- Converting a training loop from FSDP1 or DDP to FSDP2
-- Saving and loading distributed checkpoints for a sharded model
-
 # Skill: Use PyTorch FSDP2 (`fully_shard`) correctly in a training script
 
 This skill teaches a coding agent how to **add PyTorch FSDP2** to a training loop with correct initialization, sharding, mixed precision/offload configuration, and checkpointing.

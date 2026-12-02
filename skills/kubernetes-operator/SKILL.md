@@ -25,12 +25,6 @@ compatible_tools:
 - gemini-cli
 ---
 
-## When to use
-
-- Designing a new CRD and controller for a custom Kubernetes resource
-- Reviewing a reconcile function for missing finalizers or missing requeue on errors
-- Choosing between controller-runtime, kubebuilder, operator-sdk and KOPF
-
 # Kubernetes Operator
 
 Build operators that reconcile correctly. Most operator bugs are not Kubernetes bugs — they are reconcile-loop bugs: missing finalizers, blocking calls, no requeue on transient errors, status drift, RBAC over-grants. This skill catches them deterministically before they reach a cluster.

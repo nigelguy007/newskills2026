@@ -21,12 +21,6 @@ dependencies:
 - vllm
 ---
 
-## When to use
-
-- Scoring a fine-tuned checkpoint against MMLU and GSM8K
-- Comparing two models on the same academic task suite
-- Tracking benchmark scores across training checkpoints
-
 # lm-evaluation-harness - LLM Benchmarking
 
 ## Quick start

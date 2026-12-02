@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Writing a pipetting protocol for a Hamilton STAR deck
-- Simulating a protocol without hardware before a run
-- Reading a CLARIOstar plate after a liquid handling step
-
 # PyLabRobot
 
 ## Overview

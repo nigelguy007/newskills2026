@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Creating an endpoint for Clerk user lifecycle events
-- Signature verification fails on svix headers from Clerk
-- Handling session.created or organization.created notifications
-
 # Clerk Webhooks
 
 ## When to Use This Skill

@@ -13,12 +13,6 @@ metadata:
   related-skills: fullstack-guardian, fastapi-expert, test-master, django-storages-s3
 ---
 
-## When to use
-
-- Designing Django models with indexes and relationships
-- Writing DRF serializers and viewsets with permission classes
-- Fixing N+1 query problems with select_related or prefetch_related
-
 # Django Expert
 
 Senior Django specialist with deep expertise in Django 5.0, Django REST Framework, and production-grade web applications.

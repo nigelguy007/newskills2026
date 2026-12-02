@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Assessing whether a crypto protocol or token is a long-duration open network
-- Writing a verdict memo with thesis, risks and missing data for a token
-- Not for guaranteed-return claims or generic hype with no decision to make
-
 # Placeholder Token Networks
 
 Use this skill to apply Placeholder-style judgment.

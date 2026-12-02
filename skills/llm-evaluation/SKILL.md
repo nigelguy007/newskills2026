@@ -4,12 +4,6 @@ description: 'Outlines evaluation strategies for LLM applications: automated met
 license: MIT
 ---
 
-## When to use
-
-- Choosing metrics for a summarization or classification feature
-- Setting up an LLM-as-judge rubric for pairwise comparisons
-- Catching prompt or model regressions before a release
-
 # LLM Evaluation
 
 Master comprehensive evaluation strategies for LLM applications, from automated metrics to human evaluation and A/B testing.

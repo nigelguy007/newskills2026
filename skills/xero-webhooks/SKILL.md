@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Passing Xero's Intent to Receive check when saving the endpoint
-- Debugging a rejected x-xero-signature on incoming events
-- Handling duplicate or batched invoice update events idempotently
-
 # Xero Webhooks
 
 ## When to Use This Skill

@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Reading channel names and metadata from an .fcs file
-- Converting cytometry events to a NumPy array or CSV
-- Writing a new FCS file from processed event data
-
 # FlowIO: Flow Cytometry Standard File Handler
 
 ## Overview

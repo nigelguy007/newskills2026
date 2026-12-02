@@ -4,12 +4,6 @@ description: 'Covers Node.js backend design with Express or Fastify: middleware,
 license: MIT
 ---
 
-## When to use
-
-- Structuring an Express or Fastify REST API with middleware and error handling
-- Adding graceful shutdown, health checks and rate limiting to a Node service
-- Choosing validation and structured logging libraries for a new backend
-
 # Node.js Backend Patterns
 
 Comprehensive guidance for building scalable, maintainable, and production-ready Node.js backend applications with modern frameworks, architectural patterns, and best practices.

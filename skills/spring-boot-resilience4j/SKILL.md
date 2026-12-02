@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash
 license: MIT
 ---
 
-## When to use
-
-- Wrapping a payment API call with a circuit breaker and fallback
-- Adding exponential backoff retry for transient 503 responses
-- Rate limiting an outbound partner API client
-
 # Spring Boot Resilience4j Patterns
 
 ## Overview

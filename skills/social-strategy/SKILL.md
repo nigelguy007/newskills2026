@@ -6,12 +6,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Deciding which platforms to quit when spread across six channels
-- Choosing a single primary social objective for this quarter
-- Resetting a scattered presence before writing content pillars
-
 # Social Strategy
 
 This is the top-level plan: which channels, what for, how to win, and at what cadence. It sits

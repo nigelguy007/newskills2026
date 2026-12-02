@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Looking up how a pharmacogene variant affects a drug
-- Finding CPIC guideline entries for a gene-drug pair
-- Retrieving allele function or phenotype data for precision dosing research
-
 # ClinPGx Database
 
 ## Overview

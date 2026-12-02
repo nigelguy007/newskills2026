@@ -4,12 +4,6 @@ description: 'Sets commit and branch conventions for code changes: short-lived t
 license: MIT
 ---
 
-## When to use
-
-- Splitting work into atomic, reviewable commits
-- Choosing a semantic version bump or writing a changelog
-- Keeping feature branches short-lived against main
-
 # Git Workflow and Versioning
 
 ## Overview

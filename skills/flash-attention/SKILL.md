@@ -22,12 +22,6 @@ dependencies:
 - transformers
 ---
 
-## When to use
-
-- Attention runs out of GPU memory on long sequences
-- Transformer training or inference is slow at more than 512 tokens
-- Verifying Flash Attention speed and accuracy against a baseline
-
 # Flash Attention - Fast Memory-Efficient Attention
 
 ## Quick start

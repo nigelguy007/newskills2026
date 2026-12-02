@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Running pathway enrichment on a list of genes or proteins
-- Looking up participants or reactions for an R-HSA pathway id
-- Mapping expression results to curated human pathways
-
 # Reactome Database
 
 ## Overview

@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- An AWS client in a Java service fails on credentials or region
-- Choosing sync or async clients for concurrency
-- Setting timeouts and retry policy for production
-
 # AWS SDK for Java 2.x Core Patterns
 
 ## Overview

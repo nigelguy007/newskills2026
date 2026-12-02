@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- PayPal webhook signature verification is failing
-- Writing a handler for PAYMENT.CAPTURE.COMPLETED events
-- Choosing postback or offline certificate verification
-
 # PayPal Webhooks
 
 ## When to Use This Skill

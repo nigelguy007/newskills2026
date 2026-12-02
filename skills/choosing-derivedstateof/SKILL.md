@@ -15,12 +15,6 @@ metadata:
   - state
 ---
 
-## When to use
-
-- A scroll position or drag value drives a boolean that recomposes too often
-- A derivedStateOf value never updates after its first composition
-- Deciding whether a string concatenation of two states needs derivedStateOf
-
 # Choosing derivedStateOf — Filter Hot Inputs into Cold Outputs
 
 `derivedStateOf` produces a `State` whose readers only invalidate when the **derived result** changes, even if the input states change far more often. Use it when input frequency exceeds output frequency. Use it for any other shape and it is pure overhead — an extra snapshot subscription with no filtering benefit. This skill teaches Claude when to reach for it, when to refuse, and how to avoid the canonical capture-by-initial-value pitfall.

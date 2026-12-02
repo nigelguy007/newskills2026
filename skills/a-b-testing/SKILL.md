@@ -26,12 +26,6 @@ metadata:
   - Optimizely Statistical Engine
 ---
 
-## When to use
-
-- Planning a split test on cold email subject lines or CTAs
-- Ranking a backlog of experiments with ICE or PIE scores
-- Setting a 30/60/90-day testing roadmap for a GTM funnel
-
 # A/B Testing
 
 ## Overview

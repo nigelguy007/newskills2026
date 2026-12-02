@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Bash
 license: MIT
 ---
 
-## When to use
-
-- Reviewing monthly AWS spend and finding the top cost drivers
-- Cleaning up unattached volumes or old snapshots
-- Choosing between On-Demand, Spot, Reserved Instances and Savings Plans
-
 # AWS Cost Optimization
 
 ## Overview

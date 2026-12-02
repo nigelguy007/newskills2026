@@ -27,12 +27,6 @@ metadata:
   - Winning by Design Data Model
 ---
 
-## When to use
-
-- A lead list has company domains but is missing headcount, titles or emails
-- Deciding which enrichment provider to call first to control cost per record
-- Reconciling conflicting company data from two sources before a CRM load
-
 # Lead Enrichment
 
 ## Overview

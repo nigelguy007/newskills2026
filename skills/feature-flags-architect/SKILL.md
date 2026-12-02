@@ -25,13 +25,6 @@ compatible_tools:
 - gemini-cli
 ---
 
-## When to use
-
-- Asked to 'add a flag' or 'ship behind a flag'
-- Finding stale or orphaned flags in a repo
-- Planning a percentage rollout with a kill switch
-- Choosing between LaunchDarkly, GrowthBook, Unleash or Flipt
-
 # Feature Flags Architect
 
 End-to-end discipline for feature flags: classify them, ship them, ramp them, and retire them. Most teams treat flags as throwaway `if`-statements; this skill treats them as a controlled lifecycle with measurable debt.

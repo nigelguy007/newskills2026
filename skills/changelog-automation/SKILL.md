@@ -4,12 +4,6 @@ description: Covers patterns for automating changelogs and release notes from co
 license: MIT
 ---
 
-## When to use
-
-- Setting up automated release notes in a CI pipeline
-- Choosing a commit message convention for a team repository
-- Adding commitlint checks to pull requests
-
 # Changelog Automation
 
 Patterns and tools for automating changelog generation, release notes, and version management following industry standards.

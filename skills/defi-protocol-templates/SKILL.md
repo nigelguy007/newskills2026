@@ -4,12 +4,6 @@ description: 'Provides Solidity templates for DeFi protocols: a staking rewards 
 license: MIT
 ---
 
-## When to use
-
-- Building a staking contract that distributes rewards per second
-- Starting a constant-product AMM in Solidity
-- Drafting a governance token for a DeFi protocol
-
 # DeFi Protocol Templates
 
 Production-ready templates for common DeFi protocols including staking, AMMs, governance, and flash loans.

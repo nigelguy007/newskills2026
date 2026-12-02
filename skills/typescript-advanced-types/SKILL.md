@@ -4,12 +4,6 @@ description: 'Explains TypeScript advanced typing: generics with constraints, co
 license: MIT
 ---
 
-## When to use
-
-- Writing a reusable generic type or conditional type for a library
-- Building mapped or template literal types for a typed API client
-- Fixing a complex type inference problem in a TypeScript project
-
 # TypeScript Advanced Types
 
 Comprehensive guidance for mastering TypeScript's advanced type system including generics, conditional types, mapped types, template literal types, and utility types for building robust, type-safe applications.

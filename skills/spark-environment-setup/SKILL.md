@@ -4,12 +4,6 @@ description: Sets up an ML training or inference environment on NVIDIA DGX Spark
 license: MIT
 ---
 
-## When to use
-
-- Choosing between an NGC container and bare pip on a DGX Spark
-- Fixing a libcudart or wheel ABI error on aarch64
-- Restoring a Spark training setup after an OS reinstall
-
 # Spark Environment Setup
 
 DGX Spark ships a GB10 Grace Blackwell chip: aarch64 CPU, SM121

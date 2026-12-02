@@ -12,12 +12,6 @@ tags:
 - Project Management
 ---
 
-## When to use
-
-- Starting an AI research question that needs literature, hypotheses and experiments
-- Resuming a project that already has a research-state.yaml file
-- Running many experiment cycles while the user is away
-
 # Autoresearch
 
 Autonomous research orchestration for AI coding agents. You manage the full research lifecycle — from literature survey to published paper — by maintaining structured state, running a two-loop experiment-synthesis cycle, and routing to domain-specific skills for execution.

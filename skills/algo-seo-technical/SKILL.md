@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Diagnosing a failing LCP, INP or CLS score
-- Preloading a hero image to speed up the largest element
-- Reducing layout shift from late-loading ads or images
-
 # Core Web Vitals Optimization
 
 ## Overview

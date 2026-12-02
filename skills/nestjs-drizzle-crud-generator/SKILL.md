@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Glob, Grep, Bash
 license: MIT
 ---
 
-## When to use
-
-- Adding a new database-backed entity such as a product or order to a Nest library
-- Scaffolding the module, DTOs and tests for a simple table in one step
-- Running the TypeScript check and Jest tests on the generated files
-
 # NestJS Drizzle CRUD Generator
 
 ## Overview

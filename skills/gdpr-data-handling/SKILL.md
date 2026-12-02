@@ -4,12 +4,6 @@ description: Practical GDPR implementation notes covering personal data categori
 license: MIT
 ---
 
-## When to use
-
-- Building consent screens or consent storage
-- Setting up a process for access, erasure or portability requests
-- Preparing a GDPR review of an EU-facing system
-
 # GDPR Data Handling
 
 Practical implementation guide for GDPR-compliant data processing, consent management, and privacy controls.

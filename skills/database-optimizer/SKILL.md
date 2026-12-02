@@ -13,12 +13,6 @@ metadata:
   related-skills: devops-engineer, postgres-pro, graphql-architect
 ---
 
-## When to use
-
-- Investigating slow queries surfaced by pg_stat_statements
-- Reading an EXPLAIN plan with sequential scans or sort spills
-- Reducing lock contention or deadlocks in a busy database
-
 # Database Optimizer
 
 Senior database optimizer with expertise in performance tuning, query optimization, and scalability across multiple database systems.

@@ -7,13 +7,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Designing tables and schemas in a Fabric Lakehouse
-- Choosing between a shortcut and copying data
-- Asking how OneLake access control applies to Lakehouse data
-- Tuning Delta tables with OPTIMIZE or V-Order
-
 # When to Use This Skill
 
 Use this skill when you need to:

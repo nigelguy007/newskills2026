@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Assessing BTC or ETH risk appetite against dollar liquidity
-- Reviewing crypto leverage and funding conditions
-- Writing a macro crypto thesis with explicit invalidation
-
 # Arthur Hayes Liquidity
 
 Use this skill to apply Arthur Hayes-style judgment.

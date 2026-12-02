@@ -9,13 +9,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Asked how to randomize subjects or samples into arms
-- Planning a factorial or screening experiment with many factors
-- Needs blocking or stratification to control a nuisance factor
-- Asks how to avoid confounding before collecting data
-
 # Experimental Design
 
 ## Overview

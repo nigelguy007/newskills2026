@@ -4,12 +4,6 @@ description: 'Explains memory-safe programming patterns across Rust, C++, and C:
 license: MIT
 ---
 
-## When to use
-
-- Systems code in C, C++, or Rust needs resource lifetimes made explicit.
-- A use-after-free, double-free, or memory leak needs prevention or debugging.
-- A team is weighing C, C++, and Rust for safety and wants the trade-offs laid out.
-
 # Memory Safety Patterns
 
 Cross-language patterns for memory-safe programming including RAII, ownership, smart pointers, and resource management.

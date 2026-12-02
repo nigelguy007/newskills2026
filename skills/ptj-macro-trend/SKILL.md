@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Checking whether a macro setup is confirmed by the 200-day average
-- Deciding whether to press, probe or cut a macro position
-- Defining the price level at which a macro trade is wrong
-
 # Paul Tudor Jones Macro Trend
 
 Use this skill to apply PTJ-style macro trading: identify major macro/technical turning points, align with trend and liquidity, and prioritize not losing big over being right.

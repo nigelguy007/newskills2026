@@ -5,12 +5,6 @@ version: 1.0.0
 license: MIT
 ---
 
-## When to use
-
-- Implementing the next task from a Conductor track plan.md
-- Running a phase checkpoint before moving to the next phase
-- Deciding how to commit and annotate each completed task
-
 # Workflow Patterns
 
 Guide for implementing tasks using Conductor's TDD workflow, managing phase checkpoints, handling git commits, and executing the verification protocol that ensures quality throughout implementation.

@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Checking the ClinVar classification of a gene variant
-- Annotating a variant call set with clinical significance
-- Judging how much weight a ClinVar review-status rating deserves
-
 # ClinVar Database
 
 ## Overview

@@ -5,12 +5,6 @@ compatibility: Requires ImageMagick installed and available as `magick` on PATH.
 license: MIT
 ---
 
-## When to use
-
-- Batch resizing a folder of photos to a fixed width
-- Reading image dimensions or metadata from the command line
-- Generating wallpaper crops for several screen sizes
-
 # Image Manipulation with ImageMagick
 
 This skill enables image processing and manipulation tasks using ImageMagick

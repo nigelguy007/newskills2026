@@ -4,12 +4,6 @@ description: 'Patterns for governing AI agents: composable policy objects with t
 license: MIT
 ---
 
-## When to use
-
-- Restricting which tools an agent can call with allowlists or blocklists
-- Layering org-wide and per-agent policies with most-restrictive-wins merging
-- Adding approval gates or audit logging to agent tool use
-
 # Agent Governance Patterns
 
 Patterns for adding safety, trust, and policy enforcement to AI agent systems.

@@ -9,12 +9,6 @@ metadata:
   github: https://github.com/connerlambden/bgpt-mcp
 ---
 
-## When to use
-
-- Building an evidence table for a systematic or scoping review
-- Comparing methods and sample sizes across clinical studies
-- Finding quantitative results that abstracts do not report
-
 # BGPT Paper Search
 
 ## Overview

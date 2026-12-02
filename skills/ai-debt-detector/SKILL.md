@@ -4,12 +4,6 @@ description: 'Audits AI-generated code for hidden debt after a generation sessio
 license: MIT
 ---
 
-## When to use
-
-- Auditing a block of AI-generated code of 20 or more lines before merge
-- Checking that imports and API methods actually exist
-- Looking for swallowed errors and missing cleanup in agent output
-
 # AI Debt Detector
 
 ## Overview

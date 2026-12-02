@@ -4,12 +4,6 @@ description: 'Guides creating Helm charts that template and package Kubernetes a
 license: MIT
 ---
 
-## When to use
-
-- Creating a new Helm chart from scratch
-- Packaging a Kubernetes application for reuse across environments
-- Debugging helm template rendering or dependency errors
-
 # Helm Chart Scaffolding
 
 Comprehensive guidance for creating, organizing, and managing Helm charts for packaging and deploying Kubernetes applications.

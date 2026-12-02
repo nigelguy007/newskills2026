@@ -4,12 +4,6 @@ description: Implements data quality validation with Great Expectations suites a
 license: MIT
 ---
 
-## When to use
-
-- Adding validation checks to a data pipeline
-- Writing dbt schema tests for a warehouse model
-- Defining a data contract between producer and consumer teams
-
 # Data Quality Frameworks
 
 Production patterns for implementing data quality with Great Expectations, dbt tests, and data contracts to ensure reliable data pipelines.

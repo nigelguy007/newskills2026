@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Labelling tweets, reviews or comments as positive, neutral or negative in bulk
-- Getting a quick polarity score without training a machine learning model
-- Not suited to sarcasm-heavy text, formal documents or non-English content
-
 # VADER Sentiment Analysis
 
 ## Overview

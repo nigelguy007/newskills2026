@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Completing the verification_token handshake for a new Notion subscription
-- Fixing a Notion signature check that fails after the body was parsed
-- Handling comment.created or page property update events
-
 # Notion Webhooks
 
 ## When to Use This Skill

@@ -5,12 +5,6 @@ allowed-tools: Read
 license: MIT
 ---
 
-## When to use
-
-- Checking whether a pull request passes its SonarQube quality gate
-- Listing blocker and critical issues for one project key
-- Understanding why a Sonar rule flagged a code snippet
-
 # SonarQube MCP Integration
 
 Leverage SonarQube and SonarCloud capabilities directly through the Model Context Protocol (MCP) server to enforce code quality, discover issues, and run pre-push analysis inside the agent workflow.

@@ -4,12 +4,6 @@ description: 'Describes how to build automated subscription billing: recurring c
 license: MIT
 ---
 
-## When to use
-
-- Designing subscription states and renewal logic for a SaaS product
-- Setting up retry and notification steps for failed recurring payments
-- Calculating prorated charges when a customer changes seats or plan mid-cycle
-
 # Billing Automation
 
 Master automated billing systems including recurring billing, invoice generation, dunning management, proration, and tax calculation.

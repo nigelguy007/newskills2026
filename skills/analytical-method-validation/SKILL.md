@@ -10,12 +10,6 @@ metadata:
   last-reviewed: '2026-07-27'
 ---
 
-## When to use
-
-- Writing an HPLC or LC-MS/MS validation protocol with stated acceptance criteria
-- Checking detection limits or calibration linearity from study data
-- Comparing two procedures for equivalence at a pre-set margin
-
 # Analytical Method Validation
 
 ## When to use

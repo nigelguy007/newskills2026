@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Finding microarray or RNA-seq datasets by disease or organism
-- Downloading SOFT or Matrix files for a GSE accession
-- Looking up expression profiles for one gene across studies
-
 # GEO Database
 
 ## Overview

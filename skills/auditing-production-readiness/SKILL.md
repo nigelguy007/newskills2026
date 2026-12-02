@@ -4,12 +4,6 @@ description: Audits a service against Ring engineering standards across up to 44
 license: Apache-2.0
 ---
 
-## When to use
-
-- Before deploying a service to production
-- Periodic security or quality review of an existing codebase
-- Assessing technical debt before a major release
-
 # Production Readiness Audit
 
 ## When to use

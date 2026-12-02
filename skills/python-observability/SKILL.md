@@ -4,12 +4,6 @@ description: 'Covers Python observability: structured JSON logging with structlo
 license: MIT
 ---
 
-## When to use
-
-- Switching application logs to structured JSON with consistent fields
-- Adding request correlation IDs across log lines and trace spans
-- Setting up metrics or tracing to debug a production service
-
 # Python Observability
 
 Instrument Python applications with structured logs, metrics, and traces. When something breaks in production, you need to answer "what, where, and why" without deploying new code.

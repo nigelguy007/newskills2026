@@ -18,12 +18,6 @@ metadata:
   sandboxAvailable: false
 ---
 
-## When to use
-
-- Reading or creating invoices and bills in Clear Books through code
-- Writing one integration that can switch to another accounting connector
-- Checking whether a Clear Books operation is covered before building it
-
 # Clear Books (via Apideck)
 
 Access Clear Books through Apideck's **Accounting** unified API — one of 34 Accounting connectors that share the same method surface. Code you write here ports to Access Financials, Acumatica, banqUP and 30 other Accounting connectors by changing a single `serviceId` string. Apideck handles auth, pagination, rate limiting, and retries so you don't write per-tenant Clear Books plumbing.

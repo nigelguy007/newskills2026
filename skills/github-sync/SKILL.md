@@ -6,12 +6,6 @@ runx:
 license: MIT
 ---
 
-## When to use
-
-- Pulling the next page of open issues with a saved cursor
-- Closing one issue as an approved, read-back-verified write
-- Keeping local tracking state in step with GitHub
-
 # GitHub Sync
 
 Define one bounded synchronization between local Runx state and a GitHub

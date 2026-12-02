@@ -4,12 +4,6 @@ description: Profiles Node.js, Python and Go applications for CPU, memory and I/
 license: MIT
 ---
 
-## When to use
-
-- An endpoint is slow and the bottleneck is unknown
-- Memory grows over time in production
-- Bundle size grew after adding dependencies
-
 # Performance Profiler
 
 **Tier:** POWERFUL  

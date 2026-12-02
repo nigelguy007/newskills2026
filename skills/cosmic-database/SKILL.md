@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Downloading somatic mutation data for a cancer genomics analysis
-- Getting the Cancer Gene Census list of cancer genes
-- Looking up mutational signatures or drug resistance mutations
-
 # COSMIC Database
 
 ## Overview

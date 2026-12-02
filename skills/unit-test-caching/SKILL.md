@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- A @Cacheable method appears to hit the database on every call
-- Testing that @CacheEvict removes a cached entry
-- Verifying cache key generation or unless and condition clauses
-
 # Unit Testing Spring Caching
 
 ## Overview

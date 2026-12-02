@@ -4,12 +4,6 @@ description: 'Guides writing National Social Science Fund of China (NSSFC) annua
 license: MIT
 ---
 
-## When to use
-
-- Writing the 300-character topic statement that opens a social science application
-- Anonymizing the review copy (活页) so no author or institution appears
-- Checking indirect costs against the 40% cap in the budget estimate
-
 ---
 name: nssfc-proposal
 description: Write annual project applications for the National Social Science Fund of China (NSSFC, 国家社会科学基金), based on the official 2025 template from the National Office for Philosophy and Social Sciences. Covers four project types: Key Project (A), General Project (B), Youth Project (C) and Western Region Project (X). Provides a phased writing workflow with modules for the data sheet, topic statement (300 characters), topic rationale, research content, innovations, research foundation, budget estimate and anonymized review copy (活页). Includes literature search strategies for the social sciences and a quality self-check list. Tool-neutral; works with Claude Code / Cursor / Codex / OpenClaw / Gemini CLI. Trigger terms: 国家社会科学基金, 国社科, 社科基金, NSSFC, philosophy and social sciences, key project, general project, youth project, western region project, social science application, 活页

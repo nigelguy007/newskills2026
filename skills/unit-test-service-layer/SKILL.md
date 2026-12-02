@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Unit testing a @Service class with a mocked repository
-- Verifying a service calls save or sendWelcomeEmail with the right arguments
-- Testing that a service throws when a repository returns empty
-
 # Unit Testing Service Layer with Mockito
 
 ## Overview

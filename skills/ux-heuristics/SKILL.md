@@ -7,12 +7,6 @@ metadata:
   version: 1.6.0
 ---
 
-## When to use
-
-- Auditing navigation labels, orientation, or information architecture
-- Improving form-completion rates in a sign-up or checkout form
-- Checking an interface for dark patterns or misleading labels
-
 # UX Heuristics Framework
 
 Practical usability principles for evaluating and improving user interfaces. Users don't read, they scan; they don't make optimal choices, they satisfice; they don't figure out how things work, they muddle through.

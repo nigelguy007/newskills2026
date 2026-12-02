@@ -23,12 +23,6 @@ dependencies:
 - rapids
 ---
 
-## When to use
-
-- Deduplicating or filtering a large Common Crawl style text dataset
-- Setting up a multi-GPU pipeline for image, video or audio training data
-- Redacting PII from a corpus before model training
-
 # NeMo Curator - GPU-Accelerated Data Curation
 
 NVIDIA's toolkit for preparing high-quality training data for LLMs.

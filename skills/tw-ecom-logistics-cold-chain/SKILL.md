@@ -18,11 +18,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Shipping frozen desserts or fresh food from a Taiwan store to customers
-- Choosing cold packs or dry ice for a temperature-sensitive order
-
 # Cold-Chain Logistics
 
 > **STATUS: SKELETON** — body pending.

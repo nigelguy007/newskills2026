@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Forecasting daily traffic or sales with holiday effects
-- Handling missing days and trend changes without manual imputation
-- Running Prophet cross-validation to measure forecast error
-
 # Prophet Forecasting
 
 ## Overview

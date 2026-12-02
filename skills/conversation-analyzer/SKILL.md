@@ -4,12 +4,6 @@ description: Reads Claude Code conversation history from ~/.claude/history.jsonl
 license: Apache-2.0
 ---
 
-## When to use
-
-- Asking what patterns appear in your Claude Code usage
-- Finding repeated requests that could become a skill or script
-- Checking whether vague prompts or unplanned multi-step tasks cause back-and-forth
-
 # Conversation Analyzer
 
 Analyzes your Claude Code conversation history to identify patterns, common mistakes, and workflow improvement opportunities.

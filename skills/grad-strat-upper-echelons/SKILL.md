@@ -13,12 +13,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Profiling a management team to anticipate its strategic direction
-- Assessing whether a CEO change will shift strategy
-- Checking if regulation or board power limits executive influence
-
 # Upper Echelons Theory
 
 ## Overview

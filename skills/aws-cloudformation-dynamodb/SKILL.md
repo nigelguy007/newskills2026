@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Bash
 license: MIT
 ---
 
-## When to use
-
-- Creating a DynamoDB table with GSIs in a stack
-- Setting capacity mode, auto scaling or TTL
-- Enabling streams for change data capture
-
 # AWS CloudFormation DynamoDB Patterns
 
 Provides production-ready NoSQL database infrastructure patterns using AWS CloudFormation templates with DynamoDB tables, GSIs, LSIs, auto-scaling, encryption, TTL, and streams.

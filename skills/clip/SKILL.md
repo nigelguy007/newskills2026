@@ -20,12 +20,6 @@ dependencies:
 - pillow
 ---
 
-## When to use
-
-- Classifying images against text labels without training data
-- Building text-to-image or image-to-text retrieval over a photo set
-- Choosing between CLIP model sizes for speed or accuracy
-
 # CLIP - Contrastive Language-Image Pre-Training
 
 OpenAI's model that understands images from natural language.

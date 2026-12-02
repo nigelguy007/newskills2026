@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Assessing whether a currency or rates trend is self-reinforcing
-- Judging squeeze risk in a crowded macro position
-- Structuring a small probe trade with a defined invalidation level
-
 # Soros Reflexivity
 
 Use this skill to apply George Soros-style reflexivity: identify where participant beliefs and market prices reinforce each other, test whether the feedback loop is unstable, and structure asymmetric macro trades with explicit invalidation.

@@ -13,12 +13,6 @@ metadata:
   related-skills: mcp-developer, api-designer, security-reviewer
 ---
 
-## When to use
-
-- Writing JQL or CQL queries and validating them with a maxResults=1 probe
-- Creating or updating Jira tickets with custom fields
-- Configuring Atlassian MCP authentication without hardcoded tokens
-
 # Atlassian MCP Expert
 
 ## When to Use This Skill

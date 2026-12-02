@@ -4,12 +4,6 @@ description: Writes an OpenAPI 3.1 spec (openapi.yaml) for a large feature from 
 license: Apache-2.0
 ---
 
-## When to use
-
-- A validated TRD for a large feature exposes APIs to clients or other components
-- Generating handlers or client code from a machine-readable spec
-- Defining a shared error envelope and pagination for list endpoints
-
 # API Contract Design — Producing the OpenAPI Spec
 
 ## When to use

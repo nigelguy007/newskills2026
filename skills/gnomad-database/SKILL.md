@@ -6,12 +6,6 @@ metadata:
   skill-author: Kuan-lin Huang
 ---
 
-## When to use
-
-- Checking a variant's allele frequency across ancestries
-- Looking up pLI or LOEUF for a gene
-- Filtering rare loss-of-function variants in a gene
-
 # gnomAD Database
 
 ## Overview

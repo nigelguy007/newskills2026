@@ -23,12 +23,6 @@ permissions:
 license: MIT
 ---
 
-## When to use
-
-- Checking for an existing support ticket before opening a new one
-- Changing ticket status or ownership with an internal note
-- Exporting a Zendesk queue to a report when the user asks for one
-
 # Zendesk
 
 Manage Zendesk tickets, users, and support workflows through the authenticated Zendesk API.

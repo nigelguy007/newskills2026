@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Building keyword relevance ranking for a product catalog
-- Tuning k1 and b parameters on catalog data
-- Checking why a short product title outranks a long description
-
 # BM25 Ranking Function
 
 ## Overview

@@ -14,12 +14,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Tracing how a technology, standard or device came to be adopted or rejected
-- Mapping human and non-human actors and their interests in a controversy
-- Identifying which actants could break a network and where it is fragile
-
 # Actor-Network Theory (ANT)
 
 ## Overview

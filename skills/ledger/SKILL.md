@@ -6,12 +6,6 @@ runx:
 license: MIT
 ---
 
-## When to use
-
-- An auditor needs which runs touched a given scope or skill in a time window
-- Confirming that a stretch of receipt history has an unbroken chain
-- Checking how many actions a principal authorised before a gated step
-
 # Ledger
 
 Answer one audit question against the whole receipt ledger, and prove the chain

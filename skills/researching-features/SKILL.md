@@ -4,11 +4,6 @@ description: 'Pre-development research (Gate 0) for a feature: dispatches three 
 license: Apache-2.0
 ---
 
-## When to use
-
-- Before writing a PRD or TRD for a new feature or modification
-- Grounding a plan in existing code paths with file and line references
-
 # Pre-Dev Research Skill (Gate 0)
 
 ## When to use

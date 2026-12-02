@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Building a design or process FMEA for a product line
-- Prioritizing corrective actions by risk score
-- Preparing an FMEA for IATF 16949 or ISO 13485 audits
-
 # FMEA (Failure Mode and Effects Analysis)
 
 ## Overview

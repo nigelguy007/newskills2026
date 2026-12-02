@@ -19,12 +19,6 @@ dependencies:
 - python-pptx>=0.6.21
 ---
 
-## When to use
-
-- Preparing an oral, spotlight or invited talk for an ML or systems conference
-- Turning a compiled paper into Beamer and PPTX slides with speaker notes
-- Choosing slide counts for a 5-minute versus a 20-minute talk
-
 # Presenting Conference Talks: From Paper to Slides
 
 Generate conference presentation slides from a compiled research paper. Produces both **Beamer LaTeX PDF** (for polished typesetting) and **editable PPTX** (for last-minute adjustments), with speaker notes and an optional talk script.

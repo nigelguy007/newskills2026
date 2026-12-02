@@ -4,12 +4,6 @@ description: Builds an ideal customer profile from research and survey data, cov
 license: MIT
 ---
 
-## When to use
-
-- Analyzing product-market fit survey responses to find the best customers
-- Comparing high-LTV and high-churn customer cohorts
-- Writing jobs-to-be-done and pain points for a target segment
-
 # Ideal Customer Profile
 
 ## Overview

@@ -4,12 +4,6 @@ description: Guides end-to-end test suites in Playwright and Cypress, covering c
 license: MIT
 ---
 
-## When to use
-
-- Writing Playwright or Cypress tests for login, checkout or signup flows
-- Diagnosing flaky E2E tests caused by timeouts or shared data
-- Setting E2E conventions for a team's CI pipeline
-
 # E2E Testing Patterns
 
 Build reliable, fast, and maintainable end-to-end test suites that provide confidence to ship code quickly and catch regressions before users do.

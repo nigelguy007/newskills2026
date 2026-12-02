@@ -21,12 +21,6 @@ dependencies:
 - transformers
 ---
 
-## When to use
-
-- Moving a single-GPU PyTorch training loop to multiple GPUs
-- Turning on FP16 or BF16 mixed precision
-- Choosing DeepSpeed or FSDP without rewriting the training loop
-
 # HuggingFace Accelerate - Unified Distributed Training
 
 ## Quick start

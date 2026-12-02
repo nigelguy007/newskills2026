@@ -13,12 +13,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Checking whether participants gain by misreporting in a proposed auction or matching rule
-- Weighing efficiency against budget balance for a bilateral trading mechanism
-- Designing allocation rules where agents hold private information
-
 # Mechanism Design: Reverse Game Theory and Incentive Compatibility
 
 ## Overview

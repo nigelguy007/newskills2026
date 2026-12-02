@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Converting crystal structure files between CIF, POSCAR and XYZ formats
-- Computing phase diagrams or checking thermodynamic stability of a compound
-- Pulling structures or properties from the Materials Project database
-
 # Pymatgen - Python Materials Genomics
 
 ## Overview

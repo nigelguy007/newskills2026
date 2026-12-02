@@ -24,12 +24,6 @@ dependencies:
 - transformers>=4.53.2
 ---
 
-## When to use
-
-- Fine-tuning a pi0 or pi0.5 policy on a custom robot dataset.
-- Serving an OpenPI checkpoint for websocket inference.
-- Debugging norm stats or GPU memory issues in OpenPI training.
-
 # OpenPI Fine-Tuning and Serving
 
 End-to-end workflows for fine-tuning and serving Physical Intelligence's OpenPI models (pi0, pi0-fast, pi0.5) on robot manipulation tasks from the public `openpi` repository. Covers blank-machine setup, JAX training, PyTorch training, checkpoint conversion, and policy inference serving.

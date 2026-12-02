@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Reading a crypto chart's trend, range and market structure
-- Marking invalidation levels before sizing a crypto position
-- Checking whether leverage flush timing matches the narrative
-
 # Hsaka Crypto TA
 
 Use this skill to apply Hsaka-style judgment.

@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Glob, Grep, WebFetch
 license: MIT
 ---
 
-## When to use
-
-- Exposing a Java service method as a typed tool an LLM can call
-- Returning safe messages when a tool fails or receives invalid arguments
-- Setting timeouts or concurrent execution for slow tools in an agent
-
 # LangChain4j Tool & Function Calling Patterns
 
 Provides patterns for annotating methods as tools, configuring tool executors, registering tools with AI services, validating parameters, and handling tool execution errors in LangChain4j applications.

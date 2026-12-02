@@ -4,12 +4,6 @@ description: Audits a whole Go or TypeScript codebase for needless abstraction, 
 license: Apache-2.0
 ---
 
-## When to use
-
-- A pre-public or post-pivot codebase has accumulated speculative abstractions
-- Finding single-implementation interfaces and adapters that only rename fields
-- Not for reviewing a feature branch diff, which belongs to the code review skill
-
 # Dev Simplify — Whole-Codebase Structural Sweep
 
 ## When to use

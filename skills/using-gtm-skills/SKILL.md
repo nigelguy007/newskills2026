@@ -34,12 +34,6 @@ metadata:
   - Winning by Design — GTM Operating Model
 ---
 
-## When to use
-
-- First install of the gtm-skills repository
-- Choosing which GTM skills to load for a sales or marketing goal
-- Combining several GTM skills into one workflow
-
 # Using gtm-skills
 
 ## Overview

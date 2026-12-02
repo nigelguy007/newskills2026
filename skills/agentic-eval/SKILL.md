@@ -4,12 +4,6 @@ description: 'Patterns for evaluating and improving agent outputs: reflection lo
 license: MIT
 ---
 
-## When to use
-
-- Adding self-critique or reflection to agent generation
-- Building an evaluator-optimizer loop with a quality threshold
-- Refining generated code against test results
-
 # Agentic Evaluation Patterns
 
 Patterns for self-improvement through iterative evaluation and refinement.

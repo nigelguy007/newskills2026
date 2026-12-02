@@ -5,12 +5,6 @@ version: 1.0.2
 license: MIT
 ---
 
-## When to use
-
-- Splitting one feature across two or more implementer agents
-- Deciding file ownership to avoid merge conflicts
-- Choosing vertical slices versus horizontal layers
-
 # Parallel Feature Development
 
 Strategies for decomposing features into parallel work streams, establishing file ownership boundaries, avoiding conflicts, and integrating results from multiple implementer agents.

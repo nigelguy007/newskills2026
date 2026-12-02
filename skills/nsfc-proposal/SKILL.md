@@ -4,12 +4,6 @@ description: 'Guides writing National Natural Science Foundation of China (NSFC)
 license: MIT
 ---
 
-## When to use
-
-- Drafting the opening 500 characters of an NSFC rationale section
-- Checking a proposal against the 2026 page limit and no-standalone-plan rules
-- Organizing five representative works and the personal contribution statement
-
 ---
 name: nsfc-proposal
 description: Write National Natural Science Foundation of China (NSFC) grant proposals, covering the latest 2026 specifications for the Young Scientists Fund (Category C), the Excellent Young Scientists Fund (Category B), and the National Science Fund for Distinguished Young Scholars (Category A). Provides a phased writing workflow for the basic information, abstract, rationale, research content, research foundation, CV, and ethics and AI-assistance declaration modules, with a built-in literature search strategy and a quality self-check checklist. Tool-neutral, compatible with Claude Code / Cursor / Codex / OpenClaw / Gemini CLI. Trigger words: 国家自然科学基金, 国自然, NSFC, 青基, 青年基金, 优青, 杰青, 面上项目, natural science foundation of china, nsfc grant, 青年科学基金申报

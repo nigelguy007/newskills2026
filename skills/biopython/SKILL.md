@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Converting sequence files between FASTA, GenBank and other formats
-- Searching PubMed or GenBank programmatically with Bio.Entrez
-- Writing a batch sequence-processing pipeline in Python
-
 # Biopython: Computational Molecular Biology in Python
 
 ## Overview

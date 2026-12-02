@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Converting @Autowired field injection to constructor parameters
-- Resolving two beans of the same interface with @Qualifier
-- Adding an optional integration without nullable collaborators
-
 # Spring Boot Dependency Injection
 
 ## Overview

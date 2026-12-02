@@ -4,12 +4,6 @@ description: 'Covers Python error handling: validating inputs early with clear m
 license: MIT
 ---
 
-## When to use
-
-- Adding input validation at API or function boundaries
-- Designing custom exception classes for an application or library
-- Processing batches where some items fail and others must still succeed
-
 # Python Error Handling
 
 Build robust Python applications with proper input validation, meaningful exceptions, and graceful failure handling. Good error handling makes debugging easier and systems more reliable.

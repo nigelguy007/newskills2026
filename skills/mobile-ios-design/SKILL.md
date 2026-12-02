@@ -4,12 +4,6 @@ description: 'Guides iOS UI work to Apple''s Human Interface Guidelines with Swi
 license: MIT
 ---
 
-## When to use
-
-- Building a SwiftUI list with NavigationStack and sheet presentation
-- Supporting Dynamic Type and Dark Mode in an existing iOS screen
-- Adapting a layout for iPad pointer input and a larger canvas
-
 # iOS Mobile Design
 
 Master iOS Human Interface Guidelines (HIG) and SwiftUI patterns to build polished, native iOS applications that feel at home on Apple platforms.

@@ -4,12 +4,6 @@ description: Runs the local vardoger CLI to read GitHub Copilot CLI session hist
 license: MIT
 ---
 
-## When to use
-
-- Refreshing Copilot CLI personal instructions from past sessions
-- Checking whether the personalization is stale before re-running
-- Writing project-scoped Copilot instructions from history
-
 # Analyze Copilot CLI history and generate personalized instructions
 
 Drive the local `vardoger` CLI to read the user's GitHub Copilot CLI conversation history, extract behavioral patterns, and write a personalization block into `~/.copilot/copilot-instructions.md`.

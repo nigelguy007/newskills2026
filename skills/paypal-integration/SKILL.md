@@ -4,12 +4,6 @@ description: Guides PayPal payment integration covering Smart Payment Buttons, s
 license: MIT
 ---
 
-## When to use
-
-- Adding PayPal checkout or Smart Payment Buttons
-- Setting up PayPal subscriptions or recurring billing
-- Processing PayPal refunds or IPN notifications
-
 # PayPal Integration
 
 Master PayPal payment integration including Express Checkout, IPN handling, recurring billing, and refund workflows.

@@ -23,12 +23,6 @@ dependencies:
 - accelerate
 ---
 
-## When to use
-
-- Implementing a sparse top-k routed expert layer in PyTorch
-- Configuring DeepSpeed MoE with an expert parallel degree for a large run
-- Diagnosing uneven expert load during MoE training
-
 # MoE Training: Mixture of Experts
 
 ## When to Use This Skill

@@ -10,12 +10,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Deciding whether to enter a new industry or product market
-- Explaining why an industry earns thin margins despite strong demand
-- Assessing how much pricing power suppliers or buyers hold
-
 # Porter's Five Forces Analysis
 
 ## Overview

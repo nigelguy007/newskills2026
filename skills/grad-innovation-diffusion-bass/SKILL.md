@@ -14,12 +14,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Projecting the adoption S-curve and time to peak sales for a new product
-- Deciding between advertising-led and word-of-mouth-led launch spending
-- Estimating p and q from analogous product launches
-
 # Bass Diffusion Model
 
 ## Overview

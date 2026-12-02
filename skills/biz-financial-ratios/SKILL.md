@@ -10,12 +10,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Assessing creditworthiness from a set of financial statements
-- Preparing financial due diligence on a target company
-- Comparing current and liquidity ratios across competitors
-
 # Financial Ratio Analysis
 
 ## Overview

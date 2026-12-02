@@ -7,12 +7,6 @@ metadata:
   source: https://github.com/beingsmit/technical-product-gtm
 ---
 
-## When to use
-
-- Building a partner program or tiering existing partners
-- Deciding whether to build a capability in-house or partner for it
-- Checking whether a proposed partnership has real economic commitment
-
 # Partnership Architecture
 
 Build and scale partner ecosystems that drive revenue and platform adoption. These aren't theory — they're patterns from building partner programs that drove 8-figure ARR and observing partnerships with real economic commitment.

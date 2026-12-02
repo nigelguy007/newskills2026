@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Ranking product results by conversion and ratings, not only keywords
-- Handling new products that have no click history
-- Keeping out-of-stock items out of top results
-
 # E-Commerce Product Ranking
 
 ## Overview

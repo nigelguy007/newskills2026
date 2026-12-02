@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Turning several near-identical test methods into one @ParameterizedTest
-- Running a test over a list of boundary values with @ValueSource
-- Using @CsvSource or @MethodSource for tabular test data
-
 # Parameterized Unit Tests with JUnit 5
 
 ## Overview

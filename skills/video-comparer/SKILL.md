@@ -4,12 +4,6 @@ description: Compares an original and a compressed video with ffmpeg and produce
 license: MIT
 ---
 
-## When to use
-
-- Checking whether a re-encoded video lost visible quality against its source
-- Comparing codecs or bitrate settings with PSNR and SSIM numbers
-- Batch-comparing many original and compressed file pairs into HTML reports
-
 # Video Comparer
 
 ## Overview

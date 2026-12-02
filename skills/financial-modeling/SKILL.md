@@ -36,12 +36,6 @@ metadata:
   - Force Management — Pod Economics & Headcount Planning
 ---
 
-## When to use
-
-- Projecting runway or building a monthly P&L for a SaaS company
-- Planning headcount by role and ramp for the next 18 months
-- Preparing a DCF or ARR bridge for a fundraise or valuation discussion
-
 # SaaS Financial Modeling
 
 ## Overview

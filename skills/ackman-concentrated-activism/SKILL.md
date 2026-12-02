@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Assessing an activist opportunity in a quality business
-- Asking what catalyst would close a valuation gap
-- Writing a concentrated long memo with invalidation criteria
-
 # Ackman Concentrated Activism
 
 Use this skill to apply Bill Ackman-style judgment.

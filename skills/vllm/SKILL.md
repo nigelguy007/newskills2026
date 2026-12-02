@@ -20,12 +20,6 @@ dependencies:
 - transformers
 ---
 
-## When to use
-
-- Deploying a production OpenAI-compatible endpoint for an open-weights model
-- Serving a 30B-70B model across several GPUs with tensor parallelism
-- Tuning inference latency, throughput, or GPU memory use for an LLM
-
 # vLLM - High-Performance LLM Serving
 
 ## Quick start

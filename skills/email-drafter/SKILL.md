@@ -4,12 +4,6 @@ description: Drafts professional emails in the user's own writing style by analy
 license: MIT
 ---
 
-## When to use
-
-- Drafting a follow-up, proposal or status email to a named recipient
-- Replying to an email while matching the user's tone with that person
-- Analyzing how the user usually writes to a given contact
-
 # Email Drafter
 
 Draft professional emails that match your established writing style and tone. Uses WorkIQ to analyze your sent emails and prior correspondence with recipients, then produces context-aware drafts you can review and refine.

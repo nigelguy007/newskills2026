@@ -4,12 +4,6 @@ description: Generates three diverse solutions through parallel subagents with d
 license: Apache-2.0
 ---
 
-## When to use
-
-- Comparing architecture or API design options with trade-offs
-- Choosing among several valid implementation approaches
-- Exploring naming or refactoring strategies before committing
-
 # Ensemble Problem Solving
 
 Generate multiple solutions in parallel by spawning 3 subagents with different approaches, then evaluate and select the best result.

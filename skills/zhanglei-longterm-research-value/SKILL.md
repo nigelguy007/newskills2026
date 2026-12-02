@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Judging whether a company could compound for a decade
-- Writing a long-horizon investment view in this lens
-- Checking valuation against business quality for a China or Asia holding
-
 # Zhang Lei Long-Term Research Value
 
 Use this skill to apply Zhang Lei (张磊) of Hillhouse Capital (高瓴资本)-style judgment.

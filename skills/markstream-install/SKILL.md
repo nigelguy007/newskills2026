@@ -8,12 +8,6 @@ metadata:
   documentation: https://markstream.simonhe.me/
 ---
 
-## When to use
-
-- Adding streaming Markdown rendering to an AI chat interface
-- Fixing missing Markstream styles or an SSR failure in Nuxt or Next.js
-- Replacing another Markdown renderer with a streaming one
-
 # Markstream Install
 
 Integrate the appropriate [Markstream](https://github.com/Simon-He95/markstream-vue) package into an existing application without installing unnecessary optional dependencies or weakening its security defaults.

@@ -20,11 +20,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Designing consent text for a Taiwan store's member signup form
-- Responding to a customer's request for their stored personal data
-
 # E-Commerce PDPA Compliance
 
 > **STATUS: SKELETON** — body pending.

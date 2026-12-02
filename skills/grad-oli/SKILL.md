@@ -14,12 +14,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Deciding whether to open a wholly owned subsidiary abroad or license to a partner
-- Checking whether a firm has the proprietary assets needed to justify FDI
-- Choosing between a joint venture and a wholly owned entry mode
-
 # OLI Paradigm (Dunning, 1977): Eclectic Theory of FDI
 
 ## Overview

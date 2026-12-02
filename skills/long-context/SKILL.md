@@ -22,12 +22,6 @@ dependencies:
 - flash-attn
 ---
 
-## When to use
-
-- Extending a LLaMA or Mistral model beyond its original context length
-- Implementing rotary or ALiBi positional encodings in a custom model
-- Choosing between YaRN and position interpolation for a long-context fine-tune
-
 # Long Context: Extending Transformer Context Windows
 
 ## When to Use This Skill

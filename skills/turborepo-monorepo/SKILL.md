@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Creating a new Turborepo workspace with pnpm and a shared turbo.json
-- Wiring Vitest or Jest tasks so tests run only for affected packages
-- Adding GitHub Actions or GitLab CI steps for a Turborepo monorepo
-
 # Turborepo Monorepo
 
 ## Overview

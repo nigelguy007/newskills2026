@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Judging whether a breakout on an A-share has volume confirmation
-- Checking moving-average alignment before a short-term entry
-- Defining stop and invalidation levels before sizing a position
-
 # Tang Nengtong Short-Term TA
 
 Use this skill to apply Tang Nengtong / 唐能通-style judgment.

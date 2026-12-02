@@ -20,12 +20,6 @@ dependencies:
 - vllm
 ---
 
-## When to use
-
-- Adding a prompt filter in front of an LLM endpoint
-- Checking model responses before they reach end users
-- Mapping LlamaGuard unsafe category codes to block or refusal messages
-
 # LlamaGuard - AI Content Moderation
 
 ## Quick start

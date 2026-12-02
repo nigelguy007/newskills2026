@@ -6,13 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Downloading raw reads or assemblies by ENA accession number
-- Searching ENA for samples or studies matching metadata criteria
-- Bulk-fetching sequence data via FTP or Aspera for a pipeline
-- Cross-referencing ENA records to external databases
-
 # ENA Database
 
 ## Overview

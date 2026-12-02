@@ -4,12 +4,6 @@ description: 'Generates self-contained, Lerian-branded HTML artifacts from fixed
 license: Apache-2.0
 ---
 
-## When to use
-
-- An architecture or flow needs a D2 diagram instead of ASCII art
-- A comparison spans four or more rows or three or more columns
-- A code diff, plan review, or slide deck should open as a visual artifact
-
 # Visual explainer
 
 ## When to use

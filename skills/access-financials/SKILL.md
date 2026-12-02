@@ -15,12 +15,6 @@ metadata:
   status: beta
 ---
 
-## When to use
-
-- Listing or creating sales invoices in Access Financials
-- Reconciling supplier payments against ledger accounts
-- Checking whether an operation is covered before calling it
-
 # Access Financials (via Apideck)
 
 Access Access Financials through Apideck's **Accounting** unified API — one of 34 Accounting connectors that share the same method surface. Code you write here ports to Acumatica, banqUP, Campfire and 30 other Accounting connectors by changing a single `serviceId` string. Apideck handles auth, pagination, rate limiting, and retries so you don't write per-tenant Access Financials plumbing.

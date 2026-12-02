@@ -6,12 +6,6 @@ metadata:
 license: Apache-2.0
 ---
 
-## When to use
-
-- Running a parallel Kubernetes Job with many completions
-- Setting up Kueue ClusterQueues for batch teams
-- Placing tightly coupled HPC pods close together
-
 # GKE Batch & HPC Workloads
 
 This reference covers running batch processing and high-performance computing

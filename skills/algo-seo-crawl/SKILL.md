@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Mapping every page and internal link of a website
-- Building a site audit spider with respectful crawl delays
-- Avoiding crawler traps such as calendar or session URLs
-
 # Web Crawler
 
 ## Overview

@@ -4,12 +4,6 @@ description: Loads project context from GitHub Copilot Spaces through MCP read t
 license: MIT
 ---
 
-## When to use
-
-- Loading a team's shared Copilot space before answering questions
-- Updating a space's general instructions with gh api
-- Listing which Copilot spaces a user can access
-
 # Copilot Spaces
 
 Use Copilot Spaces to bring curated, project-specific context into conversations. A Space is a shared collection of repositories, files, documentation, and instructions that grounds Copilot responses in your team's actual code and knowledge.

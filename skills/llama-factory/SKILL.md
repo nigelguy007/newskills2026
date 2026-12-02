@@ -27,12 +27,6 @@ dependencies:
 - gradio
 ---
 
-## When to use
-
-- Starting a LLaMA-Factory fine-tune of a Qwen or Llama model
-- Choosing between QLoRA bit widths for a memory-limited GPU
-- Setting up multimodal fine-tuning through the WebUI
-
 # Llama-Factory Skill
 
 Comprehensive assistance with llama-factory development, generated from official documentation.

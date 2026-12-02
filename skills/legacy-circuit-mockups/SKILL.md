@@ -4,12 +4,6 @@ description: 'Generates HTML5 Canvas breadboard and circuit mockups for retro co
 license: MIT
 ---
 
-## When to use
-
-- Drawing a breadboard layout for a Ben Eater-style 6502 computer
-- Mocking up a 555 timer LED circuit with component placement
-- Visualising wire connections between 7400-series logic chips
-
 # Legacy Circuit Mockups
 
 A skill for creating breadboard circuit mockups and visual diagrams for retro computing and electronics projects. This skill leverages HTML5 Canvas drawing mechanisms to render interactive circuit layouts featuring vintage components like the 6502 microprocessor, 555 timer ICs, EEPROMs, and 7400-series logic gates.

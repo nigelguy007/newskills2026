@@ -20,12 +20,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Adding TapPay to a web, iOS or Android checkout
-- Enabling Apple Pay, Google Pay or LINE Pay through TapPay
-- Debugging a 3DS 2.0 challenge failure on a TapPay card payment
-
 # TapPay Integration for Taiwan E-Commerce
 
 > **STATUS: SKELETON** — body pending.

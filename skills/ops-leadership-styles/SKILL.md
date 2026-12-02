@@ -15,12 +15,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Analyzing a leader's style in an EMBA leadership case.
-- Taking over a new team and choosing how directive to be.
-- Handling a generational gap or a crisis that needs a different style.
-
 # Leadership Styles Decision Framework
 
 ## Positioning

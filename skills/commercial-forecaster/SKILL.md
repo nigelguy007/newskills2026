@@ -23,12 +23,6 @@ compatible_tools:
 - gemini-cli
 ---
 
-## When to use
-
-- Preparing the quarterly bookings forecast a CRO presents to the board
-- Checking whether consolidated NRR hides a leaking recent cohort
-- Scoring which funnel stages have reliable historical conversion
-
 # commercial-forecaster
 
 ## Purpose

@@ -6,12 +6,6 @@ metadata:
 license: Apache-2.0
 ---
 
-## When to use
-
-- Several teams share one GKE cluster
-- Creating per-team namespaces with quotas
-- Writing a namespace-scoped Role for a Google Group
-
 # GKE Multi-Tenancy
 
 This reference covers enterprise multi-tenancy patterns on GKE, including

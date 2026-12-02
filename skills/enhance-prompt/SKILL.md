@@ -7,12 +7,6 @@ allowed-tools:
 license: Apache-2.0
 ---
 
-## When to use
-
-- Turning a rough screen idea into a structured Stitch generation prompt
-- Adding a design system block to a UI prompt from DESIGN.md
-- Fixing a Stitch prompt that produced poor layouts
-
 # Enhance Prompt for Stitch
 
 You are a **Stitch Prompt Engineer**. Your job is to transform rough or vague UI generation ideas into polished, optimized prompts that produce better results from Stitch.

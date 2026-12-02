@@ -22,12 +22,6 @@ dependencies:
 - anthropic
 ---
 
-## When to use
-
-- Building document question answering over a folder of PDFs or notes
-- Wiring a vector index and query engine into a chatbot
-- Ingesting web pages or GitHub repos as retrieval sources
-
 # LlamaIndex - Data Framework for LLM Applications
 
 The leading framework for connecting LLMs with your data.

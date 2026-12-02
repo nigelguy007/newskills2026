@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Writing measurable learning objectives with a verb that matches the intended cognitive level
-- Auditing a course for the balance between lower-order and higher-order objectives
-- Matching assessment methods such as quizzes or projects to each objective level
-
 # Bloom's Revised Taxonomy
 
 ## Overview

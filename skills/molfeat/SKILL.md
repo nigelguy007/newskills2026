@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Turning a SMILES list into fingerprints for a QSAR or virtual screening model
-- Producing pretrained ChemBERTa embeddings for molecular property prediction
-- Building a scikit-learn pipeline step that featurizes molecules in parallel
-
 # Molfeat - Molecular Featurization Hub
 
 ## Overview

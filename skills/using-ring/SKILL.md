@@ -4,12 +4,6 @@ description: 'Sets Ring''s orchestrator protocol: dispatch specialist or Explore
 license: Apache-2.0
 ---
 
-## When to use
-
-- Starting any conversation in a repo that uses Ring
-- About to read, search, or edit more than three files
-- A request matches an auto-trigger phrase such as 'fix issues' or 'refactor'
-
 # Using Ring (Orchestrator Protocol)
 
 ## When to use

@@ -4,12 +4,6 @@ description: Monitors long agent sessions for drift and context-compaction loss.
 license: MIT
 ---
 
-## When to use
-
-- A multi-step task has passed about 40 tool calls
-- The agent contradicts an earlier decision or drifts on naming conventions
-- Resuming work right after a context compaction event
-
 # Session Guard
 
 ## Overview

@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Estimating whether a campaign's sharing rate pushes R0 above 1
-- Projecting peak sharers and total audience reached over a time window
-- Fitting transmission and recovery rates from early spread data
-
 # Viral Spread Models
 
 ## Overview

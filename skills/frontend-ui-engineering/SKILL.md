@@ -4,12 +4,6 @@ description: 'Rules for building production UI components: colocated file layout
 license: MIT
 ---
 
-## When to use
-
-- Building or modifying component code and page layouts
-- Choosing between local state, context, URL state or a global store
-- Fixing UI that looks generic or inconsistent with the design system
-
 # Frontend UI Engineering
 
 ## Overview

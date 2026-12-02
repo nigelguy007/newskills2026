@@ -31,12 +31,6 @@ metadata:
   - Next.js — React framework for production
 ---
 
-## When to use
-
-- Generating a landing page from a sectioned v0 prompt
-- Iterating on a v0-generated Next.js and Tailwind page
-- Exporting a v0 page to a Next.js project and deploying it to Vercel
-
 # v0 Landing Page Builder
 
 ## Overview

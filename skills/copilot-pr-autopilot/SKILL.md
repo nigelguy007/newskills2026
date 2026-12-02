@@ -4,12 +4,6 @@ description: 'Runs a review loop on a GitHub pull request: requests a Copilot co
 license: MIT
 ---
 
-## When to use
-
-- Working through a batch of Copilot review comments on a PR
-- Running repeated Copilot review rounds until no open threads remain
-- Handing unresolved human-review threads to the merge owner
-
 # Copilot PR Autopilot
 
 Drive any GitHub pull request through repeated rounds of Copilot code

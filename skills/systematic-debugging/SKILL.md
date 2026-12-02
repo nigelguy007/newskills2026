@@ -4,12 +4,6 @@ description: 'Four-phase method for any bug, test failure or unexpected behavior
 license: MIT
 ---
 
-## When to use
-
-- A test fails or a build breaks and the cause is unclear
-- Earlier quick fixes have not worked
-- A multi-component system fails and the failing layer must be found
-
 # Systematic Debugging
 
 ## Overview

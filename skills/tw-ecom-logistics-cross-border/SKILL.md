@@ -19,11 +19,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Comparing DHL, FedEx, UPS or Chunghwa Post for a specific international lane
-- Preparing commercial invoice and packing documents for an export shipment
-
 # Cross-Border Logistics
 
 > **STATUS: SKELETON** — body pending.

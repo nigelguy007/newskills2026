@@ -4,12 +4,6 @@ description: 'Designs or restructures a marketing funnel for a business model: s
 license: MIT
 ---
 
-## When to use
-
-- Designing a funnel for a SaaS, e-commerce or services business
-- Choosing an attribution model for multi-touch conversions
-- Diagnosing drop-off between funnel stages
-
 # Funnel Architect
 
 ## When to Use This Skill

@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Wiring a Token.io webhook endpoint in Express, Next.js or FastAPI
-- Debugging a failing Ed25519 token-signature check on Token.io deliveries
-- Subscribing to Token.io events through PUT /webhook/config
-
 # Token.io Webhooks
 
 ## When to Use This Skill

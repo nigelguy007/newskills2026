@@ -16,12 +16,6 @@ metadata:
   - diagnostics
 ---
 
-## When to use
-
-- Scroll jank or dropped frames traced to recomposition in Compose screens
-- Finding which parameter types are unstable and block skipping
-- Checking whether a performance-sensitive composable is skippable
-
 # Diagnosing Compose Stability — Read the Compiler Reports First
 
 Compose skips recomposition by comparing parameters. When a parameter is unstable, skipping is disabled — this skill tells Claude how to find out which parameters are unstable and why. The output is a prioritized list of unstable types and non-skippable composables; the fix lives in `../stabilizing-compose-types/SKILL.md`.

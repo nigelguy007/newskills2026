@@ -18,12 +18,6 @@ dependencies:
 - langsmith>=0.2.0
 ---
 
-## When to use
-
-- Adding @traceable or a wrapped OpenAI client to see each LLM call and its latency
-- Running evaluators over a dataset to catch prompt regressions
-- Monitoring token usage and errors for a production LLM service
-
 # LangSmith - LLM Observability Platform
 
 Development platform for debugging, evaluating, and monitoring language models and AI applications.

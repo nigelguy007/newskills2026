@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Checking whether a stock is forming a tradable box near its highs
-- Setting a breakout buy trigger and a mechanical stop
-- Deciding whether a failed box should be exited
-
 # Darvas Box
 
 Use this skill to apply Nicolas Darvas-style box trading: find strong stocks making new highs, define the box, buy breakouts above the box, and place stops below the box.

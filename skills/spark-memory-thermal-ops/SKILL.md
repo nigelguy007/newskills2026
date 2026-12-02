@@ -4,12 +4,6 @@ description: Plans unified memory headroom and monitors thermals for long ML job
 license: MIT
 ---
 
-## When to use
-
-- Sizing a 70B QLoRA run against free memory before launch
-- Working an out-of-memory error during model load on a Spark
-- Deciding whether a mid-run slowdown is thermal throttling
-
 # Spark Memory & Thermal Ops
 
 DGX Spark's GB10 chip has one 128GB unified

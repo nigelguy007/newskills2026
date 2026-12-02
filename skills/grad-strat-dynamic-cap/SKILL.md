@@ -14,12 +14,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Judging whether a firm can detect and act on market shifts
-- Explaining why an incumbent with strong resources failed to adapt
-- Choosing which capability to build first for a strategic pivot
-
 # Dynamic Capabilities
 
 ## Overview

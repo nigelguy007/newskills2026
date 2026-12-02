@@ -15,12 +15,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Judging whether a platform will tip to one winner or sustain multihoming
-- Estimating switching costs from data, learning, contracts and complements
-- Choosing penetration pricing or open standards in a standards war
-
 # Network Economics: Network Effects, Critical Mass, Lock-In, and Standards Wars
 
 ## Overview

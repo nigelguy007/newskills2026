@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Matching candidates to positions from ranked preferences on both sides
-- Assigning residents or students to slots where stability is required
-- Checking an existing matching for blocking pairs
-
 # Gale-Shapley Stable Matching
 
 ## Overview

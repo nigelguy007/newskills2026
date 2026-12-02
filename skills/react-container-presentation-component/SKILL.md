@@ -6,12 +6,6 @@ user-invocable: true
 license: MIT
 ---
 
-## When to use
-
-- Creating a new ui or features component in an existing React repo
-- Deciding whether a component belongs in ui or features
-- Generating Storybook stories alongside the component files
-
 # Container/Presentation Component
 
 Use this skill to create a React component under `src/components` that follows the Container/Presentation pattern.

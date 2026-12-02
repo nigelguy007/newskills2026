@@ -4,12 +4,6 @@ description: 'Plans and runs major dependency upgrades: semver review, outdated 
 license: MIT
 ---
 
-## When to use
-
-- Moving a framework to its next major version
-- Resolving peer dependency or version conflicts
-- Sequencing upgrades of related libraries in stages
-
 # Dependency Upgrade
 
 Master major dependency version upgrades, compatibility analysis, staged upgrade strategies, and comprehensive testing approaches.

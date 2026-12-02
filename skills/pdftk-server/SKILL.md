@@ -4,12 +4,6 @@ description: Gives PDFtk Server command-line recipes to merge, split or burst, e
 license: MIT
 ---
 
-## When to use
-
-- Merging several PDFs into one file
-- Splitting a PDF into single pages
-- Adding a watermark or filling a PDF form from the terminal
-
 # PDFtk Server
 
 PDFtk Server is a command-line tool for working with PDF documents. It can merge, split, rotate, encrypt, decrypt, watermark, stamp, fill forms, extract metadata, and manipulate PDFs in a variety of ways.

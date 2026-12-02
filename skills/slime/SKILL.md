@@ -18,13 +18,6 @@ dependencies:
 - transformers>=4.40.0
 ---
 
-## When to use
-
-- Running GRPO post-training on Megatron-LM with SGLang rollouts
-- Writing a custom data generation or filtering workflow for RL samples
-- Training GLM, Qwen3, DeepSeek V3, or Llama 3 with Megatron parallelism
-- Choosing slime over miles or verl for a research RL run
-
 # slime: LLM Post-Training Framework for RL Scaling
 
 slime is an LLM post-training framework from Tsinghua's THUDM team, powering GLM-4.5, GLM-4.6, and GLM-4.7. It connects Megatron-LM for training with SGLang for high-throughput rollout generation.

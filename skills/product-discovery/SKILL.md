@@ -4,12 +4,6 @@ description: 'Structures product discovery: builds an Opportunity Solution Tree,
 license: MIT
 ---
 
-## When to use
-
-- Checking whether a product opportunity is worth building before committing engineers
-- Ranking assumptions by risk and certainty to decide what to test first
-- Planning a discovery sprint with an outcome and an opportunity tree
-
 # Product Discovery
 
 Run structured discovery to identify high-value opportunities and de-risk product bets.

@@ -8,12 +8,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Running many experiments to optimize a model, harness, or prompt against a metric
-- Guarding against overfitting with a separate held-out test evaluator
-- Organizing branching experiments in isolated git worktrees
-
 # Arbor — Autonomous Optimization via Hypothesis Tree Refinement
 
 ## Overview

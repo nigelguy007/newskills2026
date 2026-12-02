@@ -21,12 +21,6 @@ compatible_tools:
 - gemini-cli
 ---
 
-## When to use
-
-- Launching a new SaaS, API or AI product and choosing its first pricing model
-- Analyzing Van Westendorp survey responses to find an acceptable price range
-- Designing or auditing Good-Better-Best tier packaging
-
 # pricing-strategist
 
 ## Purpose

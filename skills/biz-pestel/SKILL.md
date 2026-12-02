@@ -10,12 +10,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Screening a country for regulatory and economic risk before market entry
-- Listing external trends that affect every player in an industry
-- Choosing which macro trends to monitor in the next one to three years
-
 # PESTEL Analysis
 
 ## Overview

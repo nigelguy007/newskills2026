@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Deciding whether a process can meet customer specification limits
-- Comparing capability across machines or time periods
-- Estimating defect PPM from a Cpk value
-
 # Cpk Process Capability Index
 
 ## Overview

@@ -7,12 +7,6 @@ metadata:
   source: https://github.com/beingsmit/technical-product-gtm
 ---
 
-## When to use
-
-- Deciding whether a developer marketplace should be open or curated
-- Building a developer program or student pipeline for a platform
-- Shortening developer onboarding to a first API call
-
 # Developer Ecosystem
 
 Build and scale developer-led adoption through ecosystem programs, community, and partnerships. Focus on what actually drives adoption, not vanity metrics.

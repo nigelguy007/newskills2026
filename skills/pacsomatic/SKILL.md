@@ -9,12 +9,6 @@ metadata:
   upstream-pipeline: https://github.com/nf-core/pacsomatic
 ---
 
-## When to use
-
-- Running a tumor-normal variant pipeline from BAM inputs.
-- Doing a dry-run validation of pacsomatic inputs before launch.
-- Diagnosing a Nextflow or scheduler submission failure.
-
 # pacsomatic
 
 ## Overview

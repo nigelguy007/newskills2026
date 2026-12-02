@@ -4,12 +4,6 @@ description: Routes feature planning through Ring's pre-dev workflow. Chooses th
 license: Apache-2.0
 ---
 
-## When to use
-
-- Starting a feature that needs a written plan before coding
-- Deciding between the Small Track and the Large Track
-- Finding the pre-dev gate skill for a given planning step
-
 # Using Ring PM-Team: Pre-Dev Workflow
 
 ## When to use

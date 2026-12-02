@@ -4,12 +4,6 @@ description: 'Entry-point orchestrator for new cold email operators: asks infras
 license: MIT
 ---
 
-## When to use
-
-- First-time cold email setup on a fresh repository or business profile
-- Starting a new outbound campaign for a new client or product
-- Checking domain, inbox and API key readiness before launching
-
 # Cold Email Kickoff
 
 The single entry point for a fresh user. Replaces "stare at 29 skills and guess which to run first."

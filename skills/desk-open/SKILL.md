@@ -4,12 +4,6 @@ description: Creates a new desk folder in a workshop with a journal.md and a .si
 license: MIT
 ---
 
-## When to use
-
-- Work arrives that does not belong to any existing desk
-- A topic needs its own journal and its own priors
-- Checking whether a named desk already has a live journal before creating one
-
 # Open a Desk
 
 Create a new desk in the workshop with the standard structure.

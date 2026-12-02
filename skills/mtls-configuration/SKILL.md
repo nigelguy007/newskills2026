@@ -4,12 +4,6 @@ description: 'Guides configuring mutual TLS for service-to-service traffic: a ro
 license: MIT
 ---
 
-## When to use
-
-- Rolling out mTLS between microservices from permissive mode to strict
-- Designing a root and intermediate CA layout for workload certificates
-- Debugging a TLS handshake failure between two services
-
 # mTLS Configuration
 
 Comprehensive guide to implementing mutual TLS for zero-trust service mesh communication.

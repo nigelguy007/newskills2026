@@ -19,12 +19,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Adding 街口支付 as a payment option on a web or app checkout
-- Reconciling JKO 幣 rewards or promotions against settled orders
-- Refunding or voiding a JKOPay transaction through the merchant API
-
 # 街口支付 (JKOPay) Integration
 
 > **STATUS: SKELETON** — body pending.

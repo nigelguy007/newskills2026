@@ -5,12 +5,6 @@ version: 1.0.2
 license: MIT
 ---
 
-## When to use
-
-- Merging findings from several reviewers into one report without duplicates
-- Agreeing on Critical, High, Medium and Low severity before a review
-- Choosing which review dimensions apply to an API or frontend change
-
 # Multi-Reviewer Patterns
 
 Patterns for coordinating parallel code reviews across multiple quality dimensions, deduplicating findings, calibrating severity, and producing consolidated reports.

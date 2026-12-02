@@ -7,12 +7,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Drafting an SEO or Google Business Profile audit for a client
-- Writing a proposal or scope of work with price benchmarks
-- Preparing a free prospect audit as a sales lead magnet
-
 # Client Deliverables
 
 > **Default data tool:** LocalSEOData (`localseodata-tool`). Use `business_profile` + `profile_health` + `google_reviews` for quick prospect research (5 credits). Use `local_audit` for comprehensive audit data. Use `local_authority` for a trackable score.

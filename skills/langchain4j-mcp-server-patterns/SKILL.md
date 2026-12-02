@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Glob, Grep, WebFetch
 license: MIT
 ---
 
-## When to use
-
-- Exposing Java methods as MCP tools over stdio or HTTP
-- Filtering which MCP tools an agent may call based on user role or tenant
-- Reviewing an MCP integration for prompt-injection and side-effect risks
-
 # LangChain4j MCP Server Implementation Patterns
 
 ## Overview

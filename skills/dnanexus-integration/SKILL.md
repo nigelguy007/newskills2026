@@ -7,12 +7,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Packaging a genomics pipeline as a DNAnexus applet
-- Uploading FASTQ or BAM files and launching analysis jobs
-- Scripting project and data management with dxpy
-
 # DNAnexus Integration
 
 ## Overview

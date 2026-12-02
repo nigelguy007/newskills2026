@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Scripting backups of a LabArchives notebook with or without attachments
-- Creating or updating notebook entries and attachments through the API
-- Retrieving notebook members, settings or institution notebook IDs
-
 # LabArchives Integration
 
 ## Overview

@@ -45,12 +45,6 @@ metadata:
   - Randy Seidl (Sales Community) — When relationships beat sequences (contrast)
 ---
 
-## When to use
-
-- Mapping email, LinkedIn and call touches across a multi-step cadence
-- Deciding between list-blast and trigger-based outreach
-- Setting daily sending limits and mailbox rotation for an outbound team
-
 # Cold Email Strategy
 
 ## Overview

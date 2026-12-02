@@ -4,12 +4,6 @@ description: 'Configures Turborepo turbo.json pipelines for local and remote cac
 license: MIT
 ---
 
-## When to use
-
-- Setting inputs and outputs so build artifacts restore from cache
-- Enabling Vercel remote caching for CI builds with turbo link
-- Diagnosing cache misses caused by env vars or unexpected inputs
-
 # Turborepo Caching
 
 Production patterns for Turborepo build optimization.

@@ -6,12 +6,6 @@ argument-hint: '[file-pattern=<pattern>] [git-scope=<scope>] [dry-run]'
 license: Apache-2.0
 ---
 
-## When to use
-
-- Cleaning obvious or redundant comments from files changed on this branch
-- Deleting commented-out code blocks left behind after a refactor
-- Previewing comment removals with a dry-run before editing files
-
 # Cleaning Comments
 
 ## When to use

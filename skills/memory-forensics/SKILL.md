@@ -4,12 +4,6 @@ description: 'Guides memory forensics on RAM captures: acquiring volatile memory
 license: MIT
 ---
 
-## When to use
-
-- An incident responder needs to capture RAM from a live system before shutdown.
-- A memory dump needs malware triage using process, network, and injection plugins.
-- Credentials or open files need recovering from process memory in a capture.
-
 # Memory Forensics
 
 Comprehensive techniques for acquiring, analyzing, and extracting artifacts from memory dumps for incident response and malware analysis.

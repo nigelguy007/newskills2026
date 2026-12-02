@@ -13,12 +13,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- A box score, game transcript, or player interview needs a recap or feature.
-- An injury, trade, or suspension needs coverage that separates team statements from verified facts.
-- Betting lines and fantasy picks are outside this skill.
-
 # Sports News Reporting
 
 > **This skill specializes med-news-reporter for the sports beat.** Read med-news-reporter first for the general 6-step workflow (type selection, material audit, fact-check, balance, ethics, literacy). This file adds **sports-beat-specific** discipline on top.

@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Sorting spikes from SpikeGLX or Open Ephys recordings with Kilosort4
-- Checking and correcting probe drift before running spike sorting
-- Filtering sorted units by SNR, ISI violations or presence ratio
-
 # Neuropixels Data Analysis
 
 ## Overview

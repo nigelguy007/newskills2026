@@ -4,12 +4,6 @@ description: Writes a stack-native database schema (schema.sql with CREATE TABLE
 license: Apache-2.0
 ---
 
-## When to use
-
-- A large feature stores new persistent entities after its API contract is set
-- Choosing column types, constraints and indexes for Postgres or Prisma
-- Checking that every persisted API schema has a matching table
-
 # Data Modeling — Producing the Stack-Native Schema
 
 ## When to use

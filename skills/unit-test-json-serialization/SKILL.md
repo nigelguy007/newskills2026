@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Verifying a DTO serializes to the expected JSON field names
-- Testing a custom Jackson serializer or date format
-- Checking @JsonIgnore fields and null handling in JSON
-
 # Unit Testing JSON Serialization with `@JsonTest`
 
 ## Overview

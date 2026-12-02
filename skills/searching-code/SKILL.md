@@ -6,12 +6,6 @@ argument-hint: <search-query> [--cod]
 license: Apache-2.0
 ---
 
-## When to use
-
-- Locating a function, class or pattern with exact file and line references
-- Tracing where a bug or error message originates across files
-- Hunting one vulnerability pattern across a repository (not whole-codebase mapping)
-
 # Searching Code
 
 ## When to use

@@ -20,12 +20,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Accepting credit card, ATM, CVS or LINE Pay payments through NewebPay
-- Setting up 定期定額 recurring billing for a subscription on NewebPay
-- Debugging a TradeSha or AES signature mismatch or a missing NotifyURL callback
-
 # NewebPay Integration Methodology
 
 ## When to use this skill

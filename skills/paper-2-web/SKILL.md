@@ -7,12 +7,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Preparing a conference poster from a LaTeX paper.
-- Creating a project homepage for a preprint.
-- Producing a video abstract from a paper's content.
-
 # Paper2All: Academic Paper Transformation Pipeline
 
 ## Overview

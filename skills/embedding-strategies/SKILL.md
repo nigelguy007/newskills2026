@@ -4,13 +4,6 @@ description: 'Guides choice and tuning of embedding models for semantic search a
 license: MIT
 ---
 
-## When to use
-
-- Picking an embedding model for a retrieval or RAG pipeline
-- Choosing chunk size and overlap for long documents
-- Reducing embedding dimensions or cost for a large corpus
-- Selecting a model for multilingual or code search
-
 # Embedding Strategies
 
 Guide to selecting and optimizing embedding models for vector search applications.

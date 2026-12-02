@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Diagnosing whether an early startup has product-market fit
-- Checking whether a company is default alive on its current burn
-- Reviewing a pre-seed or seed deck from a YC-style angle
-
 # YC Early PMF
 
 Use this skill to apply Y Combinator-style judgment.

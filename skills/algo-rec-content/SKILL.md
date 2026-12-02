@@ -10,12 +10,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Recommending items similar to ones a user already liked
-- Covering new items that have features but no interactions
-- Explaining a recommendation by its matching features
-
 # Content-Based Recommendation
 
 ## Overview

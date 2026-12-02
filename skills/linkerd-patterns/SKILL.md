@@ -4,12 +4,6 @@ description: 'Provides Linkerd service mesh patterns for Kubernetes: installatio
 license: MIT
 ---
 
-## When to use
-
-- Installing Linkerd and enabling sidecar injection on a namespace
-- Setting per-route retries, timeouts or metrics with a ServiceProfile
-- Running a canary release with a TrafficSplit between two services
-
 # Linkerd Patterns
 
 Production patterns for Linkerd service mesh - the lightweight, security-first service mesh for Kubernetes.

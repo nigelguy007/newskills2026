@@ -13,12 +13,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Analyzing a recurring tension between profit and social mission in an organization
-- Explaining why past either/or fixes made a strategic tension worse
-- Designing structural separation or temporal cycling for competing demands
-
 # Paradox Theory (Smith & Lewis)
 
 ## Overview

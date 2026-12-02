@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Analyzing relationships in social, citation, transport or biological network data
-- Running shortest path, centrality or community detection on an edge list
-- Generating synthetic random or small-world networks for simulation or testing
-
 # NetworkX
 
 ## Overview

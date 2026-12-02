@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Grep, Glob
 license: MIT
 ---
 
-## When to use
-
-- Defining Drizzle table schemas with constraints and relations
-- Writing type-safe joins, inserts or updates in a TypeScript service
-- Setting up generate, migrate or push workflows with Drizzle Kit
-
 # Drizzle ORM Patterns
 
 ## Overview

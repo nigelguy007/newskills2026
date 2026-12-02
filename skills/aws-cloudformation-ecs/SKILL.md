@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Bash
 license: MIT
 ---
 
-## When to use
-
-- Defining an ECS cluster and Fargate service in a template
-- Wiring an ALB or NLB to an ECS service
-- Enabling blue/green deployments through CodeDeploy
-
 # AWS CloudFormation ECS
 
 ## Overview

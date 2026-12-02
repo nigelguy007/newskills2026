@@ -14,12 +14,6 @@ metadata:
   tested_with: Claude Code v2.1
 ---
 
-## When to use
-
-- Writing an audit report, assessment or technical brief for a client
-- Exporting a styled HTML report to PDF with Chrome headless
-- Presenting KPI cards, severity-coded tables and prioritized recommendations
-
 # Pro Report Builder
 
 Polished consulting reports as standalone HTML. Export to PDF via Chrome headless.

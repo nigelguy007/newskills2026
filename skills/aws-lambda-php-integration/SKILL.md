@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Glob, Grep, Bash
 license: MIT
 ---
 
-## When to use
-
-- Moving a Symfony app to serverless with Bref
-- Writing a raw PHP Lambda handler behind API Gateway
-- Adding SQS or SNS triggers to a PHP function
-
 # AWS Lambda PHP Integration
 
 Patterns for deploying PHP and Symfony applications on AWS Lambda using the Bref framework.

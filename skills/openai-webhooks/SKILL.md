@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Wiring an Express endpoint to receive OpenAI fine-tuning, batch or realtime webhooks.
-- Debugging a signature verification failure on OpenAI webhook deliveries.
-- Handling batch or fine-tuning completion notifications asynchronously.
-
 # OpenAI Webhooks
 
 ## When to Use This Skill

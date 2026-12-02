@@ -4,12 +4,6 @@ description: Extracts files from a repomix XML, Markdown or JSON pack back into 
 license: MIT
 ---
 
-## When to use
-
-- Restoring a repository from a repomix XML file someone sent
-- Inspecting the file list of a packed skill bundle
-- Converting a packed Markdown dump back into individual source files
-
 # Repomix Unmixer
 
 ## Overview

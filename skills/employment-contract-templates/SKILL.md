@@ -4,12 +4,6 @@ description: Drafts employment contracts, offer letters, NDAs and HR policy docu
 license: MIT
 ---
 
-## When to use
-
-- Drafting an offer letter or employment agreement for a new hire
-- Standardizing onboarding documents across a growing team
-- Writing an HR policy such as a handbook section or NDA
-
 # Employment Contract Templates
 
 Templates and patterns for creating legally sound employment documentation including contracts, offer letters, and HR policies.

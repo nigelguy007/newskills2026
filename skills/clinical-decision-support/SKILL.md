@@ -7,12 +7,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Writing a biomarker-stratified cohort analysis for a trial or advisory board
-- Drafting a GRADE-graded treatment recommendation for a guideline
-- Building a population-level decision algorithm for medical affairs
-
 # Clinical Decision Support Documents
 
 ## Description

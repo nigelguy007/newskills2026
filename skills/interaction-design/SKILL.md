@@ -4,12 +4,6 @@ description: 'Covers microinteraction and motion design: feedback and transition
 license: MIT
 ---
 
-## When to use
-
-- Adding skeleton screens while data loads
-- Tuning hover, tap, and toggle feedback timing
-- Building a toast or notification transition
-
 # Interaction Design
 
 Create engaging, intuitive interactions through motion, feedback, and thoughtful state transitions that enhance usability and delight users.

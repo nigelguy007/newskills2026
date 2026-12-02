@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Setting up a PgVectorEmbeddingStore with the embedding model's dimension
-- Adding metadata filters to semantic search over stored segments
-- Splitting storage between a documents store and a chat history store
-
 # LangChain4J Vector Stores Configuration
 
 Configure vector stores for Retrieval-Augmented Generation applications with LangChain4J.

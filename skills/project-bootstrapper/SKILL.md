@@ -4,12 +4,6 @@ description: 'Sets up a new project or upgrades an existing one: directory struc
 license: Apache-2.0
 ---
 
-## When to use
-
-- Starting a new repo that needs linting, tests and CI from day one
-- Adding pre-commit hooks, .editorconfig and a CHANGELOG to an existing repo
-- Tidying an inconsistent project layout before onboarding contributors
-
 # Project Bootstrapper
 
 Sets up new projects or improves existing projects with development best practices, tooling, documentation, and workflow automation.

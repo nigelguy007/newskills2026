@@ -7,12 +7,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Drafting a short treatment plan for a clinical encounter record
-- Setting measurable rehabilitation or mental health goals with timelines
-- Producing a treatment pathway diagram to accompany the plan text
-
 # Treatment Plan Writing
 
 ## Overview

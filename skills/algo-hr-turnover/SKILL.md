@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Ranking employees by voluntary departure risk for retention planning
-- Finding which HR factors drive attrition
-- Backtesting an attrition model against past leavers
-
 # Employee Turnover Prediction
 
 ## Overview

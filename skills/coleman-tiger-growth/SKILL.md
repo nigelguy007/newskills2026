@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Underwriting a SaaS, marketplace or platform stock for multi-year compounding
-- Assessing whether a network effect or moat is durable
-- Checking whether a growth valuation is justified by unit economics
-
 # Coleman Tiger Growth
 
 Use this skill to apply Chase Coleman / Tiger Global-style judgment.

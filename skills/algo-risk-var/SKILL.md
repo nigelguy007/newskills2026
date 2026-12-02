@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Estimating one-day 95 or 99 percent portfolio loss
-- Comparing historical and parametric VaR
-- Backtesting VaR exceedances over the past year
-
 # Value at Risk (VaR)
 
 ## Overview

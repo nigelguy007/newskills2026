@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Finding purchasable analogs of a lead compound by SMILES
-- Retrieving compounds by ZINC ID or supplier catalog code
-- Preparing a virtual screening library of 3D structures
-
 # ZINC Database
 
 ## Overview

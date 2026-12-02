@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Formatting a multi-panel figure for journal submission
-- Adding significance annotations and error bars to a bar chart
-- Exporting vector figures at journal-required resolution
-
 # Scientific Visualization
 
 ## Overview

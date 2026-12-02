@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Grep, Glob, Bash, AskUserQuestion, TodoWrite
 license: MIT
 ---
 
-## When to use
-
-- Setting up the architecture and domain glossary before the first spec
-- Validating a spec or task file against stack and security rules
-- Updating the security constraints section of the architecture document
-
 ## Overview
 
 The Constitution skill manages the architectural DNA of a project through two shared documents:

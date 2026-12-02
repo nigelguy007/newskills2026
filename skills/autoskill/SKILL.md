@@ -23,12 +23,6 @@ metadata:
       description: Optional Foundry access for drafting.
 ---
 
-## When to use
-
-- The user wants skills drawn from what they actually did in a time window
-- The screenpipe daemon is running locally
-- A dry run of the captured timeline is needed before any LLM call
-
 # autoskill
 
 > **Requires a running [screenpipe](https://github.com/screenpipe/screenpipe) daemon.** This skill has no alternate data source — it reads exclusively from the local screenpipe HTTP API (default `http://localhost:3030`). If the daemon isn't running, `run()` raises `ScreenpipeUnreachable` with install instructions.

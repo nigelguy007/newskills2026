@@ -4,12 +4,6 @@ description: 'Guidance for structuring documentation: content hierarchy, overvie
 license: Apache-2.0
 ---
 
-## When to use
-
-- Planning how a docs site is organized before anyone writes pages
-- Deciding whether content belongs in one long page or several
-- Choosing between a table and a list for a documentation section
-
 # Documentation Structure
 
 ## When to use

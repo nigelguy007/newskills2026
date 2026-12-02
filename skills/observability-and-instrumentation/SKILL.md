@@ -4,12 +4,6 @@ description: 'Adds production telemetry while building features: structured log 
 license: MIT
 ---
 
-## When to use
-
-- Adding logs, metrics or tracing to a new endpoint, job or integration
-- Reviewing a PR that adds retries, queues or cross-service calls
-- Setting up RED metrics and cardinality-safe labels for an API
-
 # Observability and Instrumentation
 
 ## Overview

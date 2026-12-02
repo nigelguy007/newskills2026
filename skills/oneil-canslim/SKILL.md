@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Checking whether a growth stock's earnings acceleration meets CAN SLIM criteria
-- Reviewing a cup-with-handle or flat base for a valid pivot point
-- Setting a buy point and a 7-8% stop for a growth stock trade
-
 # O'Neil CAN SLIM
 
 Use this skill to apply William O'Neil-style growth stock selection: find companies with accelerating earnings and sales, strong relative strength, constructive bases, institutional sponsorship, and a favorable general market.

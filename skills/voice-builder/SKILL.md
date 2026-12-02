@@ -6,12 +6,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Content keeps coming out generic and needs to match a founder's real voice
-- Ghostwriting at scale needs a captured voice guide from 5-10 writing samples
-- Only one or two samples exist: use the brand-profile voice interview instead
-
 # Voice Builder
 
 This skill turns real writing into a **reproducible voice** — a `voice.md` that any

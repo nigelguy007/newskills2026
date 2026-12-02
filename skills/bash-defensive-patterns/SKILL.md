@@ -4,12 +4,6 @@ description: 'Teaches defensive Bash scripting for production use: strict mode w
 license: MIT
 ---
 
-## When to use
-
-- Writing a deployment or backup script that must fail safely
-- Adding dry-run mode and logging to an existing shell script
-- Reviewing a Bash script for quoting and error-handling problems
-
 # Bash Defensive Patterns
 
 Comprehensive guidance for writing production-ready Bash scripts using defensive programming techniques, error handling, and safety best practices to prevent common pitfalls and ensure reliability.

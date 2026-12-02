@@ -5,12 +5,6 @@ version: 1.0.2
 license: MIT
 ---
 
-## When to use
-
-- Setting communication norms for a newly spawned agent team
-- Deciding whether a message should go to one teammate or to everyone
-- Running plan approval or graceful shutdown for a team
-
 # Team Communication Protocols
 
 Protocols for effective communication between agent teammates, including message type selection, plan approval workflows, shutdown procedures, and common anti-patterns to avoid.

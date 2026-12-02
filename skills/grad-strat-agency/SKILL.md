@@ -13,12 +13,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Designing executive pay or an incentive plan for managers
-- Evaluating whether a board or audit structure monitors effectively
-- Assessing governance in a franchise, partnership, or supply chain
-
 # Agency Theory
 
 ## Overview

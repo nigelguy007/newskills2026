@@ -25,12 +25,6 @@ metadata:
   - Google Bulk Sender Guidelines
 ---
 
-## When to use
-
-- Choosing a cold email platform for a given daily volume and budget
-- Comparing platform features, warmup quality or pricing tiers
-- Planning a move between sending platforms or setting one up
-
 # Sending Platforms
 
 ## Overview

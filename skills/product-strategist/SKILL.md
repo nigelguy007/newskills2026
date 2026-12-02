@@ -1,6 +1,6 @@
 ---
 name: product-strategist
-description: 'Toolkit for a Head of Product: an OKR cascade generator script with growth, retention, revenue, innovation and operational strategies, alignment scores, and custom team lists, plus quarterly planning guidance. Use when you create quarterly OKRs, a goal hierarchy, or a product roadmap.'
+description: 'Toolkit for a Head of Product: an OKR cascade generator script with growth, retention, revenue, innovation and operational strategies, alignment scores, and custom team lists, plus quarterly planning guidance. Use when you create quarterly OKRs, a goal hierarchy, or a quarterly plan.'
 license: MIT
 ---
 

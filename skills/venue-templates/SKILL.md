@@ -7,12 +7,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Preparing a manuscript for a named journal and needing its LaTeX template
-- Checking page limits and formatting for a conference paper submission
-- Drafting an NSF, NIH, or DARPA proposal with agency-specific layout rules
-
 # Venue Templates
 
 ## Overview

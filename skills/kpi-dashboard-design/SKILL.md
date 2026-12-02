@@ -4,12 +4,6 @@ description: 'Guides KPI dashboard design: picking five to seven metrics, separa
 license: MIT
 ---
 
-## When to use
-
-- Choosing the few KPIs for an executive SaaS dashboard
-- Finding why a dashboard MRR differs from the finance number
-- Setting up monthly cohort retention views
-
 # KPI Dashboard Design
 
 Comprehensive patterns for designing effective Key Performance Indicator (KPI) dashboards that drive business decisions.

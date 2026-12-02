@@ -39,13 +39,6 @@ metadata:
   - John McMahon — CRO variable tied to forecast quality and productivity per rep
 ---
 
-## When to use
-
-- Designing a sales comp plan with OTE and quota
-- Drafting VP Sales or CRO offer clauses
-- Preparing a board comp approval package for a revenue leader
-- Deciding between accelerators and a SPIF
-
 # Executive Compensation
 
 ## Overview

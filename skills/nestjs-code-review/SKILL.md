@@ -5,12 +5,6 @@ allowed-tools: Read, Edit, Grep, Glob, Bash
 license: MIT
 ---
 
-## When to use
-
-- Reviewing a pull request that adds controllers, guards or database services
-- Checking that a NestJS change follows constructor injection and DTO validation
-- Producing a severity-ranked report before merging Nest code
-
 # NestJS Code Review
 
 ## Overview

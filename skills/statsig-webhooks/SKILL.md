@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Setting up a Statsig webhook endpoint in Express or FastAPI
-- Debugging X-Statsig-Signature verification failures
-- Handling batched exposure events or config-change notifications
-
 # Statsig Webhooks
 
 ## When to Use This Skill

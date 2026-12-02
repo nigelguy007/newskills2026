@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Replacing a third-party API with a local mock during integration tests
-- Simulating timeouts, 5xx errors, or rate limits for retry logic
-- Running a reproducible mock service in a docker compose stack
-
 # WireMock Standalone Docker Skill
 
 ## Overview

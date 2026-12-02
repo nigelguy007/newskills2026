@@ -7,12 +7,6 @@ metadata:
   source: https://github.com/beingsmit/technical-product-gtm
 ---
 
-## When to use
-
-- Launching a new product and finding its first 10 to 50 customers
-- Diagnosing why a launch has awareness but weak activation or conversion
-- Deciding between a press push and direct outreach to early users
-
 # 0-to-1 Launch
 
 Launch new products from idea to first customers. The goal isn't headlines — it's finding 10 customers who can't live without you.

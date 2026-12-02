@@ -4,12 +4,6 @@ description: Performs bulk refactors such as renaming functions or variables acr
 license: Apache-2.0
 ---
 
-## When to use
-
-- Renaming an identifier consistently across a repository
-- Swapping a deprecated pattern or endpoint everywhere it appears
-- Verifying no references remain after a bulk replacement
-
 # Code Refactor
 
 Systematic code refactoring across files. **Auto-switches to execution mode** for 10+ files (90% token savings).

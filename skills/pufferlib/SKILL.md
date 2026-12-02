@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Training a PPO agent on Procgen or Atari with vectorized environments
-- Writing a custom PufferEnv with discrete or multi-discrete actions
-- Scaling multi-agent RL training across several GPUs
-
 # PufferLib - High-Performance Reinforcement Learning
 
 ## Overview

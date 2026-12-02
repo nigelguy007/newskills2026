@@ -9,12 +9,6 @@ metadata:
   skill-author: Dnaerys
 ---
 
-## When to use
-
-- Finding which 1000 Genomes individuals carry a missense variant in a gene
-- Counting carriers of a variant before selecting samples for a study
-- Checking the relatedness of two named 1000 Genomes individuals
-
 # OneKGPd: Individual-Level Queries over the 1000 Genomes Project
 
 ## Scope

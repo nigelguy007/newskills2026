@@ -4,12 +4,6 @@ description: Generates MCP server scaffolds and tool manifests from OpenAPI spec
 license: MIT
 ---
 
-## When to use
-
-- Turning an existing REST API's OpenAPI file into MCP tools
-- Validating a tool manifest before running integration tests
-- Choosing Python or TypeScript for an MCP server
-
 # MCP Server Builder
 
 **Tier:** POWERFUL · **Category:** Engineering · **Domain:** AI / API Integration

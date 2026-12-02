@@ -9,12 +9,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Annotating tissue or cell type columns for GEO, ENA or CELLxGENE submission
-- Auditing a metadata table for obsolete or mislabeled ontology IDs
-- Finding the replacement term for an obsoleted EFO identifier
-
 # Ontology Term Resolution
 
 ## When to use

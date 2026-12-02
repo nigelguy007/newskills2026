@@ -4,12 +4,6 @@ description: Compares frameworks, libraries and cloud providers with weighted sc
 license: MIT
 ---
 
-## When to use
-
-- Choosing between two frameworks or databases against stated priorities
-- Estimating five-year cost of a hosting or stack decision
-- Assessing the effort and risk of a migration
-
 # Technology Stack Evaluator
 
 Evaluate and compare technologies, frameworks, and cloud providers with data-driven analysis and actionable recommendations.

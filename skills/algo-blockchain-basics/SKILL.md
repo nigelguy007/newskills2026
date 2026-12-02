@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Deciding whether a use case justifies blockchain instead of a database
-- Explaining block structure and consensus to a non-specialist
-- Choosing between permissioned and public ledger designs
-
 # Blockchain Fundamentals
 
 ## Overview

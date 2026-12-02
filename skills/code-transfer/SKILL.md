@@ -4,12 +4,6 @@ description: Copies, moves or extracts code between files by line range, inserti
 license: Apache-2.0
 ---
 
-## When to use
-
-- Moving a function or class from one module into another file
-- Inserting code at a specific line number with an optional backup
-- Splitting a large module into several focused files
-
 # Code Transfer
 
 Transfer code between files with precise line-based control. **Dual-mode operation**: native tools (1-10 files) or execution mode (10+ files, 90% token savings).

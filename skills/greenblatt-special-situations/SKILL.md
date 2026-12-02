@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Analyzing a spinoff or post-spinoff stock for forced selling
-- Reviewing a restructuring, rights offering, or merger security
-- Screening for quality and value with the Magic Formula approach
-
 # Greenblatt Special Situations
 
 Use this skill to apply Joel Greenblatt-style event-driven value: look where structural reasons force investors to sell or ignore securities, especially spinoffs, restructurings, merger securities, and overlooked quality-value combinations.

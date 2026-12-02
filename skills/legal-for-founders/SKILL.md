@@ -36,12 +36,6 @@ metadata:
   - Alex Macgillivray (Twitter, Google GC) — Platform legal
 ---
 
-## When to use
-
-- Choosing between a Delaware C-Corp and an LLC before taking venture funding
-- Checking that founders and contractors have signed IP assignment agreements
-- Deciding whether a SAFE or priced round needs a lawyer
-
 # Legal for Founders
 
 ## Overview

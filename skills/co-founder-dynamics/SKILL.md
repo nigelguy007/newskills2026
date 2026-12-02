@@ -30,12 +30,6 @@ metadata:
   - a16z — Founding team dynamics
 ---
 
-## When to use
-
-- Structuring equity, vesting and a founder agreement before incorporating
-- Deciding whether to stay solo or bring in a co-founder
-- Handling conflict or a stalled working relationship between founders
-
 # Co-Founder Dynamics
 
 ## Overview

@@ -4,12 +4,6 @@ description: 'Explains PCI DSS obligations for card data: the 12 requirements, c
 license: MIT
 ---
 
-## When to use
-
-- Building a payment flow that handles card numbers
-- Preparing for a PCI DSS assessment
-- Reducing PCI scope with tokenization
-
 # PCI Compliance
 
 Master PCI DSS (Payment Card Industry Data Security Standard) compliance for secure payment processing and handling of cardholder data.

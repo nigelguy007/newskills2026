@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Predicting where a small molecule binds a protein structure
-- Running batch docking for a virtual screening campaign
-- Checking pose confidence before scoring with GNINA or MM/GBSA
-
 # DiffDock: Molecular Docking with Diffusion Models
 
 ## Overview

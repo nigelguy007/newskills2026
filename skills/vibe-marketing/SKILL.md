@@ -34,12 +34,6 @@ metadata:
   - Justin Welsh — Content operating system, repurposing lattice
 ---
 
-## When to use
-
-- Producing a month of LinkedIn or social content from one brand voice prompt
-- Generating several ad creative variants to choose from before launch
-- Planning a fast AI-assisted campaign on a prompt-to-publish cycle
-
 # Vibe Marketing
 
 ## Overview

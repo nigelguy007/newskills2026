@@ -27,12 +27,6 @@ metadata:
   - Challenger Sale
 ---
 
-## When to use
-
-- Messaging sounds generic or competitors blur the product's differentiation
-- A launch needs a homepage narrative and persona-specific messages
-- Writing sales talk tracks from an approved positioning statement
-
 # Positioning & Messaging
 
 ## Overview

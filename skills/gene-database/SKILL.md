@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Looking up gene IDs, aliases or RefSeq accessions by symbol
-- Batch-validating a gene panel against NCBI Gene
-- Retrieving GO terms or chromosome locations for genes
-
 # Gene Database
 
 ## Overview

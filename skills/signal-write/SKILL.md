@@ -4,12 +4,6 @@ description: Writes structured agent signals (hands-up, blocked, done, checkpoin
 license: MIT
 ---
 
-## When to use
-
-- A desk is blocked on a decision only the operator can make
-- Two desks disagree and cannot settle the question from facts
-- Work is complete and artifacts are ready for review
-
 # Agent Signals
 
 Emit structured signals from a desk to the operator or other desks.

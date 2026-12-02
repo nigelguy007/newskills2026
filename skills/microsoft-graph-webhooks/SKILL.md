@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Creating a Graph subscription endpoint that must echo back a validationToken
-- Rejecting unverified notifications by comparing clientState
-- Handling reauthorizationRequired or subscriptionRemoved lifecycle events
-
 # Microsoft Graph Webhooks
 
 Microsoft Graph delivers **change notifications** (webhooks) when a resource you

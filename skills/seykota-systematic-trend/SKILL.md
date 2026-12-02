@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Designing rule-based entries, exits and stops for a futures or FX system
-- Reviewing drawdown and whipsaw risk in an existing trend strategy
-- Checking whether a trader is overriding a mechanical system
-
 # Seykota Systematic Trend
 
 Use this skill to apply Ed Seykota-style systematic trend following: define mechanical entries and exits, cut losses, ride winners, size by volatility, and avoid overriding the system emotionally.

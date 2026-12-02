@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Extracting distinctive keywords from a set of documents
-- Ranking documents for a keyword query without ML models
-- Checking why common words score zero
-
 # TF-IDF
 
 ## Overview

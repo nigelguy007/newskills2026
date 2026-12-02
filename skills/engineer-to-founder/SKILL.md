@@ -28,12 +28,6 @@ metadata:
   - April Dunford — Positioning
 ---
 
-## When to use
-
-- Deciding whether to leave a job to build a startup full-time
-- Planning customer discovery and first sales as a technical founder
-- Avoiding common solo-engineer mistakes before scaling the build
-
 # Engineer to Founder
 
 ## Overview

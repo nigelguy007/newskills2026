@@ -5,12 +5,6 @@ allowed-tools: Bash, Read, Write
 license: MIT
 ---
 
-## When to use
-
-- Handing a coding task to Copilot CLI with a specific model
-- Running the same prompt through two models to compare results
-- Exporting a Copilot session to Markdown for review
-
 # Copilot CLI Delegation
 
 Delegate selected tasks from Claude Code to GitHub Copilot CLI using non-interactive commands, explicit model selection, safe permission flags, and shareable outputs.

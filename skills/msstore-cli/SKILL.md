@@ -4,12 +4,6 @@ description: 'Covers the Microsoft Store Developer CLI (msstore) for publishing 
 license: MIT
 ---
 
-## When to use
-
-- Publishing a new version of a Windows or MAUI app to the Store from CI
-- Checking the status of a pending Partner Center submission
-- Configuring msstore credentials with a client secret or a certificate
-
 # Microsoft Store Developer CLI (msstore)
 
 The Microsoft Store Developer CLI (`msstore`) is a cross-platform command-line interface for publishing and managing applications in the Microsoft Store. It integrates with Partner Center APIs and supports automated publishing workflows for various application types.

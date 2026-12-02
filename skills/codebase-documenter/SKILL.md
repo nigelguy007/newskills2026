@@ -4,12 +4,6 @@ description: 'Generates documentation that explains how a codebase works: purpos
 license: Apache-2.0
 ---
 
-## When to use
-
-- Documenting how an unfamiliar codebase works end to end
-- Writing architecture and data-flow docs for a team handoff
-- Producing a developer guide with setup, testing and deployment steps
-
 # Codebase Documenter
 
 Generates comprehensive documentation for codebases - architecture, components, data flow, development guidelines.

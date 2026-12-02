@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Working out ad positions and CPCs from bids and quality scores
-- Explaining how a sponsored search auction prices clicks
-- Checking that winners pay no more than their bids
-
 # Generalized Second Price Auction
 
 ## Overview

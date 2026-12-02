@@ -4,12 +4,6 @@ description: 'Guides choosing and using React state libraries: Redux Toolkit, Zu
 license: MIT
 ---
 
-## When to use
-
-- Setting up global client state in a React app
-- Moving server data handling to React Query or SWR
-- Migrating legacy Redux reducers to Redux Toolkit
-
 # React State Management
 
 Comprehensive guide to modern React state management patterns, from local component state to global stores and server state synchronization.

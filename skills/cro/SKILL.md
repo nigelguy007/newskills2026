@@ -4,12 +4,6 @@ description: Audits landing pages, forms, pricing pages and checkout flows for c
 license: MIT
 ---
 
-## When to use
-
-- Auditing a landing page or checkout flow for conversion killers
-- Calculating sample size and test duration for an A/B test
-- Reducing cart abandonment or form drop-off
-
 # CRO (Conversion Rate Optimization)
 
 ## When to Use This Skill

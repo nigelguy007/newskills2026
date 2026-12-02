@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Long-term underwriting of a company's moat, returns and owner earnings
-- Holding review for an existing long-term equity position
-- Needs 10-K data, owner earnings and a current price to be useful
-
 # Buffett Value Compounder
 
 Use this skill to apply Buffett-style business ownership analysis: buy understandable, durable businesses with strong economics and honest managers at prices below conservative intrinsic value.

@@ -4,12 +4,6 @@ description: Brainstorms five product names, each with a rationale, brand fit, m
 license: MIT
 ---
 
-## When to use
-
-- Naming a new product or feature before launch
-- Generating alternatives during a rebrand using brand values as input
-- Checking name ideas against the target audience and competitor names
-
 # Product Name
 
 Brainstorm unique, memorable product names with rationale aligned to brand values and target audience. Use when naming a new product, rebranding, or exploring name options that strengthen your brand positioning.

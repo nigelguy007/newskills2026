@@ -14,12 +14,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Explaining why a team makes snap judgments under time pressure
-- Auditing a decision process for availability or base-rate errors
-- Redesigning a choice environment so that defaults support the desired outcome
-
 # Dual-Process Theory
 
 ## Overview

@@ -5,12 +5,6 @@ version: 1.0.2
 license: MIT
 ---
 
-## When to use
-
-- A bug with several plausible root causes
-- Initial debugging attempts have not found the cause
-- Organizing parallel investigation with evidence per hypothesis
-
 # Parallel Debugging
 
 Framework for debugging complex issues using the Analysis of Competing Hypotheses (ACH) methodology with parallel agent investigation.

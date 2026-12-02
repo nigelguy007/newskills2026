@@ -17,12 +17,6 @@ metadata:
   sandboxAvailable: true
 ---
 
-## When to use
-
-- Pulling or creating invoices and vendor bills in a NetSuite account through Apideck
-- Reconciling customer or vendor payments against NetSuite ledger accounts
-- Porting Accounting code between NetSuite and other connectors by changing serviceId
-
 # NetSuite (via Apideck)
 
 Access NetSuite through Apideck's **Accounting** unified API — one of 34 Accounting connectors that share the same method surface. Code you write here ports to Access Financials, Acumatica, banqUP and 30 other Accounting connectors by changing a single `serviceId` string. Apideck handles auth, pagination, rate limiting, and retries so you don't write per-tenant NetSuite plumbing.

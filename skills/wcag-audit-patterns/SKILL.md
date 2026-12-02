@@ -4,12 +4,6 @@ description: 'Conducts WCAG 2.2 accessibility audits: conformance levels A, AA, 
 license: MIT
 ---
 
-## When to use
-
-- Auditing a website against WCAG 2.2 AA before a launch or procurement review
-- Fixing keyboard, contrast, or form-label violations flagged by a scanner
-- Preparing ADA or Section 508 documentation for a VPAT
-
 # WCAG Audit Patterns
 
 Comprehensive guide to auditing web content against WCAG 2.2 guidelines with actionable remediation strategies.

@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Training embeddings for genomic regions from BED collections
-- Clustering scATAC-seq cells with scEmbed
-- Building a consensus peak universe from many BED files
-
 # Geniml: Genomic Interval Machine Learning
 
 ## Overview

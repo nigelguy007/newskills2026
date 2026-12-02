@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Creating a new Sage theme from the roots/sage Composer template
-- Writing Blade layouts, components, or page templates
-- Rendering ACF flexible content or repeaters in Blade
-
 # WordPress Sage Theme Development
 
 ## Overview

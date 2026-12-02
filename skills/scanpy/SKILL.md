@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Filtering low-quality cells and genes from a 10x dataset
-- Clustering cells and finding marker genes for cell types
-- Making UMAP or violin plots from an .h5ad file
-
 # Scanpy: Single-Cell Analysis
 
 ## Overview

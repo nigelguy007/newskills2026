@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Finding main themes in a collection of articles or survey responses
-- Choosing the number of topics with coherence scores
-- Grouping documents by discovered topics
-
 # LDA Topic Modeling
 
 ## Overview

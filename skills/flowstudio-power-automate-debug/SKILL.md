@@ -4,12 +4,6 @@ description: Diagnoses failing Power Automate cloud flows through the FlowStudio
 license: MIT
 ---
 
-## When to use
-
-- A Power Automate flow run failed and the cause is unclear
-- Tracing a DynamicOperationRequestFailure or connector auth error
-- Finding which action output caused a null or expression failure
-
 # Power Automate Debugging with FlowStudio MCP
 
 A step-by-step diagnostic process for investigating failing Power Automate

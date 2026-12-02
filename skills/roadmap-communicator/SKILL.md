@@ -4,11 +4,6 @@ description: 'Creates roadmap communication artifacts: Now/Next/Later and timeli
 license: MIT
 ---
 
-## When to use
-
-- Release notes or a changelog are needed from a git commit range
-- A roadmap must be presented to executives, engineers or customers in their format
-
 # Roadmap Communicator
 
 Create clear roadmap communication artifacts for internal and external stakeholders.

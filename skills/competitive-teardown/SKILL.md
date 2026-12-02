@@ -4,12 +4,6 @@ description: 'Produces a competitor teardown from pricing pages, app store revie
 license: MIT
 ---
 
-## When to use
-
-- Responding to a competitor's new feature or pricing change this week
-- Preparing battle card or roadmap material backed by scored competitor data
-- Running a quarterly review of two to four named competitors
-
 # Competitive Teardown
 
 **Tier:** POWERFUL  

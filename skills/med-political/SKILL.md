@@ -13,12 +13,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- A legislator's remarks or interpellation need to become a news story with stance tags.
-- A poll needs reporting with sample size, margin of error, dates, and sponsor included.
-- Government press releases belong to pr-press-release, and foreign affairs to med-international.
-
 # Political News Reporting
 
 > **This skill specializes med-news-reporter for the political beat.** Read med-news-reporter first for the general 6-step workflow (type selection, material audit, fact-check, balance, ethics, literacy). This file adds **political-beat-specific** discipline on top.

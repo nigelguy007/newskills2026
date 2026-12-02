@@ -16,12 +16,6 @@ dependencies:
 - transformers>=4.30.0
 ---
 
-## When to use
-
-- Locating which layers or components causally affect a model output
-- Running activation patching or interchange intervention experiments
-- Recording an intervention setup so another person can reproduce it
-
 # pyvene: Causal Interventions for Neural Networks
 
 pyvene is Stanford NLP's library for performing causal interventions on PyTorch models. It provides a declarative, dict-based framework for activation patching, causal tracing, and interchange intervention training - making intervention experiments reproducible and shareable.

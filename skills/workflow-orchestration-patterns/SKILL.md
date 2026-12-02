@@ -4,12 +4,6 @@ description: 'Designs durable long-running workflows with Temporal: separates wo
 license: MIT
 ---
 
-## When to use
-
-- Coordinating a multi-service order, booking, or approval process
-- Deciding what belongs in a Temporal workflow versus an activity
-- Fixing non-determinism errors in Temporal workflow code
-
 # Workflow Orchestration Patterns
 
 Master workflow orchestration architecture with Temporal, covering fundamental design decisions, resilience patterns, and best practices for building reliable distributed systems.

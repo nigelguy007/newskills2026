@@ -14,12 +14,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Engagement fell after introducing incentives or bonuses
-- Designing a need-supportive team or classroom environment
-- Checking whether a reward scheme risks crowding out intrinsic motivation
-
 # Self-Determination Theory (SDT)
 
 ## Overview

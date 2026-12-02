@@ -5,13 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Creating a JpaRepository with derived or @Query finder methods
-- Mapping @OneToMany relationships with cascade and orphan removal
-- Adding Pageable pagination or @CreatedDate auditing to entities
-- Choosing readOnly transactions or @EntityGraph to avoid N+1 queries
-
 # Spring Data JPA
 
 ## Overview

@@ -15,12 +15,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Checking whether overhead allocation distorts product profitability
-- Splitting a material cost overrun into price and usage variances
-- Setting an internal transfer price between two business units
-
 # Management Accounting Toolkit
 
 ## Positioning

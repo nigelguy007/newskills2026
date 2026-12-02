@@ -14,12 +14,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Diagnosing the gap between stated intent and actual behavior
-- Designing a behavior-change campaign around the weakest predictor
-- Planning if-then implementation intentions for a target action
-
 # Theory of Planned Behavior (TPB)
 
 ## Overview

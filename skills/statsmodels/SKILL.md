@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Fitting an OLS or logistic regression with a full summary table
-- Fitting an ARIMA model and checking stationarity
-- Running heteroskedasticity or autocorrelation tests on residuals
-
 # Statsmodels: Statistical Modeling and Econometrics
 
 ## Overview

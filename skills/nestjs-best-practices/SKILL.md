@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Glob, Grep, Bash
 license: MIT
 ---
 
-## When to use
-
-- Refactoring an AppModule that has grown to hold every provider
-- Adding a global ValidationPipe and exception filter to an API
-- Deciding whether a provider needs REQUEST or TRANSIENT scope
-
 # NestJS Best Practices
 
 ## Overview

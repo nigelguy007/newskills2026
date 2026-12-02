@@ -4,12 +4,6 @@ description: Shows the status of a running development cycle from current-cycle.
 license: Apache-2.0
 ---
 
-## When to use
-
-- Checking how many epics of an active development cycle are done
-- Cancelling an in-progress cycle after confirming the request
-- Confirming whether any development cycle is still running
-
 # Cycle Management
 
 ## When to use

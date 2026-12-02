@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Checking whether a crypto position is driven by FOMO or a narrative trap
-- Reviewing leverage and position size on a token position
-- Defining invalidation levels before sizing a crypto idea
-
 # Cobie Cycle Filter
 
 Use this skill to apply Cobie-style judgment.

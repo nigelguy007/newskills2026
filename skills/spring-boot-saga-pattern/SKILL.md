@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Planning compensations for an order, payment and shipment flow
-- Choosing choreography or orchestration for a three-service workflow
-- Making a refund compensation safe to retry
-
 # Spring Boot Saga Pattern
 
 ## Overview

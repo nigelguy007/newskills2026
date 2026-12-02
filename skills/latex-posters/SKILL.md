@@ -5,12 +5,6 @@ allowed-tools: Read Write Edit Bash
 license: MIT
 ---
 
-## When to use
-
-- Laying out an A0 or 36x48 inch conference poster in LaTeX
-- Fixing text or figures that run off the edge of a compiled poster
-- Choosing between beamerposter, tikzposter and baposter
-
 # LaTeX Research Posters
 
 ## Overview

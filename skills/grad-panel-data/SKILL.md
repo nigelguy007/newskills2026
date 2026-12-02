@@ -13,12 +13,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Controlling for firm-specific unobserved effects in a firm-year dataset
-- Running a Hausman test to choose between fixed and random effects
-- Estimating a dynamic model with a lagged dependent variable using GMM
-
 # 追蹤資料分析 (Panel Data Analysis)
 
 ## Overview

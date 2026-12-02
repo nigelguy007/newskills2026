@@ -6,12 +6,6 @@ metadata:
   skill-author: Kuan-lin Huang
 ---
 
-## When to use
-
-- Scanning a protein sequence for N-glycosylation sites
-- Removing a glycosite by an Asn to Gln substitution
-- Comparing glycan sites for a biosimilar or antibody
-
 # Glycoengineering
 
 ## Overview

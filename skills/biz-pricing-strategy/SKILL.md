@@ -10,12 +10,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Setting the launch price for a new product or subscription tier
-- Reviewing whether current prices match the value customers perceive
-- Choosing between freemium and premium pricing models
-
 # Pricing Strategy
 
 ## Overview

@@ -14,12 +14,6 @@ dependencies:
 - lambda-cloud-client>=1.0.0
 ---
 
-## When to use
-
-- Choosing a GPU type from A10 to B200 and an instance size for a training job
-- Launching an instance and connecting over SSH for a long training run
-- Planning a 16-512 GPU Slurm cluster for distributed training
-
 # Lambda Labs GPU Cloud
 
 Comprehensive guide to running ML workloads on Lambda Labs GPU cloud with on-demand instances and 1-Click Clusters.

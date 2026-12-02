@@ -21,12 +21,6 @@ dependencies:
 - torch
 ---
 
-## When to use
-
-- Shrinking an LLM for memory-limited hardware without a fine-tuning budget
-- Applying Wanda or SparseGPT with a small calibration set
-- Choosing N:M sparsity to get hardware-accelerated inference speedups
-
 # Model Pruning: Compressing LLMs
 
 ## When to Use This Skill

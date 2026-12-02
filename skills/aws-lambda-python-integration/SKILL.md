@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Picking Chalice or a plain handler for a new function
-- Reducing Python cold-start time
-- Structuring config and boto3 clients inside a Lambda
-
 # AWS Lambda Python Integration
 
 Patterns for creating high-performance AWS Lambda functions in Python with optimized cold starts and clean architecture.

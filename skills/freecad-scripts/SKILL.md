@@ -4,12 +4,6 @@ description: 'Writes FreeCAD Python scripts and macros: document and object crea
 license: MIT
 ---
 
-## When to use
-
-- Generating a parametric model through the FreeCAD Python API
-- Writing a macro that automates repeated CAD operations
-- Building a PySide dialog or custom workbench tool
-
 # FreeCAD Scripts
 
 Expert skill for generating production-quality Python scripts for the FreeCAD CAD application. Interprets shorthand, quasi-code, and natural language descriptions of 3D modeling tasks and translates them into correct FreeCAD Python API calls.

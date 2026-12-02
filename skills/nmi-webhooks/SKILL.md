@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Debugging a failing NMI Webhook-Signature verification
-- Writing a handler for NMI transaction.sale.success or refund events
-- Checking that signature verification runs on the raw request body
-
 # NMI Webhooks
 
 ## When to Use This Skill

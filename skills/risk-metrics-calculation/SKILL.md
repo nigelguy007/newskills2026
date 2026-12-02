@@ -4,11 +4,6 @@ description: 'Calculates portfolio risk metrics: Value at Risk, CVaR (expected s
 license: MIT
 ---
 
-## When to use
-
-- A portfolio needs VaR or CVaR figures for a risk report or limit
-- Risk-adjusted returns such as Sharpe or Sortino must be computed
-
 # Risk Metrics Calculation
 
 Comprehensive risk measurement toolkit for portfolio management, including Value at Risk, Expected Shortfall, and drawdown analysis.

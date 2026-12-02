@@ -4,12 +4,6 @@ description: 'Gives cloud cost optimization strategies for AWS, Azure, GCP and O
 license: MIT
 ---
 
-## When to use
-
-- Cutting a monthly AWS or Azure bill
-- Choosing between reserved instances, savings plans and spot capacity
-- Adding S3 lifecycle rules or cost allocation tags
-
 # Cloud Cost Optimization
 
 Strategies and patterns for optimizing cloud costs across AWS, Azure, GCP, and OCI.

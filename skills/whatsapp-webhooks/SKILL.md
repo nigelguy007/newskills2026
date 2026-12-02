@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Setting up the Meta verification handshake for a WhatsApp endpoint
-- Debugging a signature mismatch on inbound WhatsApp POST requests
-- Handling sent, delivered, read, or failed status updates
-
 # WhatsApp Webhooks
 
 Receive webhooks from the **WhatsApp Business Platform** (Cloud API), delivered by

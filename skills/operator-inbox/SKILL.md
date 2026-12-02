@@ -6,12 +6,6 @@ runx:
 license: MIT
 ---
 
-## When to use
-
-- Turning repeated provider mention scans into one tracked action list.
-- Recording that a person resolved or dismissed an item.
-- Reopening an item when a newer message arrives in the same thread.
-
 # Operator Inbox
 
 Maintain a durable action queue without turning a connector into the owner of

@@ -20,12 +20,6 @@ dependencies:
 - transformers
 ---
 
-## When to use
-
-- Training a subword vocabulary on raw text with no pre-tokenization
-- Tokenizing CJK or many-language corpora reproducibly
-- Loading a .model file to encode and decode text in a pipeline
-
 # SentencePiece - Language-Independent Tokenization
 
 Unsupervised tokenizer that works on raw text without language-specific preprocessing.

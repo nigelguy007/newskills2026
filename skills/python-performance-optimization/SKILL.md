@@ -4,12 +4,6 @@ description: Guides profiling and speeding up Python code with cProfile, memory 
 license: MIT
 ---
 
-## When to use
-
-- Finding the hot functions in a slow Python script or service
-- Reducing memory use in data processing or tracking down leaking objects
-- Speeding up CPU-bound loops before reaching for native extensions
-
 # Python Performance Optimization
 
 Comprehensive guide to profiling, analyzing, and optimizing Python code for better performance, including CPU profiling, memory optimization, and implementation best practices.

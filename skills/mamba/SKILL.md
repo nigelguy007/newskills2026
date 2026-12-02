@@ -21,12 +21,6 @@ dependencies:
 - causal-conv1d
 ---
 
-## When to use
-
-- Building a sequence model with linear-time scaling over long inputs
-- Installing mamba-ssm on a Linux machine with a CUDA GPU
-- Generating text with a pretrained state-spaces Mamba checkpoint
-
 # Mamba - Selective State Space Models
 
 ## Quick start

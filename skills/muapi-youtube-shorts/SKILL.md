@@ -7,12 +7,6 @@ acceptLicenseTerms: true
 license: MIT
 ---
 
-## When to use
-
-- Turning a long interview or lecture into several vertical highlight clips
-- Running a batch of YouTube URLs through one clipping preset
-- Changing clip count or aspect ratio away from the platform defaults
-
 # YouTube Shorts Generator
 
 **Long video → ranked vertical short clips, tuned for short-form social.**

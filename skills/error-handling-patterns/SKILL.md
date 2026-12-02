@@ -4,12 +4,6 @@ description: 'Explains and applies error handling patterns across languages: exc
 license: MIT
 ---
 
-## When to use
-
-- Designing error types and propagation for a new service or API
-- Adding retry or circuit breaker logic around an external call
-- Deciding between exceptions and Result types in a codebase
-
 # Error Handling Patterns
 
 Build resilient applications with robust error handling strategies that gracefully handle failures and provide excellent debugging experiences.

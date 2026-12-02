@@ -7,12 +7,6 @@ metadata:
   source: https://github.com/beingsmit/technical-product-gtm
 ---
 
-## When to use
-
-- Positioning an AI agent or LLM product for enterprise buyers
-- Answering enterprise objections about who owns failures in production
-- Pricing AI features where usage varies widely between customers
-
 # AI Product GTM
 
 Go-to-market strategy for AI products. These aren't generic AI principles — they're patterns from selling autonomous AI agents into enterprises where "autonomous" scared buyers and "teammate" converted them.

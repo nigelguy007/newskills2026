@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Screening for stocks priced below net current asset value
-- Judging balance-sheet protection and margin of safety in a value idea
-- Deciding whether a cheap stock is a bargain or an asset trap
-
 # Graham Net-Net Value
 
 Use this skill to apply Benjamin Graham-style judgment.

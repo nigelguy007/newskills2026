@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Converting a Nextflow or Snakemake pipeline into a Latch workflow
-- Choosing a small, large or GPU task decorator for a bioinformatics step
-- Organising sample data in the Latch Registry with typed tables
-
 # LatchBio Integration
 
 ## Overview

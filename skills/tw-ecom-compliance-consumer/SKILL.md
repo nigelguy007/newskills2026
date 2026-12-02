@@ -20,11 +20,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Drafting e-commerce terms of service for Taiwan customers
-- Deciding whether a SKU is exempt from the 7-day appraisal period
-
 # Consumer Protection Act (消保法) Compliance
 
 > **STATUS: SKELETON** — body pending.

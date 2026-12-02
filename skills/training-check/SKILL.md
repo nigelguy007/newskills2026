@@ -6,12 +6,6 @@ allowed-tools: Bash(*), Read, Grep, Glob, Write, Edit, mcp__codex__codex, mcp__c
 license: MIT
 ---
 
-## When to use
-
-- A training run has started and needs periodic checks for NaN or diverging loss
-- Deciding whether a loss plateau justifies stopping a GPU run
-- Scheduling health checks at 10 to 60 minute intervals during training
-
 # Training Check
 
 Periodically read WandB metrics during training to catch problems early. Do not wait until training finishes to discover it was a waste of GPU time.

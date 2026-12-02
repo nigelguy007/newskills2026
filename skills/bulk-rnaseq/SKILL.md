@@ -7,12 +7,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Going from raw paired-end reads to a differential expression table
-- Choosing between nf-core/rnaseq and a standalone STAR or Salmon setup
-- Checking samplesheet, replicate and strandedness design before compute
-
 # Bulk RNA-seq
 
 ## Overview

@@ -4,12 +4,6 @@ description: Describes splitting two or more independent failures or tasks acros
 license: MIT
 ---
 
-## When to use
-
-- Three or more test files fail with different, unrelated root causes
-- Separate subsystems are broken and can be investigated without shared state
-- Sequential investigation would waste time on independent problems
-
 # Dispatching Parallel Agents
 
 ## Overview

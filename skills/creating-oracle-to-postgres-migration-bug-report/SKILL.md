@@ -4,12 +4,6 @@ description: Writes structured bug reports for defects caused by behavior differ
 license: MIT
 ---
 
-## When to use
-
-- Documenting a defect caused by an Oracle-to-PostgreSQL behavior difference
-- Reviewing a migration bug report for severity and root cause
-- Recording empty-string vs NULL or type coercion differences
-
 # Creating Bug Reports for Oracle-to-PostgreSQL Migration
 
 ## When to Use

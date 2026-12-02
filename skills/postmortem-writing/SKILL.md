@@ -4,12 +4,6 @@ description: 'Writes blameless incident postmortems: timeline, root-cause analys
 license: MIT
 ---
 
-## When to use
-
-- After a SEV1 or SEV2 incident, or a customer-facing outage longer than 15 minutes
-- Drafting the timeline and root-cause sections of an incident review
-- Turning incident findings into tracked follow-up action items
-
 # Postmortem Writing
 
 Comprehensive guide to writing effective, blameless postmortems that drive organizational learning and prevent incident recurrence.

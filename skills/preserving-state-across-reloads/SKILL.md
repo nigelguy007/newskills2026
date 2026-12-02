@@ -15,12 +15,6 @@ metadata:
   - composition-reset
 ---
 
-## When to use
-
-- Scroll position, tab selection or dialog state resets after a HotSwan reload
-- Checking which HotSwan reload tier ran and why it escalated
-- Planning a Compose refactor and the recomposition scope it touches
-
 # Preserving State Across Reloads: keep edits inside HotSwan tier 1
 
 Compose HotSwan applies every hot reload through three escalating tiers. Tier 1 (targeted recomposition) preserves the most: scroll position, navigation back stack, `remember` and `rememberSaveable` values, `ViewModel` state, lazy layout items, dialog and bottom sheet state. Tier 2 (composition reset) disposes and recreates compositions, dropping per-composable `remember`. Tier 3 (`Activity.recreate()`) restarts the Activity and only state held by `ViewModel` or `SavedInstanceState` survives.

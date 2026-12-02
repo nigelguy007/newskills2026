@@ -14,12 +14,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Analyzing students nested in classrooms or schools after an ICC check
-- Testing whether a group-level factor moderates an individual-level effect
-- Choosing random slopes and comparing models by deviance or AIC
-
 # 階層線性模型 (Hierarchical Linear Modeling)
 
 ## Overview

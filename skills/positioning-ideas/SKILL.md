@@ -4,12 +4,6 @@ description: Brainstorms product positioning by profiling top competitors and th
 license: MIT
 ---
 
-## When to use
-
-- Finding an unclaimed positioning angle against named competitors
-- Drafting several one-sentence positioning statements to compare
-- Starting positioning work before a messaging or brand refresh
-
 # Positioning Ideas
 
 Brainstorm product positioning ideas differentiated from competitors. Identifies top competitors and generates positioning statements with strategic rationale. Use when developing product positioning, differentiating from competitors, or crafting brand positioning strategy.

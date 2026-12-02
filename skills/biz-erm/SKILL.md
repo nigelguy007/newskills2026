@@ -17,12 +17,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Designing a risk governance structure with a CRO or risk committee
-- Drafting a board-approved risk appetite statement
-- Responding to a governance health check after a corporate incident
-
 # Enterprise Risk Management (ERM) Framework
 
 ## Positioning

@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Verifying a @PreAuthorize method denies a user without the ADMIN role
-- Testing a custom permission evaluator for document ownership
-- Writing @WithMockUser tests for role-based access
-
 # Unit Testing Security and Authorization
 
 ## Overview

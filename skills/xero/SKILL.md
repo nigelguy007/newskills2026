@@ -17,12 +17,6 @@ metadata:
   sandboxAvailable: true
 ---
 
-## When to use
-
-- Creating or listing invoices and bills in a Xero organisation
-- Reconciling payments and manual journals against Xero ledger accounts
-- Checking Xero rate limits or partner certification before scaling
-
 # Xero (via Apideck)
 
 Access Xero through Apideck's **Accounting** unified API — one of 34 Accounting connectors that share the same method surface. Code you write here ports to Access Financials, Acumatica, banqUP and 30 other Accounting connectors by changing a single `serviceId` string. Apideck handles auth, pagination, rate limiting, and retries so you don't write per-tenant Xero plumbing.

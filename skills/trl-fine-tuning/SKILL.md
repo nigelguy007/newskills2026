@@ -25,12 +25,6 @@ dependencies:
 - torch
 ---
 
-## When to use
-
-- Instruction-tuning a base model on a prompt-completion dataset
-- Aligning a model with chosen and rejected preference pairs using DPO
-- Training a reward model or running PPO or GRPO against it
-
 # TRL - Transformer Reinforcement Learning
 
 ## Quick start

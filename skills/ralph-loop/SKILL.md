@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Grep, Glob, TodoWrite
 license: MIT
 ---
 
-## When to use
-
-- Stepping through TASK-N files in a spec folder one state at a time
-- Resuming a spec workflow from fix_plan.json after a context reset
-- Checking this deprecated loop before migrating to ralph-loop-v2
-
 > **⚠️ WARNING**: This skill was deprecated in favor of a new command `ralph-loop-v2` that uses a Python orchestrator script. 
 > The old `/specs:ralph-loop` command will be removed soon. Please migrate to the new command.
 # Ralph Loop — Python Orchestrator

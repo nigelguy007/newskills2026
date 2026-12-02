@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Curating AnnData or DataFrame datasets with schema validation and ontology terms
-- Tracing which code and inputs produced a dataset artifact
-- Deploying a local or cloud LaminDB instance for a lab's sequencing data
-
 # LaminDB
 
 ## Overview

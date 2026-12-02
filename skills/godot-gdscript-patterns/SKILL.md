@@ -4,12 +4,6 @@ description: 'Describes Godot 4 GDScript patterns with code examples: node and s
 license: MIT
 ---
 
-## When to use
-
-- Designing scene and node architecture in Godot 4
-- Wiring signals between nodes in GDScript
-- Writing a state machine for a Godot character
-
 # Godot GDScript Patterns
 
 Production patterns for Godot 4.x game development with GDScript, covering architecture, signals, scenes, and optimization.

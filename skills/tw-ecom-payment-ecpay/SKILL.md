@@ -21,12 +21,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Integrating ECPay credit card, ATM or convenience store payment codes
-- Computing or verifying a CheckMacValue signature for an ECPay callback
-- Combining CVS store pickup with cash on delivery through ECPay
-
 # ECPay (綠界) Integration
 
 > **STATUS: SKELETON** — body pending.

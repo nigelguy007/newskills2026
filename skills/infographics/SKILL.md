@@ -5,12 +5,6 @@ allowed-tools: Read Write Edit Bash
 license: MIT
 ---
 
-## When to use
-
-- Producing a timeline or process infographic from notes
-- Adding a research pass for up-to-date statistics before rendering
-- Creating a marketing infographic that must clear a higher quality bar
-
 # Infographics
 
 ## Overview

@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Glob, Grep, Bash
 license: MIT
 ---
 
-## When to use
-
-- Adding email, password, or OAuth login to a NestJS and Next.js app
-- Generating Drizzle schema tables for auth users, accounts, and sessions
-- Protecting App Router routes with session middleware
-
 # Better Auth Integration Guide
 
 ## Overview

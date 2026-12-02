@@ -18,12 +18,6 @@ metadata:
   sandboxAvailable: false
 ---
 
-## When to use
-
-- Planning an MRI Software accounting integration before engaging the vendor
-- Checking why an MRI installation's credentials will not validate
-- Mapping MRI journal entries, tenants or vendors to unified accounting resources
-
 # MRI Software (via Apideck)
 
 Access MRI Software through Apideck's **Accounting** unified API — one of 34 Accounting connectors that share the same method surface. Code you write here ports to Access Financials, Acumatica, banqUP and 30 other Accounting connectors by changing a single `serviceId` string. Apideck handles auth, pagination, rate limiting, and retries so you don't write per-tenant MRI Software plumbing.

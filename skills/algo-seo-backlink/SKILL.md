@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Reviewing backlinks for spam or toxic referring domains
-- Checking anchor text diversity in a link profile
-- Deciding which links to include in a disavow file
-
 # Backlink Quality Assessment
 
 ## Overview

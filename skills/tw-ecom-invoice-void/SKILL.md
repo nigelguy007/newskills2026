@@ -20,11 +20,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Deciding between voiding an invoice and issuing an allowance after a refund
-- Checking whether a refund crosses a bimonthly invoice period boundary
-
 # Invoice Void & Allowance (作廢 / 折讓)
 
 > **STATUS: SKELETON** — body pending.

@@ -5,12 +5,6 @@ allowed-tools: Read, Edit, Grep, Glob, Bash
 license: MIT
 ---
 
-## When to use
-
-- Reviewing .tsx or .jsx changes before a pull request is merged
-- Checking useEffect dependencies, cleanup and memoization in a component
-- Auditing a component for accessibility and prop typing
-
 # React Code Review
 
 ## Overview

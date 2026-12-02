@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Diligence on a DeFi or L2 protocol's incentives
-- MEV or mechanism design questions about a token
-- Writing a research-style verdict with invalidation conditions
-
 # Paradigm Crypto Research
 
 Use this skill to apply Paradigm-style judgment.

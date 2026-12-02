@@ -15,12 +15,6 @@ metadata:
   status: beta
 ---
 
-## When to use
-
-- Listing or syncing Amazon Seller Central orders into another system
-- Pushing product catalog updates to Seller Central through Apideck
-- Checking connector coverage before relying on a beta method
-
 # Amazon Seller Central (via Apideck)
 
 Access Amazon Seller Central through Apideck's **Ecommerce** unified API — one of 17 Ecommerce connectors that share the same method surface. Code you write here ports to Shopify, BigCommerce, Shopify (Public App) and 13 other Ecommerce connectors by changing a single `serviceId` string. Apideck handles auth, pagination, rate limiting, and retries so you don't write per-tenant Amazon Seller Central plumbing.

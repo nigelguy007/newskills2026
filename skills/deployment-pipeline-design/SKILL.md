@@ -4,12 +4,6 @@ description: Designs multi-stage CI/CD pipelines with approval gates, security s
 license: MIT
 ---
 
-## When to use
-
-- Designing promotion from dev to staging to production with gates
-- Setting up a canary or blue-green rollout with metric checks
-- Debugging a deploy gate or a canary that stalls
-
 # Deployment Pipeline Design
 
 Architecture patterns for multi-stage CI/CD pipelines with approval gates, deployment strategies, and environment promotion workflows.

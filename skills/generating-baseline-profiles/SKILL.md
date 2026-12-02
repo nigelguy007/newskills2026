@@ -16,12 +16,6 @@ metadata:
   - aot-compilation
 ---
 
-## When to use
-
-- An Android Compose app has slow cold startup or janky first scroll
-- Preparing a release build for performance measurement
-- Adding ReportDrawn timing or StartupTimingMetric checks
-
 # Generating Baseline Profiles — ship the AOT compilation hint list and prove it moved the needle
 
 Baseline Profiles ship an AOT compilation hint list inside the APK so ART pre-compiles hot Compose code paths on install instead of relying on JIT during the first runs. Cited gains: roughly 30% faster cold startup and 40% smoother first-scroll on the journeys that were profiled. Compose ships **unbundled** from the platform, so every Compose UI app benefits — there is no version of Android where Compose is already AOT-compiled by the system image.

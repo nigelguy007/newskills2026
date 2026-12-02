@@ -24,13 +24,6 @@ compatible_tools:
 - gemini-cli
 ---
 
-## When to use
-
-- Defining an SLO for a checkout or API service with no agreed target
-- Converting a 99.9% target into allowed downtime and burn-rate thresholds
-- Reviewing existing SLO docs for conflicts or an SLI that misses users
-- Writing an error budget policy for when the budget runs out
-
 # SLO Architect
 
 Define SLOs that mean something. Most "SLOs" in the wild are arbitrary numbers no one believes — 99.9% on every endpoint, no SLI definition, no error budget, no policy for what happens when budget burns. This skill enforces the discipline from Google's SRE Workbook: pick the right SLI, set a target users actually care about, calculate the error budget, wire multi-window burn-rate alerts, and have a written policy for when budget runs out.

@@ -26,12 +26,6 @@ metadata:
   - Google Bulk Sender Guidelines
 ---
 
-## When to use
-
-- Working out how many secondary domains and inboxes a daily send volume needs
-- Choosing Google Workspace, Microsoft 365 or Zoho for outbound mailboxes
-- Keeping cold email off the primary business domain
-
 # Domain Infrastructure
 
 ## Overview

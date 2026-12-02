@@ -4,12 +4,6 @@ description: Explains lib-observability/runtime for Go, which turns panics and g
 license: Apache-2.0
 ---
 
-## When to use
-
-- Finding goroutines started without panic recovery
-- Choosing between SafeGo and RecoverWithPolicy
-- Wiring panic recovery into Fiber, gRPC, or RabbitMQ consumers
-
 # ring:using-runtime
 
 ## Moved from lib-commons

@@ -4,12 +4,6 @@ description: Orchestrates moving a Lerian Go service's operational knobs, such a
 license: Apache-2.0
 ---
 
-## When to use
-
-- Making a Go service's feature flags or log level change at runtime without a restart
-- Upgrading from systemplane v4 imports or env-var knobs to lib-systemplane
-- Adding an admin HTTP route for runtime config with a custom authorizer
-
 # Systemplane Migration (lib-systemplane)
 
 ## When to use

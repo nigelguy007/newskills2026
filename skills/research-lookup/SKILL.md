@@ -8,12 +8,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Verifying a statistic or claim against recent published research
-- Finding peer-reviewed papers, DOIs or PubMed entries on a topic
-- Gathering current market or technical background with cited sources
-
 # Research Information Lookup
 
 ## Overview

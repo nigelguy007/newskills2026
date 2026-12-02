@@ -4,12 +4,6 @@ description: 'Coordinates Ring''s three technical-writing agents: guide-writer f
 license: Apache-2.0
 ---
 
-## When to use
-
-- Writing a how-to guide or conceptual page for a product
-- Producing REST endpoint reference docs with request and response examples
-- Reviewing draft documentation for voice, structure, and accuracy
-
 # Using Ring Technical Writing Specialists
 
 ## When to use

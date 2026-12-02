@@ -4,12 +4,6 @@ description: 'Covers Prometheus setup: scrape configuration, recording rules, al
 license: MIT
 ---
 
-## When to use
-
-- Adding scrape jobs for a new service and checking its targets are up
-- Writing a recording rule for an expensive dashboard query
-- Debugging a Prometheus config or a failing scrape target
-
 # Prometheus Configuration
 
 Complete guide to Prometheus setup, metric collection, scrape configuration, and recording rules.

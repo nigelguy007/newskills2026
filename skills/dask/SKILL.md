@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- A pandas job no longer fits in RAM
-- Processing hundreds of CSV or Parquet files as one dataset
-- Scaling NumPy arrays from HDF5 or Zarr beyond memory
-
 # Dask
 
 ## Overview

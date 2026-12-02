@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Glob, Grep, Bash
 license: MIT
 ---
 
-## When to use
-
-- Modeling single-table DynamoDB entities with computed partition and sort keys
-- Writing typed get, put or update commands with DynamoDB-Toolbox v2
-- Adding a GSI query or batch write to an existing access layer
-
 # DynamoDB-Toolbox v2 Patterns (TypeScript)
 
 ## Overview

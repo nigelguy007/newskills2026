@@ -23,12 +23,6 @@ compatible_tools:
 - gemini-cli
 ---
 
-## When to use
-
-- Validating an operator runbook before it goes into rotation
-- Finding orphan and stale pages in a Notion or Confluence export
-- Drafting a 5W2H SOP for a cross-functional process
-
 # knowledge-ops
 
 Company SOP + internal runbook authoring, 5W2H completeness validation, and KB hygiene reporting for Head-of-Ops / Knowledge-Manager / TPM-Internal personas.

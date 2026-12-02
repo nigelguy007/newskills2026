@@ -4,12 +4,6 @@ description: 'Runs frontend quality checks on changed UI: axe accessibility scan
 license: Apache-2.0
 ---
 
-## When to use
-
-- Running an axe accessibility scan on a changed component outside the dev cycle
-- Checking Core Web Vitals and Lighthouse scores after a frontend change
-- Running Playwright flows across Chromium, Firefox and WebKit
-
 # Frontend Quality Checks
 
 ## When to use

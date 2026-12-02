@@ -42,12 +42,6 @@ metadata:
   - Tito Bohrt (AltiSales) — SDR economics & hiring simulations
 ---
 
-## When to use
-
-- Deciding whether the next hire should be an AE, SDR or sales leader
-- Setting OTE and a comp plan for the first account executives
-- Structuring reps and managers as the team grows past founder-led sales
-
 # Sales Team Building
 
 ## Overview

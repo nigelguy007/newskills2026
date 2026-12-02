@@ -7,12 +7,6 @@ acceptLicenseTerms: true
 license: MIT
 ---
 
-## When to use
-
-- Auto-clipping a podcast, interview or stream into Reels or Shorts
-- Getting highlight timestamps only with --coords-only for your own renderer
-- Not for local-only editing; the job runs on the hosted API
-
 # AI Clipping
 
 **One API call: long video in → ranked vertical short clips out.**

@@ -5,12 +5,6 @@ version: 1.0.0
 license: MIT
 ---
 
-## When to use
-
-- Starting a new feature, bug or refactor as a tracked Conductor work unit
-- Reviewing a spec.md for testable acceptance criteria before planning
-- Recording commit SHAs and marking phase tasks done in plan.md
-
 # Track Management
 
 Guide for creating, managing, and completing Conductor tracks - the logical work units that organize features, bugs, and refactors through specification, planning, and implementation phases.

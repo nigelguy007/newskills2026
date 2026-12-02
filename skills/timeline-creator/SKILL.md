@@ -4,12 +4,6 @@ description: Creates a standalone HTML timeline or project roadmap with phase gr
 license: Apache-2.0
 ---
 
-## When to use
-
-- Turning a dated project task list into a Gantt-style HTML view
-- Showing quarterly milestones and deliverables for leadership
-- Creating a status roadmap with done, in-progress and planned items
-
 # Timeline Creator
 
 Create interactive HTML timelines and project roadmaps with Gantt charts and milestones.

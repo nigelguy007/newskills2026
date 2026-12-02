@@ -10,12 +10,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Turning a stated strategy into measurable objectives across four perspectives
-- Drawing a strategy map that links training, process and revenue goals
-- Replacing a list of disconnected KPIs with a causally linked scorecard
-
 # Balanced Scorecard (BSC)
 
 ## Overview

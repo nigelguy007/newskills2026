@@ -4,12 +4,6 @@ description: Gives C#/.NET backend guidance on clean-architecture project layout
 license: MIT
 ---
 
-## When to use
-
-- Structuring a new ASP.NET Core Web API or MCP server project
-- Choosing service lifetimes or keyed services in Microsoft.Extensions.DependencyInjection
-- Reviewing C# code for async misuse or EF Core query performance
-
 # .NET Backend Development Patterns
 
 Master C#/.NET patterns for building production-grade APIs, MCP servers, and enterprise backends with modern best practices (2024/2025).

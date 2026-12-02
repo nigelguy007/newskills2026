@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Building an endpoint that receives Ethoca fraud or dispute alerts
-- Configuring mTLS or Basic Auth for an alert receiver
-- Handling fraud versus dispute alert types in a merchant system
-
 # Ethoca Webhooks
 
 Ethoca (a Mastercard company) delivers **Alerts** — early fraud and dispute

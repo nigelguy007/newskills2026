@@ -15,12 +15,6 @@ metadata:
   status: beta
 ---
 
-## When to use
-
-- Syncing employee records from Dayforce into another HR system
-- Checking whether a Dayforce time-off endpoint is covered before writing code
-- Calling an uncovered Dayforce endpoint through the Apideck Proxy
-
 # Ceridian Dayforce (via Apideck)
 
 Access Ceridian Dayforce through Apideck's **HRIS** unified API — one of 58 HRIS connectors that share the same method surface. Code you write here ports to BambooHR, Workday, Deel and 54 other HRIS connectors by changing a single `serviceId` string. Apideck handles auth, pagination, rate limiting, and retries so you don't write per-tenant Ceridian Dayforce plumbing.

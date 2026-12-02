@@ -4,12 +4,6 @@ description: Guides Lerian's Go lib-streaming library for publishing CloudEvents
 license: Apache-2.0
 ---
 
-## When to use
-
-- Wiring Builder and Emitter setup for a new event producer
-- Finding DIY Kafka, SQS, or RabbitMQ publishers to migrate
-- Mapping a streaming error to an operator response
-
 # ring:using-lib-streaming
 
 ## When to use

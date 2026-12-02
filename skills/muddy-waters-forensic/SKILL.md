@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Reviewing a listed or private company for fraud or governance red flags
-- Separating facts, assumptions and judgment in a short thesis
-- Listing the primary documents still needed before a short decision
-
 # Muddy Waters Forensic Short
 
 Use this skill to apply Muddy Waters / Carson Block-style judgment.

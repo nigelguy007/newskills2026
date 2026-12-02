@@ -20,11 +20,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Pricing a new SKU for Taiwan with tax-inclusive display prices
-- Designing a discount ladder for a 檔期 shopping event
-
 # Taiwan E-Commerce Pricing
 
 > **STATUS: SKELETON** — body pending.

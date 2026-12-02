@@ -4,12 +4,6 @@ description: Adds callout rectangles, arrows and labels to screenshots and diagr
 license: MIT
 ---
 
-## When to use
-
-- Marking the changed area of a before-and-after screenshot for a PR
-- Adding labels to an architecture diagram for reviewers
-- Preparing annotated frames for an animated GIF demo
-
 # Image Annotations
 
 Add visual callouts to any image — screenshots, diagrams, architecture docs, demo frames — using PIL/Pillow. Highlights what changed or what to look at, so reviewers don't have to guess.

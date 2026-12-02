@@ -13,12 +13,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Evaluating a policy or regulation that first affected some regions, firms or groups
-- Running a parallel-trends test with pre-period leads before estimating the effect
-- Choosing a staggered-adoption estimator when treatment timing varies across units
-
 # 雙重差分法 (Difference-in-Differences)
 
 ## Overview

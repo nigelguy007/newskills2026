@@ -4,12 +4,6 @@ description: Runs AI-driven exploratory QA on a web app through the scoutqa CLI,
 license: MIT
 ---
 
-## When to use
-
-- Smoke-testing a localhost app after building a feature
-- Running an accessibility check on a published page
-- Verifying a checkout or signup flow end to end
-
 # ScoutQA Testing Skill
 
 Perform AI-powered exploratory testing on web applications using the `scoutqa` CLI.

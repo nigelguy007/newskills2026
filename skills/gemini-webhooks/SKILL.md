@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Replacing polling for Gemini batch or video generation jobs
-- Debugging Standard Webhooks signature failures from Google
-- Handling interaction.completed or requires_action events
-
 # Gemini Webhooks
 
 ## When to Use This Skill

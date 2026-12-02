@@ -4,12 +4,6 @@ description: 'Drafts a go-to-market strategy for a product launch or new market:
 license: MIT
 ---
 
-## When to use
-
-- Planning a product launch or a GTM plan from scratch
-- Choosing marketing channels and messaging for a new market
-- Setting launch KPIs and a go/no-go timeline
-
 # GTM Strategy
 
 ## Overview

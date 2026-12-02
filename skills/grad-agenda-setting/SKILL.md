@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Comparing media coverage frequency against survey rankings of the most important problem
-- Estimating the lag between media salience and public concern for an issue
-- Designing communication to raise an issue's salience on the public agenda
-
 # Agenda-Setting Theory
 
 ## Overview

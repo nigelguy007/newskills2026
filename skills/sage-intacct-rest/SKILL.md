@@ -18,12 +18,6 @@ metadata:
   sandboxAvailable: true
 ---
 
-## When to use
-
-- Calling Sage Intacct REST endpoints that have no unified Apideck resource
-- Setting up Apideck Vault auth for a Sage Intacct REST connection
-- Choosing between sage-intacct-rest and the XML sage-intacct connector
-
 # Sage Intacct REST (via Apideck Proxy)
 
 Access Sage Intacct REST through Apideck's **Proxy API** with managed Vault auth. Apideck stores credentials, refreshes tokens, and forwards your HTTP calls to Sage Intacct REST's native API — you keep using Sage Intacct REST's own request and response shapes, while Apideck eliminates per-tenant credential plumbing and gives you a single auth integration shared across every Apideck connector.

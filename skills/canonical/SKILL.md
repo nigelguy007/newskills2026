@@ -6,12 +6,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Choosing one preferred host or trailing-slash form and redirecting the others
-- Adding canonical tags to pages reached through query parameters or pagination
-- Setting canonical and alternate language URLs for a multi-language site
-
 # SEO Technical: Canonical
 
 Guides canonical tag configuration to consolidate duplicate content and declare preferred URLs.

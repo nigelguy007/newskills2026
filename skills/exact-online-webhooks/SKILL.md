@@ -8,13 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Exact Online webhook signature check keeps failing
-- Subscribing to a topic through the WebhookSubscriptions endpoint
-- Handling Accounts, Items or Contacts change events
-- Fetching the full record after a payload that holds only a Key
-
 # Exact Online Webhooks
 
 ## When to Use This Skill

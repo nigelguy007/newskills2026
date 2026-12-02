@@ -4,12 +4,6 @@ description: Finds goroutine-spawning code in a Go project, audits goleak covera
 license: Apache-2.0
 ---
 
-## When to use
-
-- Go code adds go func() calls or channel consumers that need leak review
-- Tests report unexpected goroutines or production memory keeps growing
-- Adding goleak.VerifyTestMain to packages that run goroutines
-
 # Goroutine Leak Testing
 
 ## When to use

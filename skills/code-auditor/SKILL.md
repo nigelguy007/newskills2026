@@ -4,12 +4,6 @@ description: Audits a codebase across architecture, code quality, security, perf
 license: Apache-2.0
 ---
 
-## When to use
-
-- Getting a health check on an inherited or unfamiliar codebase
-- Finding technical debt and ranking it into quick wins and longer-term work
-- Assessing test coverage gaps and dependency or secrets risks
-
 # Code Auditor
 
 Comprehensive codebase analysis covering architecture, code quality, security, performance, testing, and maintainability.

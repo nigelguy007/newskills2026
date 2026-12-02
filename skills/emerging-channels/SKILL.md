@@ -4,12 +4,6 @@ description: Evaluates emerging marketing channels such as voice and visual sear
 license: MIT
 ---
 
-## When to use
-
-- Deciding whether a new platform such as TikTok Shop is worth testing
-- Planning a 90-day pilot for a community or podcast channel
-- Comparing emerging channels before committing budget
-
 # Emerging Channels
 
 > **Benchmark provenance (as of 2026-08):** Dollar figures in this document are planning priors, not quotes — market and auction rates drift continuously. Before any figure enters a media plan, budget, or client deliverable, refresh it live (platform dashboards and current published reports beat memory) and record it with `python scripts/benchmark_book.py --action record ... --source <url>`; quote from the book thereafter (`--action quote`). Never present an unstamped figure as current market fact.

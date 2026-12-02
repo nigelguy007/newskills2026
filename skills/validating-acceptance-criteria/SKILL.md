@@ -4,12 +4,6 @@ description: Gate 5 of the Ring dev cycle. Maps each acceptance criterion to tes
 license: Apache-2.0
 ---
 
-## When to use
-
-- Closing a task after review and tests pass in a dev cycle
-- Mapping acceptance criteria to evidence for a sign-off
-- Recording a rejection and returning work to Gate 0
-
 # Validation Gate (Gate 5)
 
 ## When to use

@@ -13,12 +13,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Ranking candidate foreign markets by psychic distance
-- Setting trigger conditions for moving from agent export to a subsidiary
-- Judging whether expansion follows a gradual establishment chain
-
 # Uppsala Internationalization Model (Johanson & Vahlne, 1977)
 
 ## Overview

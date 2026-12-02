@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Designing state, functions and roles for an escrow or token contract
-- Reviewing a contract for reentrancy or access-control risks
-- Planning tests and audits before deploying a contract
-
 # Smart Contracts
 
 ## Overview

@@ -4,12 +4,6 @@ description: Sweeps a Go service instrumented with lib-observability, inventorie
 license: Apache-2.0
 ---
 
-## When to use
-
-- Scaffolding Grafana dashboards for a Go service's metrics
-- Choosing RED or USE panels for request latency
-- Building Grafonnet dashboards with a CI drift gate
-
 # Creating Grafana Dashboards (lib-observability, PM-team)
 
 ## When to use

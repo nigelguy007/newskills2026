@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Testing a @ControllerAdvice global error handler
-- Asserting the status and error body for a 404 or validation failure
-- Verifying field-level validation error maps in a REST response
-
 # Unit Testing ExceptionHandler and ControllerAdvice
 
 ## Overview

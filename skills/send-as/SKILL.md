@@ -6,12 +6,6 @@ runx:
 license: MIT
 ---
 
-## When to use
-
-- Sending one approved transactional, campaign or support message
-- Producing a plan-only authorization packet with no delivery
-- Checking consent, suppression and approval before a live send
-
 # Send As
 
 Govern a message, campaign, or notification sent on behalf of a principal.

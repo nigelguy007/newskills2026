@@ -13,12 +13,6 @@ metadata:
   related-skills: devops-engineer, cloud-architect, sre-engineer, terraform-engineer, security-reviewer, chaos-engineer
 ---
 
-## When to use
-
-- Writing Deployment, StatefulSet or CronJob manifests with probes, limits and security context
-- Debugging a crashing pod, failed rollout or unhelpful container logs in a cluster
-- Locking down a namespace with ServiceAccounts, RBAC or NetworkPolicies
-
 # Kubernetes Specialist
 
 ## When to Use This Skill

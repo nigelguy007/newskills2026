@@ -7,12 +7,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Building a 15-minute conference talk from a paper
-- Planning a thesis defense or seminar deck slide by slide
-- Turning a results figure into a slide with a citation
-
 # Scientific Slides
 
 ## Overview

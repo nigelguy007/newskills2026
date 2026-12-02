@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- CRUD operations on a DynamoDB table from a Java service
-- Querying by sort key or a GSI
-- Grouping writes into atomic transactions
-
 # AWS SDK for Java 2.x - Amazon DynamoDB
 
 ## Overview

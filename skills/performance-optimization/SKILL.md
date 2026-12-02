@@ -4,12 +4,6 @@ description: 'Guides speed work on frontend and backend code: measuring Core Web
 license: MIT
 ---
 
-## When to use
-
-- Core Web Vitals miss LCP, INP or CLS targets
-- N+1 queries slow an API
-- A recent change caused a performance regression
-
 # Performance Optimization
 
 ## Overview

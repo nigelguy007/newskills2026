@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Judging whether an A-share industry leader has a durable structural edge
-- Testing whether an investment thesis is simple enough to own
-- Writing a verdict with risks and invalidation before sizing a position
-
 # Qiu Guolu Value Quality
 
 Use this skill to apply Qiu Guolu (邱国鹭) -style judgment.

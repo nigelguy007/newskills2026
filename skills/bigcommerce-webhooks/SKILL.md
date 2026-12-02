@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Debugging a BigCommerce webhook signature verification failure
-- Handling order status updates to sync an external system
-- Creating a webhook subscription through the BigCommerce API
-
 # BigCommerce Webhooks
 
 ## When to Use This Skill

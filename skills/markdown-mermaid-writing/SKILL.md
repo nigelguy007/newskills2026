@@ -16,12 +16,6 @@ metadata:
     role: Integration target and community feedback
 ---
 
-## When to use
-
-- Adding a flowchart, sequence or ER diagram to a markdown document
-- Writing a README, decision record or scientific report in markdown
-- Choosing a Mermaid diagram type for a workflow, timeline or architecture
-
 # Markdown and Mermaid Writing
 
 ## Overview

@@ -10,12 +10,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Recommending items from purchase or rating histories
-- Finding items that are frequently bought together
-- Handling users with too few interactions
-
 # Collaborative Filtering
 
 ## Overview

@@ -39,12 +39,6 @@ metadata:
   - John McMahon — MEDDICC inspection cadence, three-view forecast, anti–happy ears
 ---
 
-## When to use
-
-- Defining CRM deal stages with evidence-based exit criteria
-- Setting up a weekly pipeline review and forecast commit process
-- Designing SDR-to-AE and sales-to-onboarding handoff criteria
-
 # Pipeline Management
 
 ## Overview

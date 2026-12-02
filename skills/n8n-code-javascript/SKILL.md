@@ -4,12 +4,6 @@ description: 'Writes JavaScript for n8n Code nodes: $input and $json access, Run
 license: MIT
 ---
 
-## When to use
-
-- Aggregating, filtering or reshaping many items inside one Code node
-- Debugging a Code node that returns the wrong item shape
-- Deciding between All Items and Each Item execution mode
-
 # JavaScript Code Node
 
 Expert guidance for writing JavaScript code in n8n Code nodes.

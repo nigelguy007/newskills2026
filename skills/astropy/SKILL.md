@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Transforming celestial coordinates between ICRS, Galactic, or AltAz frames
-- Reading or editing FITS image headers and table extensions
-- Calculating cosmological distances, lookback times, or Hubble parameters
-
 # Astropy
 
 ## Overview

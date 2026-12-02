@@ -21,13 +21,6 @@ dependencies:
 - accelerate
 ---
 
-## When to use
-
-- Aligning an instruct or base LLM with preference pairs such as UltraFeedback
-- Replacing a DPO run that needs a reference model to save memory
-- Tuning beta, gamma ratio, and learning rate in a SimPO config
-- Adding an SFT loss term to protect capabilities during preference tuning
-
 # SimPO - Simple Preference Optimization
 
 ## Quick start

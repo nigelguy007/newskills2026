@@ -4,12 +4,6 @@ description: Sets up human-in-the-loop approval gating for a Claude Code agent t
 license: MIT
 ---
 
-## When to use
-
-- An agent may post PR reviews or merge pull requests and needs an approval step
-- CI workflow files or protected branches must not change without human sign-off
-- A signed, offline-verifiable audit trail of agent review actions is required
-
 # review-agent-governance — Setup
 
 Gate AI agent review actions (PR reviews, comments, merges, CI edits) behind

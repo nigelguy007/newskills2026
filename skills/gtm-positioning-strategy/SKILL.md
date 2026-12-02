@@ -7,12 +7,6 @@ metadata:
   source: https://github.com/beingsmit/technical-product-gtm
 ---
 
-## When to use
-
-- Messaging sounds like competitors and buyers see no difference
-- Testing whether a word change or new claim converts before committing
-- Planning a phased rollout for a repositioning
-
 # Positioning Strategy
 
 Find and own a defensible market position. Turn generic messaging into clear differentiation — or at least test whether your differentiation actually resonates before committing to it.

@@ -4,12 +4,6 @@ description: Writes and maintains OpenAPI 3.1 specifications, design-first or ge
 license: MIT
 ---
 
-## When to use
-
-- Drafting an OpenAPI 3.1 contract before building an API.
-- Generating or updating a spec from existing route code.
-- Checking that an implementation still matches its OpenAPI document.
-
 # OpenAPI Spec Generation
 
 Comprehensive patterns for creating, maintaining, and validating OpenAPI 3.1 specifications for RESTful APIs.

@@ -15,12 +15,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Designing a reproducible search across at least three databases
-- Filling in a PRISMA flow diagram with screening counts
-- Setting inclusion and exclusion criteria with two independent reviewers
-
 # Systematic Literature Review (PRISMA)
 
 ## Overview

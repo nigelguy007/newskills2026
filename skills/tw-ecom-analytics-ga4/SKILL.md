@@ -20,11 +20,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Adding view_item, add_to_cart and purchase events to a Taiwan storefront
-- Auditing a GA4 setup for tax-inclusive revenue and TWD currency
-
 # GA4 for Taiwan E-Commerce
 
 > **STATUS: SKELETON** — body pending.

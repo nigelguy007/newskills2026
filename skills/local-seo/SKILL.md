@@ -4,12 +4,6 @@ description: 'Builds an end-to-end local SEO plan: Google Business Profile optim
 license: MIT
 ---
 
-## When to use
-
-- Auditing a Google Business Profile for a single or multi-location brand
-- Planning location and service-area pages for local ranking
-- Diagnosing why a business is missing from the Google 3-pack
-
 # Local SEO
 
 ## When to Use This Skill

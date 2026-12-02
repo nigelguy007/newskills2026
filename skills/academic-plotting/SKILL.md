@@ -23,12 +23,6 @@ dependencies:
 - google-genai>=1.0.0
 ---
 
-## When to use
-
-- Drawing an architecture diagram for a conference submission
-- Plotting training curves or grouped bars for an ablation table
-- Keeping one visual style across all figures in a paper
-
 # Academic Plotting for ML Papers
 
 Generate publication-quality figures for ML/AI conference papers. Two distinct workflows:

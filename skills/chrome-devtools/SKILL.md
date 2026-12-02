@@ -4,12 +4,6 @@ description: 'Drives a live Chrome browser through the chrome-devtools MCP serve
 license: MIT
 ---
 
-## When to use
-
-- Inspecting console errors or failed network requests on a running page
-- Automating clicks and form fills in a page the agent can snapshot
-- Recording a performance trace to find LCP or layout shift issues
-
 # Chrome DevTools Agent
 
 ## Overview

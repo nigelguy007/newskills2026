@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Public metabolomics datasets are needed for biomarker discovery.
-- Metabolite names need mapping to RefMet nomenclature.
-- Precursor masses need matching against known ion adducts such as M+H or M-H.
-
 # Metabolomics Workbench Database
 
 ## Overview

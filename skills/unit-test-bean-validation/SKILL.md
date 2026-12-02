@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Testing @NotNull, @Email or @Min constraints on a DTO without Spring
-- Writing a test for a custom @Constraint validator
-- Checking validation groups or cross-field password rules
-
 # Unit Testing Jakarta Bean Validation
 
 ## Overview

@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Running a prior art search by keyword, inventor, or assignee
-- Pulling a patent's examination history or office actions
-- Checking a trademark's status by serial or registration number
-
 # USPTO Database
 
 ## Overview

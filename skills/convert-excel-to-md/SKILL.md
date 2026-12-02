@@ -4,12 +4,6 @@ description: Converts .xlsx workbooks to Markdown with a bundled Python script t
 license: MIT
 ---
 
-## When to use
-
-- Reading or summarizing a shared .xlsx workbook
-- Pulling specific rows or values out of a spreadsheet export
-- Batch converting a folder of Excel workbooks to Markdown
-
 # Convert Excel to Markdown
 
 ## When to use this skill

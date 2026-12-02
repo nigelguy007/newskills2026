@@ -12,12 +12,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Museum or gallery material, curatorial statements, or artist interviews need a news or criticism piece.
-- A review must attribute evaluative words to a named critic or institution instead of stating them as fact.
-- Gallery or artist press releases belong to pr-press-release instead.
-
 # Culture & Arts Reporting
 
 > **This skill specializes med-news-reporter for the arts/culture beat.** Read med-news-reporter first for the general 6-step workflow (type selection, material audit, fact-check, balance, ethics, literacy). This file adds **culture-beat-specific discipline** on top: cultural appropriation awareness, indigenous knowledge protection, institutional vs. independent source marking, aesthetic judgment transparency, and cross-cultural translation pitfalls.

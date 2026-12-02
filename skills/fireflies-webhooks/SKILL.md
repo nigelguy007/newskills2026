@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Building a handler for Fireflies meeting.transcribed events
-- Debugging an X-Hub-Signature verification failure
-- Migrating a Fireflies V1 webhook handler to V2
-
 # Fireflies Webhooks
 
 This skill targets **Webhooks V2**, the current scheme. Fireflies steers new

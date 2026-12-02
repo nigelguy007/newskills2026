@@ -4,7 +4,7 @@ A remade set of agent skills for Claude Code.
 
 - **3,690 skills** in `skills/<slug>/`, one directory per skill, each with a `SKILL.md`.
 - Each remade `SKILL.md` has normalised frontmatter, an improved `description` with trigger phrases,
-  a "When to use" section, and a JulieMango copyright footer.
+  a "When to use" section (added where the upstream skill had none), and a JulieMango copyright footer.
 - Supporting files (scripts, references, assets) are copied unchanged from the upstream skill.
 - `MANIFEST.json` lists every skill with its source repository, commit, licence, and review flags.
 - `ATTRIBUTIONS.md` lists the 61 upstream repositories and their licences.

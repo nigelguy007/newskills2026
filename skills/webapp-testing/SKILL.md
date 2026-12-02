@@ -4,12 +4,6 @@ description: 'Tests and debugs local web applications with Playwright: navigatin
 license: MIT
 ---
 
-## When to use
-
-- Verifying a form submission or user flow in a locally running app
-- Capturing screenshots or console errors while debugging a UI bug
-- Checking layout at several viewport widths
-
 # Web Application Testing
 
 This skill enables comprehensive testing and debugging of local web applications using Playwright automation.

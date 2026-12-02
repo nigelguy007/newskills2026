@@ -5,12 +5,6 @@ allowed-tools: Read, Edit, Grep, Glob, Bash
 license: MIT
 ---
 
-## When to use
-
-- Reviewing a Next.js pull request before merging
-- Checking whether 'use client' sits higher in the component tree than needed
-- Auditing Server Actions and middleware for missing authorization checks
-
 # Next.js Code Review
 
 ## Overview

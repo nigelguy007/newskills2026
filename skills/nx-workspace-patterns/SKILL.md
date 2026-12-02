@@ -4,12 +4,6 @@ description: 'Sets out Nx workspace structure and conventions: apps and libs lay
 license: MIT
 ---
 
-## When to use
-
-- Deciding how to split an Nx repo into feature, ui and util libraries
-- Enforcing project boundaries with tags in an existing Nx workspace
-- Speeding up CI by limiting work to affected projects
-
 # Nx Workspace Patterns
 
 Production patterns for Nx monorepo management.

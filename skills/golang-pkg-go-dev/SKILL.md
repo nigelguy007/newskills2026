@@ -23,12 +23,6 @@ metadata:
 allowed-tools: Read Edit Write Glob Grep Bash(go:*) Bash(golangci-lint:*) Bash(git:*) Bash(godig:*) Agent
 ---
 
-## When to use
-
-- Checking which versions of a Go module exist
-- Looking up a Go package's exported symbols or examples
-- Checking a candidate module for CVEs before adding it
-
 # golang-pkg-go-dev
 
 **Dependencies:** `godig` — `go install github.com/samber/godig/cmd/godig@latest` (or use a registered godig MCP server / the hosted instance instead).

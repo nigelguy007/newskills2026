@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Retrieving a TP53 interaction network at high confidence
-- Running GO or KEGG enrichment on a list of genes
-- Finding interaction partners to expand a protein network
-
 # STRING Database
 
 ## Overview

@@ -21,11 +21,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Syncing orders, products or members between 91APP and an internal CRM
-- Comparing 91APP with Shopline for a mid-market Taiwan brand
-
 # 91APP Integration Methodology
 
 > **STATUS: SKELETON** — body pending.

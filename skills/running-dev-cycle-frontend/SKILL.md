@@ -4,11 +4,6 @@ description: Orchestrates a gated React, Next.js or TypeScript frontend cycle fr
 license: Apache-2.0
 ---
 
-## When to use
-
-- A frontend plan with epics needs executing with review and acceptance gates
-- A backend cycle finished and its handoff file must drive the frontend work
-
 # Frontend Development Cycle Orchestrator
 
 ## When to use

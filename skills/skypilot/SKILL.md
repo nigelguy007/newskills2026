@@ -15,13 +15,6 @@ dependencies:
 - skypilot>=0.7.0
 ---
 
-## When to use
-
-- Running a training job on spot GPUs with automatic recovery
-- Spreading a batch job across AWS, GCP, Azure, or Kubernetes for cost
-- Launching a multi-node distributed training task from one YAML file
-- Serving a model with autoscaling through Sky Serve
-
 # SkyPilot Multi-Cloud Orchestration
 
 Comprehensive guide to running ML workloads across clouds with automatic cost optimization using SkyPilot.

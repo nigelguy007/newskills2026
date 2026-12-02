@@ -4,12 +4,6 @@ description: 'Explains how to recognize compiled-code patterns in disassembly: c
 license: MIT
 ---
 
-## When to use
-
-- Reading unknown x86 disassembly to recover if, loop or switch logic
-- Spotting struct or array offsets in decompiled or assembly output
-- Triaging an obfuscated executable during static analysis
-
 # Binary Analysis Patterns
 
 Comprehensive patterns and techniques for analyzing compiled binaries, understanding assembly code, and reconstructing program logic.

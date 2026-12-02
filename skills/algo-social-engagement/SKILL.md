@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Computing engagement rate by reach for a set of posts
-- Comparing post performance across accounts
-- Benchmarking engagement against an industry average
-
 # Engagement Rate Calculation
 
 ## Overview

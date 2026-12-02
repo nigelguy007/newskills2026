@@ -35,12 +35,6 @@ metadata:
   - Samir Kaji (Allocate) — Fundraising data and LP dynamics
 ---
 
-## When to use
-
-- Deciding between a SAFE, a priced round or staying bootstrapped
-- Planning a fundraise timeline and investor pipeline
-- Checking metrics against seed or Series A expectations
-
 # Fundraising Strategy
 
 ## Overview

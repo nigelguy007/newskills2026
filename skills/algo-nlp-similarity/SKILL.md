@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Finding near-duplicate documents in a collection
-- Matching a user question to the closest FAQ answer
-- Choosing between keyword overlap and embedding similarity
-
 # Text Similarity
 
 ## Overview

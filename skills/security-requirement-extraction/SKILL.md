@@ -4,12 +4,6 @@ description: Turns threat models and business context into security requirements
 license: MIT
 ---
 
-## When to use
-
-- Converting a threat model into testable security requirements
-- Writing security user stories with acceptance criteria
-- Mapping security requirements to a compliance framework
-
 # Security Requirement Extraction
 
 Transform threat analysis into actionable security requirements.

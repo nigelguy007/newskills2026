@@ -4,12 +4,6 @@ description: Creates a self-contained HTML dashboard with KPI metric cards showi
 license: Apache-2.0
 ---
 
-## When to use
-
-- Turning a set of metrics into a single HTML dashboard page
-- Showing KPI cards with trend arrows and progress bars
-- Drawing simple SVG charts without a charting library
-
 # Dashboard Creator
 
 Create interactive HTML dashboards with KPI cards and charts.

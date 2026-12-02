@@ -6,12 +6,6 @@ metadata:
   skill-author: Kuan-lin Huang
 ---
 
-## When to use
-
-- Predicting the likely function of an uncharacterized protein
-- Mapping the order of domains in a UniProt protein
-- Batch-annotating proteins from a proteome
-
 # InterPro Database
 
 ## Overview

@@ -18,12 +18,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Redesigning a membership or VIP program with defined tiers and benefits
-- Deciding whether to buy or build a CDP before adopting marketing automation
-- Setting up a key-account management process for large B2B customers
-
 # Customer Relationship Management Strategy (CRM Strategy)
 
 ## Positioning

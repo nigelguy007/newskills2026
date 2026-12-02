@@ -7,12 +7,6 @@ permissions:
 license: MIT
 ---
 
-## When to use
-
-- Turning a repeated multi-step workflow into a reusable slash command
-- Deciding whether a new command belongs in the project or the global folder
-- Adding argument hints and descriptions to an existing command file
-
 # Command Creator
 
 This skill guides the creation of Claude Code slash commands - reusable workflows that can be invoked with `/command-name` in Claude Code conversations.

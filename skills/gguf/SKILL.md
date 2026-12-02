@@ -16,12 +16,6 @@ dependencies:
 - llama-cpp-python>=0.2.0
 ---
 
-## When to use
-
-- Converting a Hugging Face model to GGUF
-- Choosing a K-quant level for a memory budget
-- Running a quantized model on a laptop or Apple Silicon
-
 # GGUF - Quantization Format for llama.cpp
 
 The GGUF (GPT-Generated Unified Format) is the standard file format for llama.cpp, enabling efficient inference on CPUs, Apple Silicon, and GPUs with flexible quantization options.

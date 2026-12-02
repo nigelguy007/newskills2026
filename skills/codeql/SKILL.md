@@ -4,12 +4,6 @@ description: 'Sets up and troubleshoots CodeQL code scanning: writes codeql.yml 
 license: MIT
 ---
 
-## When to use
-
-- Adding CodeQL code scanning as a GitHub Actions workflow
-- Choosing build modes for compiled languages such as C++ or Java
-- Debugging CodeQL analysis failures or reading SARIF output
-
 # CodeQL Code Scanning
 
 This skill provides procedural guidance for configuring and running CodeQL code scanning — both through GitHub Actions workflows and the standalone CodeQL CLI.

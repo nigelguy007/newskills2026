@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Finding potent inhibitors of a named protein target
-- Pulling IC50 or Ki values for a compound across assays
-- Running similarity searches from a SMILES string
-
 # ChEMBL Database
 
 ## Overview

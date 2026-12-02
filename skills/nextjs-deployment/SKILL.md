@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash
 license: MIT
 ---
 
-## When to use
-
-- Building a standalone Next.js Docker image that runs as a non-root user
-- Writing a GitHub Actions workflow that builds and deploys the app
-- Wiring OpenTelemetry tracing or a health endpoint into a Next.js service
-
 # Next.js Deployment
 
 Deploy Next.js applications to production with Docker, CI/CD pipelines, and comprehensive monitoring.

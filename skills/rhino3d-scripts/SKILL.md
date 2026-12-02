@@ -4,12 +4,6 @@ description: Writes and debugs Rhinoceros 3D scripts in RhinoPython, RhinoScript
 license: MIT
 ---
 
-## When to use
-
-- A repetitive Rhino modeling task needs automating with a Python script
-- A RhinoCommon or rhinoscriptsyntax script throws errors or freezes the viewport
-- A toolbar button or alias should run a saved Rhino script
-
 # Rhino 3D Scripting Skill
 
 Write production-quality scripts for Rhinoceros 3D. Covers the three scripting surfaces (RhinoScript/VBScript, RhinoPython, direct RhinoCommon .NET) and the Rhino 8+ Script Editor.

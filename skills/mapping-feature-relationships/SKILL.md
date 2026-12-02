@@ -4,12 +4,6 @@ description: 'Maps how PRD features relate: categorizes them as Core, Supporting
 license: Apache-2.0
 ---
 
-## When to use
-
-- A validated PRD has many interacting features that need grouping
-- Defining delivery phases that the later plan must follow
-- Charting cross-feature user journeys before writing the TRD
-
 # Feature Map Creation — Relationships and Phasing
 
 ## When to use

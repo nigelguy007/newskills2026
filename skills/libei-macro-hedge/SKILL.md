@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Asking which macro regime an A-share sector or index is in now
-- Deciding how large a position should be given conviction and invalidation levels
-- Reviewing a macro hedge thesis for missing data before sizing
-
 # Li Bei Macro Hedge
 
 Use this skill to apply Li Bei / 李蓓-style judgment.

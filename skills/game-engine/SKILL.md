@@ -4,12 +4,6 @@ description: 'Builds browser games and small engines with HTML5 Canvas, WebGL an
 license: MIT
 ---
 
-## When to use
-
-- Starting a 2D breakout, maze or platformer in the browser
-- Adding a game loop, physics or tilemap to a canvas project
-- Wiring keyboard, touch or gamepad controls into a web game
-
 # Game Engine Skill
 
 Build web-based games and game engines using HTML5 Canvas, WebGL, and JavaScript. This skill includes starter templates, reference documentation, and step-by-step workflows for 2D and 3D game development with frameworks such as Phaser, Three.js, Babylon.js, and A-Frame.

@@ -10,12 +10,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Finding the stage where prospects drop off between consideration and purchase
-- Mapping onboarding and support touchpoints after a sale
-- Prioritizing which friction points to fix first with limited resources
-
 # Customer Journey Mapping
 
 ## Overview

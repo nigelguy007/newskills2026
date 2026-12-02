@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Explaining which features drive an XGBoost or LightGBM prediction
-- Producing global feature importance plots for a trained model
-- Checking a model for bias or unexpected feature interactions
-
 # SHAP (SHapley Additive exPlanations)
 
 ## Overview

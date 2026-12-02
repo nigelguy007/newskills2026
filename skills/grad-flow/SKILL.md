@@ -13,12 +13,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Diagnosing whether a task causes boredom or anxiety for a given user group
-- Designing a difficulty curve for a learning app, game or training program
-- Finding interruptions and delayed feedback that block deep work
-
 # Flow Theory
 
 ## Overview

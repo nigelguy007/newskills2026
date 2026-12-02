@@ -4,12 +4,6 @@ description: Plans and writes database migrations across Sequelize, TypeORM, and
 license: MIT
 ---
 
-## When to use
-
-- Adding a column or index to a live table without downtime
-- Moving data between tables or databases during a release
-- Writing a rollback path for a risky schema change
-
 # Database Migration
 
 Master database schema and data migrations across ORMs (Sequelize, TypeORM, Prisma), including rollback strategies and zero-downtime deployments.

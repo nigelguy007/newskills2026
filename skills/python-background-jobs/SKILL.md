@@ -4,12 +4,6 @@ description: 'Explains Python background job patterns with task queues such as C
 license: MIT
 ---
 
-## When to use
-
-- Moving email, export or media processing out of a web request handler
-- Designing a job state flow of pending, running, succeeded and failed
-- Making queued tasks safe to retry under at-least-once delivery
-
 # Python Background Jobs & Task Queues
 
 Decouple long-running or unreliable work from request/response cycles. Return immediately to the user while background workers handle the heavy lifting asynchronously.

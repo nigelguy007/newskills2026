@@ -16,12 +16,6 @@ tags:
 - LaTeX
 ---
 
-## When to use
-
-- Outlining a systems paper before drafting prose
-- Allocating the page budget across design and evaluation
-- Checking an abstract or introduction against venue expectations
-
 # Systems Paper Writing: Paragraph-Level Structural Blueprint
 
 Fine-grained structural guidance for writing **10–12 page systems papers** targeting top systems venues: OSDI, SOSP, ASPLOS, NSDI, and EuroSys. This skill provides page allocation per section, paragraph-level blueprints, and writing patterns distilled from authoritative guides and best-paper analysis.

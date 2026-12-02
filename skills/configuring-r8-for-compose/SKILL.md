@@ -17,12 +17,6 @@ metadata:
   - release-build
 ---
 
-## When to use
-
-- Enabling minification for a Compose app's release build for the first time
-- A pull request adds a blanket keep rule for androidx.compose
-- A release build throws ClassNotFoundException after minifying
-
 # Configuring R8 for Compose — Trust Consumer Rules, Avoid Blanket Keeps
 
 R8 is the only supported shrinker — ProGuard is deprecated. Compose ships consumer ProGuard rules, so most apps need **no** Compose-specific keep rules. The big modern wins come from R8 full mode (default since AGP 8.0): lambda grouping, `sourceInformation()` stripping, constant-folding of composable args, and `ComposerImpl` devirtualization. This skill teaches Claude to set R8 up minimally and refuse over-broad keeps that defeat those wins.

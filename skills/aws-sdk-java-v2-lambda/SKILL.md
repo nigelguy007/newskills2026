@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- A Java service must call a Lambda function synchronously or asynchronously
-- Deploying or updating a function from a Java tool
-- Handling function errors in a response
-
 # AWS SDK for Java 2.x - AWS Lambda
 
 ## Overview

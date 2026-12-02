@@ -5,13 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Reviewing a factor or signal idea before any capital is committed
-- Checking whether a backtest is overfit or ignores transaction costs
-- Combining several weak signals into one portfolio
-- Deciding when a signal that has stopped working should be shut down
-
 # Simons Quant
 
 Use this skill to apply a Renaissance-style quantitative lens: convert market intuition into testable signals, combine many small edges, validate statistically, control execution costs, and monitor signal decay.

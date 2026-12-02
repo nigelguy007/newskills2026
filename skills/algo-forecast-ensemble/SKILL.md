@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Averaging forecasts from ARIMA, Prophet and ETS
-- Deciding whether to weight models by past error
-- Making a forecast pipeline less exposed to one model failing
-
 # Ensemble Forecasting
 
 ## Overview

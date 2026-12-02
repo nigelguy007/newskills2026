@@ -20,11 +20,6 @@ dependencies:
 - transformers
 ---
 
-## When to use
-
-- A long document must be processed with constant memory per token
-- An RWKV model needs loading, streaming generation or fine-tuning
-
 # RWKV - Receptance Weighted Key Value
 
 ## Quick start

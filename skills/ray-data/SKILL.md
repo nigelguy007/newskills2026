@@ -21,12 +21,6 @@ dependencies:
 - pandas
 ---
 
-## When to use
-
-- Preprocessing or transforming datasets too large for one machine
-- Building a batch inference job over Parquet or image files
-- Feeding streamed dataset shards into Ray Train
-
 # Ray Data - Scalable ML Data Processing
 
 Distributed data processing library for ML and AI workloads.

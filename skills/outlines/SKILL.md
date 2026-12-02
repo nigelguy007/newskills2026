@@ -22,12 +22,6 @@ dependencies:
 - pydantic
 ---
 
-## When to use
-
-- Forcing a local model to emit JSON that matches a Pydantic schema.
-- Restricting a classifier to a fixed set of labels.
-- Running structured generation on Transformers or vLLM.
-
 # Outlines: Structured Text Generation
 
 ## When to Use This Skill

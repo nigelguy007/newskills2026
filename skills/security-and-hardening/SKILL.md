@@ -4,12 +4,6 @@ description: Applies a threat-model-first hardening checklist to web code that a
 license: MIT
 ---
 
-## When to use
-
-- Building a feature that accepts untrusted input, file uploads or webhooks
-- Working on session cookies, password storage or sensitive data handling
-- Running a STRIDE threat model before shipping a third-party integration
-
 # Security and Hardening
 
 ## Overview

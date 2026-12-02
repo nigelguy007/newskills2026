@@ -12,12 +12,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- A production LLM feature returns malformed JSON intermittently
-- Outputs regressed after a provider changed the model version
-- User input is overriding the system prompt rules
-
 # Production Prompt Engineering
 
 ## Overview

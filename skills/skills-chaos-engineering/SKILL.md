@@ -26,13 +26,6 @@ compatible_tools:
 - gemini-cli
 ---
 
-## When to use
-
-- Designing a fault injection test with a defined abort condition
-- Estimating how many users a planned failure would touch
-- Writing a postmortem for a chaos experiment or gameday
-- Choosing between Chaos Toolkit, Chaos Mesh, Litmus, Gremlin, or AWS FIS
-
 # Chaos Engineering
 
 Design experiments that surface real weaknesses in production systems — without becoming outages. Most "chaos engineering" attempts skip steady-state measurement, define no abort criteria, and have no blast-radius bound. This skill enforces the discipline that makes chaos experiments safe and useful.

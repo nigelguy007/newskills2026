@@ -4,12 +4,6 @@ description: 'Explains REST and GraphQL design principles: resource naming, HTTP
 license: MIT
 ---
 
-## When to use
-
-- Choosing URL or header versioning for a public REST API
-- Reviewing a draft REST or GraphQL spec before implementation
-- Writing team standards for resource naming and pagination
-
 # API Design Principles
 
 Master REST and GraphQL API design principles to build intuitive, scalable, and maintainable APIs that delight developers and stand the test of time.

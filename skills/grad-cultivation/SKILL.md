@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Comparing heavy and light viewers' perceptions of crime or social risk
-- Checking whether media portrayals diverge from real-world statistics
-- Assessing cultivation claims in on-demand and digital media environments
-
 # Cultivation Theory
 
 ## Overview

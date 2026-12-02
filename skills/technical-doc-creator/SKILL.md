@@ -4,12 +4,6 @@ description: Creates a single HTML technical document with an overview, getting-
 license: Apache-2.0
 ---
 
-## When to use
-
-- Producing a standalone HTML API reference for developers
-- Adding request and response examples to each endpoint
-- Creating a getting-started guide with an architecture diagram
-
 # Technical Documentation Creator
 
 Create comprehensive HTML technical documentation with code examples and API workflows.

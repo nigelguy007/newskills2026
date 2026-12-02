@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Producing a quick short-horizon forecast with little setup
-- Forecasting monthly data with trend and yearly seasonality
-- Choosing additive or multiplicative seasonality
-
 # Exponential Smoothing
 
 ## Overview

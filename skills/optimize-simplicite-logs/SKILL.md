@@ -4,12 +4,6 @@ description: Converts a raw Simplicité log .txt file into filtered JSON with a 
 license: MIT
 ---
 
-## When to use
-
-- Troubleshooting errors from a Simplicité platform log file.
-- Reducing a large log to timestamp, level and body before analysis.
-- Extracting stack traces from multi-line Simplicité log entries.
-
 # Optimize Simplicite Logs
 
 This skill provides the capability to parse Simplicité logs from a raw `.txt` file, filter fields to reduce noise, and output the result as structured JSON. This is critical for optimizing AI context size (saving ~56% of tokens) and providing structured, predictable data for troubleshooting.

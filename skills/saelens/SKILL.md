@@ -16,11 +16,6 @@ dependencies:
 - torch>=2.0.0
 ---
 
-## When to use
-
-- Interpretable features in a language model's activations need to be found
-- Superposition or monosemantic features in a residual stream must be analyzed
-
 # SAELens: Sparse Autoencoders for Mechanistic Interpretability
 
 SAELens is the primary library for training and analyzing Sparse Autoencoders (SAEs) - a technique for decomposing polysemantic neural network activations into sparse, interpretable features. Based on Anthropic's groundbreaking research on monosemanticity.

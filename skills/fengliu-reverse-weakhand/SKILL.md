@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Judging whether consensus on an A-share stock or sector is wrong
-- Checking whether downside is already priced in before a contrarian entry
-- Sizing a position by probability after an asymmetric setup
-
 # Feng Liu Reverse Weak-Hand
 
 Use this skill to apply Feng Liu (冯柳)-style judgment.

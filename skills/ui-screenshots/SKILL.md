@@ -4,12 +4,6 @@ description: 'Captures web app screenshots with Playwright and PIL: one full-pag
 license: MIT
 ---
 
-## When to use
-
-- Capturing before and after screenshots of a web app change
-- Screenshotting a hover tooltip or selected state in a running app
-- Cropping one section from a full-page capture without recapturing
-
 # UI Screenshots
 
 Capture screenshots of web apps and graphical UIs during development to document visual changes.

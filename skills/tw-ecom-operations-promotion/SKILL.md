@@ -22,12 +22,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Planning a Double 11, 618, Double 12 or Mother's Day campaign for a Taiwan online store
-- Building a year-round 檔期 promotion calendar
-- Deciding how discounts stack across marketplaces and the own-site store
-
 # Taiwan Promotional Campaign Operations
 
 > **STATUS: SKELETON** — body pending.

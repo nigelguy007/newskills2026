@@ -4,12 +4,6 @@ description: Provides GitHub Actions workflow templates for testing with a versi
 license: MIT
 ---
 
-## When to use
-
-- Creating a Node.js test workflow with a version matrix
-- Building and pushing a Docker image to GHCR
-- Adding a deploy job to a Kubernetes cluster
-
 # GitHub Actions Templates
 
 Production-ready GitHub Actions workflow patterns for testing, building, and deploying applications.

@@ -8,12 +8,6 @@ metadata:
   version: 1.0.0
 ---
 
-## When to use
-
-- Choosing which Apideck unified API fits a SaaS integration
-- Writing one code path that targets several connectors by serviceId
-- Deciding between a connector skill, a language SDK skill, or the REST skill
-
 # Apideck Unified API
 
 ## The pitch

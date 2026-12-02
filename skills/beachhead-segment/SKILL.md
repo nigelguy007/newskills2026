@@ -4,12 +4,6 @@ description: Scores candidate customer segments for a product launch on burning 
 license: MIT
 ---
 
-## When to use
-
-- Choosing the first customer segment for a new product
-- Comparing vertical or company-size segments on willingness to pay
-- Planning market entry for a limited launch budget
-
 # Beachhead Segment
 
 ## Overview

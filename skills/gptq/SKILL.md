@@ -22,12 +22,6 @@ dependencies:
 - peft
 ---
 
-## When to use
-
-- Fitting a 70B-class model into limited GPU memory
-- Loading a pre-quantized GPTQ checkpoint with transformers
-- Choosing GPTQ over AWQ or bitsandbytes for 4-bit inference
-
 # GPTQ (Generative Pre-trained Transformer Quantization)
 
 Post-training quantization method that compresses LLMs to 4-bit with minimal accuracy loss using group-wise quantization.

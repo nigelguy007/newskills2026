@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Producing or consuming SQS messages from a Java service
-- Fanning out events through SNS topics to queues
-- Configuring FIFO ordering or dead-letter handling
-
 # AWS SDK for Java 2.x - Messaging (SQS & SNS)
 
 ## Overview

@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Rating players in team-based or free-for-all games
-- Building matchmaking that tracks rating uncertainty
-- Ranking players by a conservative skill estimate
-
 # TrueSkill Rating System
 
 ## Overview

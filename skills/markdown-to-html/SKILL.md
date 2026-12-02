@@ -4,12 +4,6 @@ description: Explains and builds Markdown-to-HTML conversion with marked.js, pan
 license: MIT
 ---
 
-## When to use
-
-- Converting a folder of .md files to HTML in a batch script
-- Writing a Node.js converter with marked and GFM options
-- Working on a Jekyll or Hugo template that converts markdown pages
-
 # Markdown to HTML Conversion
 
 Expert skill for converting Markdown documents to HTML using the marked.js library, or writing data conversion scripts; in this case scripts similar to [markedJS/marked](https://github.com/markedjs/marked) repository. For custom scripts knowledge is not confined to `marked.js`, but data conversion methods are utilized from tools like [pandoc](https://github.com/jgm/pandoc) and [gomarkdown/markdown](https://github.com/gomarkdown/markdown) for data conversion; [jekyll/jekyll](https://github.com/jekyll/jekyll) and [gohugoio/hugo](https://github.com/gohugoio/hugo) for templating systems.

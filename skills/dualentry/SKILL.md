@@ -14,12 +14,6 @@ metadata:
   verified: true
 ---
 
-## When to use
-
-- Listing or creating Dualentry invoices and bills from application code
-- Reconciling payments or journal entries in Dualentry
-- Porting an accounting integration between Apideck connectors
-
 # Dualentry (via Apideck)
 
 Access Dualentry through Apideck's **Accounting** unified API — one of 34 Accounting connectors that share the same method surface. Code you write here ports to Access Financials, Acumatica, banqUP and 30 other Accounting connectors by changing a single `serviceId` string. Apideck handles auth, pagination, rate limiting, and retries so you don't write per-tenant Dualentry plumbing.

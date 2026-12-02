@@ -16,12 +16,6 @@ metadata:
   verified: true
 ---
 
-## When to use
-
-- Listing or creating invoices and bills in Workday through Apideck
-- Pulling employee or org hierarchy data from Workday HRIS
-- Porting Accounting code from Workday to another connector
-
 # Workday (via Apideck)
 
 Access Workday through Apideck's **Accounting, HRIS, ATS** unified API — one of 34 Accounting connectors that share the same method surface. Code you write here ports to Access Financials, Acumatica, banqUP and 30 other Accounting connectors by changing a single `serviceId` string. Apideck handles auth, pagination, rate limiting, and retries so you don't write per-tenant Workday plumbing.

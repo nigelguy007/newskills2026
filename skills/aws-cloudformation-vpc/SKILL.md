@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Bash
 license: MIT
 ---
 
-## When to use
-
-- Creating a network baseline stack before deploying applications
-- Splitting public and private subnets across availability zones
-- Exporting VPC and subnet IDs for ECS, RDS or Lambda stacks
-
 # AWS CloudFormation VPC Infrastructure
 
 ## Overview

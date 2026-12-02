@@ -4,12 +4,6 @@ description: Optimizes Apache Spark jobs through partitioning, caching, shuffle 
 license: MIT
 ---
 
-## When to use
-
-- Enabling adaptive query execution and right-sizing shuffle partitions
-- Diagnosing spill and skew in a slow nightly job
-- Replacing a count-based existence check with a cheaper one
-
 # Apache Spark Optimization
 
 Production patterns for optimizing Apache Spark jobs including partitioning strategies, memory management, shuffle optimization, and performance tuning.

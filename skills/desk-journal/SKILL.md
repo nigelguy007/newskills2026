@@ -4,12 +4,6 @@ description: Writes, appends to and reads a desk's journal.md, the persistent me
 license: MIT
 ---
 
-## When to use
-
-- Ending a session and recording what was done and what comes next
-- Starting a session by reading the most recent journal entry
-- Closing a desk with a final summary and handoff note
-
 # Desk Journal
 
 Manage a desk's journal — the persistent memory that survives

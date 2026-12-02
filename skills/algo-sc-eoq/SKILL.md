@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Setting standard order quantities for a steady-demand SKU
-- Balancing ordering frequency against warehousing cost
-- Computing a reorder point from lead time and daily demand
-
 # Economic Order Quantity (EOQ)
 
 ## Overview

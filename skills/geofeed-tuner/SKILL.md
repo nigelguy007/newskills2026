@@ -8,12 +8,6 @@ metadata:
 compatibility: Requires Python 3
 ---
 
-## When to use
-
-- Writing or fixing a CSV geofeed for owned public IP space
-- Validating prefix alignment and country or region codes
-- Producing a tuning report for geolocation accuracy
-
 # Geofeed Tuner – Create Better IP Geolocation Feeds
 
 This skill helps you create and improve IP geolocation feeds in CSV format by:

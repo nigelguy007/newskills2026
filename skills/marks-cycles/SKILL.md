@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Judging whether credit spreads adequately pay for default risk
-- Deciding a portfolio posture during a crowded rally or a panic
-- Checking what the current price already assumes about the cycle
-
 # Howard Marks Cycles
 
 Use this skill to apply Howard Marks-style cycle and risk judgment: identify where markets are in the cycle, compare price to value and risk premium, and decide whether to be defensive or aggressive.

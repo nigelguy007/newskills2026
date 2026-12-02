@@ -4,13 +4,6 @@ description: Builds production Apache Airflow DAGs covering operators, sensors, 
 license: MIT
 ---
 
-## When to use
-
-- Creating a new Airflow DAG for an ETL or batch pipeline
-- Choosing between operators, sensors and TaskFlow tasks
-- Setting retries, timeouts and catchup for scheduled jobs
-- Debugging a failed Airflow DAG run
-
 # Apache Airflow DAG Patterns
 
 Production-ready patterns for Apache Airflow including DAG design, operators, sensors, testing, and deployment strategies.

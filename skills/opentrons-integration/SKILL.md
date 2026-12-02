@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Writing a protocol for an OT-2 or Flex pipetting workflow.
-- Adding a heater-shaker, magnetic or thermocycler step to a protocol.
-- Simulating a protocol before running it on the robot.
-
 # Opentrons Integration
 
 ## Overview

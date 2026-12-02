@@ -4,12 +4,6 @@ description: 'Scans a codebase or one path for vulnerabilities by reading code a
 license: MIT
 ---
 
-## When to use
-
-- Reviewing a repository or one directory for vulnerabilities before release
-- Checking for exposed API keys, hardcoded credentials or weak crypto
-- Tracing user input to dangerous sinks across several files
-
 # Security Review
 
 An AI-powered security scanner that reasons about your codebase the way a human security

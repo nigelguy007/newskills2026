@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Ranking influencers for a campaign by engagement rather than follower count
-- Comparing accounts on a weighted reach, engagement and relevance score
-- Checking whether an influencer's audience looks authentic before paying for posts
-
 # Social Influence Measurement
 
 ## Overview

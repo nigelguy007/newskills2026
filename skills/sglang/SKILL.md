@@ -21,12 +21,6 @@ dependencies:
 - transformers
 ---
 
-## When to use
-
-- Serving a self-hosted model that must return schema-constrained JSON
-- Reducing repeated system-prompt cost with prefix caching
-- Launching a tensor-parallel inference server across several GPUs
-
 # SGLang
 
 High-performance serving framework for LLMs and VLMs with RadixAttention for automatic prefix caching.

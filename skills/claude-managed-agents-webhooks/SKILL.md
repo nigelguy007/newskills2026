@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Building an endpoint that receives Managed Agents session status events
-- Debugging webhook-signature verification failures for Anthropic webhooks
-- Handling vault credential refresh failures delivered by webhook
-
 # Claude Managed Agents Webhooks
 
 ## When to Use This Skill

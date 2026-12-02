@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Judging a consumer or product-led stock the user already knows
-- Checking whether a growth stock's PEG ratio is reasonable
-- Writing down what would prove a stock's investment story wrong
-
 # Lynch Growth
 
 Use this skill to apply Peter Lynch-style common-sense growth investing: find understandable companies early, classify the stock type, connect product observation to financial evidence, and monitor whether the story keeps improving.

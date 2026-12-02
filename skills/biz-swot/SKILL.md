@@ -10,12 +10,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Assessing a company, product or project's strategic position
-- Turning a situation analysis into a short list of strategy options
-- Checking whether a plan ignores weaknesses or threats
-
 # SWOT Analysis with TOWS Matrix
 
 ## Overview

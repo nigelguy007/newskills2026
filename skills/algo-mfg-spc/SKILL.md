@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Monitoring a production line for drift or shifts
-- Setting control limits from a stable baseline period
-- Deciding whether a point is special-cause or normal variation
-
 # Statistical Process Control
 
 ## Overview

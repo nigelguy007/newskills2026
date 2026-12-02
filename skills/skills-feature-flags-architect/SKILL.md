@@ -25,13 +25,6 @@ compatible_tools:
 - gemini-cli
 ---
 
-## When to use
-
-- Shipping a risky change behind a flag with a ramp schedule
-- Auditing a codebase for flags older than 90 days with few call sites
-- Confirming every risky flag has a documented kill switch
-- Comparing LaunchDarkly, GrowthBook, Statsig, Unleash, and Flipt
-
 # Feature Flags Architect
 
 End-to-end discipline for feature flags: classify them, ship them, ramp them, and retire them. Most teams treat flags as throwaway `if`-statements; this skill treats them as a controlled lifecycle with measurable debt.

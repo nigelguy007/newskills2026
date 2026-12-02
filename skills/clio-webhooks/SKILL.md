@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Completing Clio's webhook activation handshake with X-Hook-Secret
-- Signature checks fail on X-Hook-Signature for Clio events
-- Handling matter_opened or matter_closed notifications
-
 # Clio Webhooks
 
 ## When to Use This Skill

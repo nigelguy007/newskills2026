@@ -9,12 +9,6 @@ version: 2.9.0
 license: MIT
 ---
 
-## When to use
-
-- Reviewing staged changes or a commit range before merging a PR
-- Getting a harsher second look at code Claude just wrote
-- Reviewing one file with the --file option
-
 # Adversarial Code Reviewer
 
 ## Description

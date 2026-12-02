@@ -4,12 +4,6 @@ description: Creates and cleans up Git worktrees for parallel feature branches, 
 license: MIT
 ---
 
-## When to use
-
-- Running two feature branches side by side locally
-- Giving each parallel agent its own isolated worktree
-- Cleaning up merged or stale worktrees safely
-
 # Git Worktree Manager
 
 **Tier:** POWERFUL  

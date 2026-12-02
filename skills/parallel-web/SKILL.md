@@ -8,12 +8,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Searching the web for current news or product details
-- Deep research report on a market or competitor
-- Checking that a cited URL says what the citation claims
-
 # Parallel Web Systems API
 
 ## Overview

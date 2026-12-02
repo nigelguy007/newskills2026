@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Judging whether BTC is in an accumulation or distribution phase
-- Reading holder cohort behavior or realized value for a token
-- Checking that enough on-chain data exists before forming a view
-
 # Willy Woo On-Chain
 
 Use this skill to apply Willy Woo-style judgment.

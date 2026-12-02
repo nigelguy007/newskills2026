@@ -6,12 +6,6 @@ argument-hint: <prompt-goal>
 license: Apache-2.0
 ---
 
-## When to use
-
-- Writing a new system prompt for an LLM-based feature
-- Improving a prompt that gives inconsistent outputs
-- Choosing few-shot or chain-of-thought patterns for a reasoning task
-
 # Engineering Prompts
 
 ## When to use

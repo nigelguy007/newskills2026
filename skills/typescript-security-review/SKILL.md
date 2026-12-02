@@ -5,12 +5,6 @@ allowed-tools: Read, Edit, Grep, Glob, Bash
 license: MIT
 ---
 
-## When to use
-
-- Running a security audit on an Express or NestJS API before deployment
-- Reviewing JWT, OAuth2 or session handling in a Node.js codebase
-- Checking a TypeScript repo for hardcoded secrets or vulnerable dependencies
-
 # TypeScript Security Review
 
 ## Overview

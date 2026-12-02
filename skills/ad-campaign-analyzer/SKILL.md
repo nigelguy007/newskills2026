@@ -9,12 +9,6 @@ metadata:
   source: https://github.com/gooseworks-ai/goose-skills
 ---
 
-## When to use
-
-- Deciding which ads to pause after a month of spend
-- Comparing Google and Meta returns on equal terms
-- Splitting a fixed monthly ad budget across channels
-
 # Ad Campaign Analyzer
 
 Take raw campaign performance data and turn it into clear decisions. This skill doesn't just summarize metrics — it diagnoses problems, identifies winners, checks statistical significance, and tells you exactly what to cut, scale, and test next. Then it goes further: it compares channels on equal terms, finds where you're over-spending vs under-spending relative to results, and produces a concrete budget reallocation plan.

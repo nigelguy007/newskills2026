@@ -13,12 +13,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Deciding whether a copied industry practice is efficient or only for legitimacy
-- Assessing regulatory or professional pressure on a strategy
-- Spotting ceremonial policies that are not enforced in operations
-
 # Institutional Theory
 
 ## Overview

@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Sorting products by approval rate when vote counts differ
-- Building a best-rated list from thumbs-up and thumbs-down votes
-- Choosing the confidence level for the ranking penalty
-
 # Wilson Score Ranking
 
 ## Overview

@@ -5,12 +5,6 @@ argument-hint: '[content-type and topic]'
 license: MIT
 ---
 
-## When to use
-
-- Writing a blog post, landing page, or ad set for a brand
-- Drafting an email sequence or newsletter in an established brand voice
-- Checking a draft for readability and platform character limits
-
 # Content Engine
 
 ## When to Use This Skill

@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Debugging a failed RSA256 Signature check on an Alipay or Antom webhook
-- Building a handler for notifyPayment, notifyRefund or notifyDispute events
-- Not for the older openapi/MAPI sign and sign_type scheme
-
 # Alipay Webhooks
 
 Alipay's global / cross-border products — **Antom (Cashier Payment / AMS)** and

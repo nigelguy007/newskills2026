@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Exposing a Spring Boot service's queries as MCP tools
-- Adding a stdio transport for a local Claude Desktop integration
-- Wiring prompt templates with @PromptTemplate parameters
-
 # Spring AI MCP Server Implementation Patterns
 
 Implements MCP servers with Spring AI for AI function calling, tool handlers, and MCP transport configuration.

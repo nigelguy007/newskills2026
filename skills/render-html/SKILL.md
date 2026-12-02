@@ -6,12 +6,6 @@ allowed-tools: Bash(*), Read, Write, mcp__codex__codex
 license: MIT
 ---
 
-## When to use
-
-- Turning an ARIS review or idea report into a shareable HTML view
-- Producing a dashboard-style page from a research wiki summary
-- Rendering offline when CDN-loaded math and code highlighting is unavailable
-
 # /render-html: Markdown → single-file HTML for human reading
 
 > **Markdown is for writers. HTML is for readers.** ARIS workflow nodes write Markdown (canonical, audit-trail-friendly, machine-parseable). `/render-html` turns *selected* artifacts into a polished single-file HTML view for the human who actually has to read them. The Markdown stays the source of truth.

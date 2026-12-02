@@ -9,12 +9,6 @@ metadata:
   source: https://github.com/gooseworks-ai/goose-skills
 ---
 
-## When to use
-
-- Asking what ads a named competitor runs on Meta or Google
-- Finding which hook types and formats dominate a category's ads
-- Looking for ad angles the team has not tested yet
-
 # Competitor Ad Intelligence
 
 Scrape competitor ads from Meta and Google, analyze creative patterns, reverse-engineer landing page funnels, and produce a full strategic teardown — hooks, formats, positioning bets, vulnerabilities, and counter-plays.

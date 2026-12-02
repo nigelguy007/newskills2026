@@ -6,12 +6,6 @@ runx:
 license: MIT
 ---
 
-## When to use
-
-- An operator asks for a plan based on current project or account state.
-- A consequential action needs an approval prompt before any handoff.
-- Checking after an action that the expected receipt or projection appeared.
-
 # Ops Desk
 
 Operate a project, workspace, or account from an agent-controlled desk.

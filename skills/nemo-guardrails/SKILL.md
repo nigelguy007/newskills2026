@@ -19,12 +19,6 @@ dependencies:
 - nemoguardrails
 ---
 
-## When to use
-
-- Refusing prompt-injection or off-topic requests before they reach the model
-- Adding an output check that screens replies for PII or toxicity
-- Writing a Colang flow for a custom refusal message
-
 # NeMo Guardrails - Programmable Safety for LLMs
 
 ## Quick start

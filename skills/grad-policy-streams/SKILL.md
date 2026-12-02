@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Explaining why a policy was adopted at one moment rather than earlier
-- Identifying the policy entrepreneur who coupled problems with available solutions
-- Judging whether a problem window or political window is open for a proposal
-
 # Multiple Streams Framework
 
 ## Overview

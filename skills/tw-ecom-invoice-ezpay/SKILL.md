@@ -21,12 +21,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Issuing a B2B invoice with a buyer's unified business number
-- Voiding a wrongly issued invoice inside the same bimonthly period
-- Issuing an allowance when the void window has closed
-
 # ezPay E-Invoice Methodology
 
 ## When to use this skill

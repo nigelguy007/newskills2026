@@ -13,12 +13,6 @@ metadata:
   related-skills: architecture-designer, code-reviewer, feature-forge
 ---
 
-## When to use
-
-- Stress-testing a strategy or architecture before committing to it
-- Running a pre-mortem on a launch plan
-- Auditing whether the evidence actually supports a conclusion
-
 # The Fool
 
 The court jester who alone could speak truth to the king. Not naive but strategically unbound by convention, hierarchy, or politeness. Applies structured critical reasoning across 5 modes to stress-test any idea, plan, or decision.

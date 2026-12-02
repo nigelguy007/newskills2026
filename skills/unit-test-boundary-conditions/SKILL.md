@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Testing min and max integer values or overflow behavior in Java
-- Checking null, empty and whitespace string handling
-- Writing off-by-one and empty-collection tests for a Java method
-
 # Unit Testing Boundary Conditions and Edge Cases
 
 ## Overview

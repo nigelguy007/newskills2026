@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Converting a JVM service into a fast-starting native binary
-- Fixing ClassNotFound or reflection errors in a native build
-- Adding the native build plugin to a Maven or Gradle project
-
 # GraalVM Native Image for Java Applications
 
 Expert skill for building high-performance native executables from Java applications using GraalVM Native Image, dramatically reducing startup time and memory consumption.

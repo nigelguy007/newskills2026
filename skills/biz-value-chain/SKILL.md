@@ -10,12 +10,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Finding which activities create the margin a competitor cannot easily copy
-- Deciding which operations to outsource and which to keep in-house
-- Locating cost centers in procurement, logistics or service delivery
-
 # Value Chain Analysis
 
 ## Overview

@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Bash
 license: MIT
 ---
 
-## When to use
-
-- Starting a new serverless project with sam init
-- Converting handlers and resources into a SAM template
-- Testing a function with sam local invoke before deploying
-
 # AWS SAM Bootstrap
 
 ## Overview

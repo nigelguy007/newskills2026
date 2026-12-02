@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Building an endpoint that receives Zift notifications
-- Fixing Zift retries caused by a wrong acknowledgement body
-- Routing chargeback, return or subscription events to handlers
-
 # Zift Webhooks
 
 Zift (a payments platform / gateway) delivers **notifications** — billing and

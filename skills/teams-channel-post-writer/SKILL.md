@@ -4,12 +4,6 @@ description: Writes educational Teams channel posts that teach colleagues about 
 license: MIT
 ---
 
-## When to use
-
-- Announcing a new Claude Code feature to an internal channel
-- Sharing a productivity tip with concrete example prompts
-- Documenting a lesson learned from using Claude Code
-
 # Teams Channel Post Writer
 
 ## Overview

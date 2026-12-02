@@ -4,12 +4,6 @@ description: Drafts self-assessments, peer reviews and upward feedback in STAR f
 license: MIT
 ---
 
-## When to use
-
-- Drafting my self-assessment for the review cycle
-- Writing a peer review for a colleague
-- Preparing upward feedback for my manager
-
 # Performance Review Writer
 
 Draft self-assessments, peer reviews, and upward feedback that sound like you — not corporate boilerplate. Uses WorkIQ to surface your actual contributions and communications, then structures them into honest, impact-focused writing.

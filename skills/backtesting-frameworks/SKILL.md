@@ -4,12 +4,6 @@ description: Explains how to build a backtesting system for trading strategies t
 license: MIT
 ---
 
-## When to use
-
-- Designing a backtest engine that uses point-in-time data
-- Setting up walk-forward or out-of-sample validation for a strategy
-- Modeling transaction costs and market impact in historical tests
-
 # Backtesting Frameworks
 
 Build robust, production-grade backtesting systems that avoid common pitfalls and produce reliable strategy performance estimates.

@@ -4,12 +4,6 @@ description: 'Gives a general method for bugs, performance problems, memory leak
 license: MIT
 ---
 
-## When to use
-
-- An intermittent bug needs a reproduction plan
-- Profiling shows a slow code path or steady memory growth
-- Analyzing a stack trace or crash dump from production
-
 # Debugging Strategies
 
 Transform debugging from frustrating guesswork into systematic problem-solving with proven strategies, powerful tools, and methodical approaches.

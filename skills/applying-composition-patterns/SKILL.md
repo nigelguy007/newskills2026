@@ -7,12 +7,6 @@ paths:
 license: Apache-2.0
 ---
 
-## When to use
-
-- Replacing three or more boolean props with compound components
-- Lifting state into a provider component
-- Reviewing React component architecture before a refactor
-
 # Applying Composition Patterns
 
 ## When to use

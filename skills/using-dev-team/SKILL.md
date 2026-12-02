@@ -4,12 +4,6 @@ description: 'Selects and dispatches Ring''s developer specialist agents for a t
 license: Apache-2.0
 ---
 
-## When to use
-
-- Choosing between the backend-go, backend-ts, frontend, or helm agents
-- Splitting independent backend, frontend, and Helm tasks in parallel
-- Writing a dispatch prompt for a Ring specialist agent
-
 # Using Ring Developer Specialists
 
 ## When to use

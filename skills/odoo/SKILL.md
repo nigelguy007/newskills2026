@@ -16,12 +16,6 @@ metadata:
   status: beta
 ---
 
-## When to use
-
-- Listing or creating CRM contacts and leads in an Odoo instance through Apideck
-- Pulling Odoo customer invoices or vendor bills for reconciliation
-- Checking coverage before relying on the beta Odoo connector
-
 # Odoo (via Apideck)
 
 Access Odoo through Apideck's **CRM, Accounting** unified API — one of 21 CRM connectors that share the same method surface. Code you write here ports to Salesforce, HubSpot, Pipedrive and 17 other CRM connectors by changing a single `serviceId` string. Apideck handles auth, pagination, rate limiting, and retries so you don't write per-tenant Odoo plumbing.

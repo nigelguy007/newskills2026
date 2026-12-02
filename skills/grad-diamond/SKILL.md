@@ -13,12 +13,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Assessing whether a country is a good home base for a specific industry
-- Diagnosing which diamond determinant is weak for an industry cluster
-- Comparing national environments for an investment or relocation decision
-
 # Diamond Model (Porter, 1990): National Competitive Advantage
 
 ## Overview

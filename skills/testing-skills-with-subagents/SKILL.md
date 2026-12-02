@@ -4,12 +4,6 @@ description: 'Method for hardening a discipline-enforcing skill: run pressure sc
 license: Apache-2.0
 ---
 
-## When to use
-
-- Before publishing a new skill that enforces a process rule
-- A deployed skill keeps being rationalized away under deadline pressure
-- Editing a discipline skill and needing evidence that it still holds
-
 # Testing Skills With Subagents
 
 ## When to use

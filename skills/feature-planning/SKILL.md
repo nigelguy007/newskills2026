@@ -4,13 +4,6 @@ description: 'Breaks a feature request or enhancement into an implementation pla
 license: Apache-2.0
 ---
 
-## When to use
-
-- User requests a new feature or an enhancement
-- Asks 'plan how to implement X' for a multi-step change
-- Requirements are vague and need clarifying
-- Wants file-level tasks before coding starts
-
 # Feature Planning
 
 Systematically analyze feature requests and create detailed, actionable implementation plans.

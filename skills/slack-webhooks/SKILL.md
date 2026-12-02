@@ -8,13 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Setting up the Request URL for a Slack app's Events API
-- Debugging X-Slack-Signature mismatches in Express or FastAPI
-- Handling the url_verification challenge when first configuring the endpoint
-- Returning a 2xx within 3 seconds so Slack does not retry
-
 # Slack Webhooks
 
 ## When to Use This Skill

@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Setting up an Express or FastAPI endpoint to receive Linear events
-- Debugging a Linear signature check that rejects every delivery
-- Ignoring replayed Linear deliveries older than one minute
-
 # Linear Webhooks
 
 ## When to Use This Skill

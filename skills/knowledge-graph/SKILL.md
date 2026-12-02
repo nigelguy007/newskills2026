@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Grep, Glob, Bash
 license: MIT
 ---
 
-## When to use
-
-- Reusing earlier codebase discoveries instead of re-exploring
-- Checking that a task's required components exist before implementing
-- Validating provides and expects between completed tasks
-
 # Knowledge Graph Skill
 
 ## Overview

@@ -4,12 +4,6 @@ description: 'Guides the human side of code review: writing specific, kind feedb
 license: MIT
 ---
 
-## When to use
-
-- Writing constructive review comments that are specific and actionable
-- Setting team review standards, checklists or PR size limits
-- Mentoring a junior developer through pull request feedback
-
 # Code Review Excellence
 
 Transform code reviews from gatekeeping to knowledge sharing through constructive feedback, systematic analysis, and collaborative improvement.

@@ -4,12 +4,6 @@ description: Runs a short pre-mortem on a planned product, feature, or landing p
 license: MIT
 ---
 
-## When to use
-
-- About to start an MVP, SaaS app, or agent workflow with unclear demand
-- Deciding whether a new feature should be built or validated first
-- Checking the positioning of a launch page before development
-
 # Before You Build
 
 Run a compact pre-mortem before implementation. The goal is not to block building; it is to identify the highest-risk assumption, the smallest validation step, and the build scope that should be delayed until evidence improves.

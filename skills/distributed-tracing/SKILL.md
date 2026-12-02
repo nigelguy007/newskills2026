@@ -4,12 +4,6 @@ description: Implements distributed tracing with Jaeger and Tempo to follow requ
 license: MIT
 ---
 
-## When to use
-
-- Debugging latency across several microservices in one request path
-- Adding trace context propagation at service boundaries
-- Correlating log lines with trace IDs
-
 # Distributed Tracing
 
 Implement distributed tracing with Jaeger and Tempo for request flow visibility across microservices.

@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Pulling expression for a set of genes in one cell type across many donors
-- Counting cells by tissue or disease before running an analysis
-- Comparing a new single-cell dataset against a large reference atlas
-
 # CZ CELLxGENE Census
 
 ## Overview

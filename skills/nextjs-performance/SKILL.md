@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Fixing a slow Largest Contentful Paint on a page with a hero image
-- Moving data fetching out of a Client Component to cut JavaScript
-- Setting cache tags so only changed data is revalidated
-
 # Next.js Performance Optimization
 
 Expert guidance for optimizing Next.js applications with focus on Core Web Vitals, modern patterns, and best practices.

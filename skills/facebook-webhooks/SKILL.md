@@ -8,13 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Completing the Facebook webhook verification handshake
-- X-Hub-Signature-256 check keeps failing
-- Handling Page feed, mention or Messenger message events
-- Subscribing to an Instagram comments webhook
-
 # Facebook Webhooks
 
 Facebook webhooks are delivered through the **Meta Graph API** and are shared by

@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Generating and testing candidate hypotheses on an observational tabular dataset
-- Combining paper-derived hypotheses with patterns found in the data
-- Running the hypogenic_generation and hypogenic_inference commands
-
 # Hypogenic
 
 ## Overview

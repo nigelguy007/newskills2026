@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Mapping actors and authority in a public-private partnership
-- Assessing accountability gaps in a multi-stakeholder collaboration
-- Comparing hierarchy, market and network modes for a policy area
-
 # Governance Theory
 
 ## Overview

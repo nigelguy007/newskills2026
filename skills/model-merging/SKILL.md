@@ -22,12 +22,6 @@ dependencies:
 - torch
 ---
 
-## When to use
-
-- Blending a math-tuned and a chat-tuned model of the same base without retraining
-- Writing a mergekit YAML config for SLERP or TIES merging
-- Comparing merge methods to reduce interference between task vectors
-
 # Model Merging: Combining Pre-trained Models
 
 ## When to Use This Skill

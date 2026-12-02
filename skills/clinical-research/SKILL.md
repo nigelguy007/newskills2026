@@ -22,12 +22,6 @@ compatible_tools:
 - gemini-cli
 ---
 
-## When to use
-
-- Estimating sample size for a two-arm means, proportions or survival design
-- Deciding whether a surrogate endpoint can anchor a primary endpoint
-- Scoring a draft study plan before a phase-gate review
-
 # clinical-research
 
 Prospective clinical study DESIGN: endpoints, sample size / power, and phase-gate feasibility. Every output is an **estimate with stated assumptions** routed to a **named human owner**. This skill never gives clinical advice as fact and never substitutes for a biostatistician or regulatory affairs.

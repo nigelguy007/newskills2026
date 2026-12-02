@@ -6,12 +6,6 @@ model: inherit
 license: MIT
 ---
 
-## When to use
-
-- A one-line feature idea needs structure before running /specs.brainstorm
-- Adding non-goals and negative requirements to a feature request
-- Not for code refactoring, bug fixes or general prompt engineering
-
 # Brainstorm Prompt Optimizer
 
 Transform a raw idea into an optimized prompt ready for the brainstorming workflow (`/specs.brainstorm`).

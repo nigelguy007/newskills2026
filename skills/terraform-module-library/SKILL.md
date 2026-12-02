@@ -4,12 +4,6 @@ description: Provides patterns and example layouts for reusable Terraform module
 license: MIT
 ---
 
-## When to use
-
-- Building a reusable VPC or Kubernetes cluster module for several teams
-- Setting an organization-wide module structure with examples and tests
-- Standardizing provisioning across AWS, Azure, GCP or OCI
-
 # Terraform Module Library
 
 Production-ready Terraform module patterns for AWS, Azure, GCP, and OCI infrastructure.

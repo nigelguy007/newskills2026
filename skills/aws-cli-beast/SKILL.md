@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Bash
 license: MIT
 ---
 
-## When to use
-
-- Bulk changes across many EC2, S3 or IAM resources
-- A destructive command needs a safe dry run first
-- Multi-profile or multi-region CLI work
-
 # AWS CLI Beast Mode
 
 ## Overview

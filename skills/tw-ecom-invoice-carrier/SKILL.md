@@ -18,11 +18,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Designing a checkout carrier field with validation and clear error text
-- Adding a donation-code option to an e-invoice checkout flow
-
 # E-Invoice Carriers (載具)
 
 > **STATUS: SKELETON** — body pending.

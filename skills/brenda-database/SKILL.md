@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Comparing enzyme kinetic parameters across organisms for a pathway model
-- Finding enzymes for a substrate or reaction equation
-- Checking optimal pH or temperature conditions for an enzyme
-
 # BRENDA Database
 
 ## Overview

@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Bash
 license: MIT
 ---
 
-## When to use
-
-- Caching an expensive product lookup with a TTL in Caffeine
-- Evicting user cache entries after an update endpoint runs
-- Diagnosing a cache miss caused by self-invocation
-
 # Spring Boot Cache Abstraction
 
 ## Overview

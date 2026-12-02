@@ -4,12 +4,6 @@ description: Explains EXPLAIN and EXPLAIN ANALYZE output for PostgreSQL, chooses
 license: MIT
 ---
 
-## When to use
-
-- Reading a PostgreSQL EXPLAIN ANALYZE plan for a slow query
-- Choosing between B-tree, GIN, or partial indexes
-- Fixing a function call in a WHERE clause that blocks index use
-
 # SQL Optimization Patterns
 
 Transform slow database queries into lightning-fast operations through systematic optimization, proper indexing, and query plan analysis.

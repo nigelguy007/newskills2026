@@ -15,12 +15,6 @@ metadata:
   status: beta
 ---
 
-## When to use
-
-- Listing or creating tickets in a Linear Multiworkspace from an app or agent
-- Writing issue-tracker code that can switch connectors by changing one serviceId
-- Falling back to the Apideck proxy for a Linear endpoint the unified API lacks
-
 # Linear Multiworkspace (via Apideck)
 
 Access Linear Multiworkspace through Apideck's **Issue Tracking** unified API — one of 6 Issue Tracking connectors that share the same method surface. Code you write here ports to Jira, GitHub, GitLab and 2 other Issue Tracking connectors by changing a single `serviceId` string. Apideck handles auth, pagination, rate limiting, and retries so you don't write per-tenant Linear Multiworkspace plumbing.

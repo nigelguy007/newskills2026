@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Glob, Grep, Bash
 license: MIT
 ---
 
-## When to use
-
-- Writing few-shot examples for a sentiment or classification prompt
-- Structuring a chain-of-thought template that ends in a final answer
-- Building a reusable prompt template with variables and a role
-
 # Prompt Engineering
 
 ## Overview

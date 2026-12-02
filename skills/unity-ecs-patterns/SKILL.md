@@ -4,12 +4,6 @@ description: 'Covers Unity DOTS patterns: Entity Component System design, ISyste
 license: MIT
 ---
 
-## When to use
-
-- Converting a Unity gameplay system from MonoBehaviour to ECS
-- Writing ISystem and Burst-compiled jobs for thousands of entities
-- Fixing a native collection leak or a structural change error in DOTS
-
 # Unity ECS Patterns
 
 Production patterns for Unity's Data-Oriented Technology Stack (DOTS) including Entity Component System, Job System, and Burst Compiler.

@@ -6,12 +6,6 @@ metadata:
   skill-author: Kuan-lin Huang
 ---
 
-## When to use
-
-- Listing measured ligands and affinities for a protein target by UniProt ID
-- Pulling SAR data for a compound series by SMILES similarity
-- Building a binding-affinity benchmark dataset for a machine-learning model
-
 # BindingDB Database
 
 ## Overview

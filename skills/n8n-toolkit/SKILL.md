@@ -39,12 +39,6 @@ metadata:
   - ColdIQ — Signal-to-action routing
 ---
 
-## When to use
-
-- Designing a form-to-CRM lead routing flow with a sub-60-second target
-- Choosing between n8n, Clay and an MCP agent for a sales task
-- Adding human approval before outbound sends from an automation
-
 # n8n Toolkit
 
 ## Overview

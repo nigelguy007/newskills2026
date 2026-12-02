@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Reviewing a growth stock's base for a VCP breakout pivot and stop level
-- Judging whether a base is too loose, extended or still worth watching
-- Structuring a trade plan with entry, first add and invalidation levels
-
 # Minervini VCP
 
 Use this skill to apply Mark Minervini-style Volatility Contraction Pattern analysis: find leading stocks in uptrends, wait for volatility to contract through successive pullbacks, buy the breakout through a pivot, and cut quickly if the setup fails.

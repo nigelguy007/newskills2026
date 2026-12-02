@@ -4,12 +4,6 @@ description: Writes Python for n8n Code nodes using the _input, _json and _node 
 license: MIT
 ---
 
-## When to use
-
-- Using a standard-library function such as hashlib or statistics in a Code node
-- Writing an n8n transformation where the user prefers Python syntax
-- Checking which imports are unavailable in the n8n Python sandbox
-
 # Python Code Node (Beta)
 
 Expert guidance for writing Python code in n8n Code nodes.

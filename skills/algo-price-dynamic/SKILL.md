@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Setting surge or time-based prices for hotel rooms or tickets
-- Adjusting prices for perishable stock as the date approaches
-- Adding price floors and rate-of-change limits
-
 # Dynamic Pricing
 
 ## Overview

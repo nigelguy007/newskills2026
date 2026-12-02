@@ -23,12 +23,6 @@ dependencies:
 - torch
 ---
 
-## When to use
-
-- Fitting a 7B or 13B model onto a 12 to 24 GB GPU
-- Setting up QLoRA fine-tuning with an NF4 base model
-- Choosing between 8-bit and 4-bit configs for a given memory budget
-
 # bitsandbytes - LLM Quantization
 
 ## Quick start

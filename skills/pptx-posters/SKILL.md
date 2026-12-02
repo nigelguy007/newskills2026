@@ -7,12 +7,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- The user explicitly asks for a PowerPoint or PPTX research poster
-- An HTML poster must be exported to PDF through the browser print dialog
-- Not for generic research poster requests, which belong to latex-posters
-
 # PPTX Research Posters (HTML-Based)
 
 ## Overview

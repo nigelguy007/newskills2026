@@ -7,12 +7,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Converting a DOI, PMID or arXiv ID into a formatted BibTeX entry
-- Finding highly cited papers on a topic through Google Scholar or PubMed
-- Cleaning a BibTeX file for duplicates and inconsistent formatting
-
 # Citation Management
 
 ## Overview

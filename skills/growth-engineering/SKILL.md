@@ -4,12 +4,6 @@ description: Designs growth systems such as product-led growth motions, referral
 license: MIT
 ---
 
-## When to use
-
-- Designing a referral or affiliate program with incentives
-- Planning a Product Hunt or beta launch timeline
-- Estimating a viral coefficient and time-to-value for activation
-
 # Growth Engineering
 
 ## When to Use This Skill

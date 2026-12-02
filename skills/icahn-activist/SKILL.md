@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Assessing whether sum-of-the-parts value justifies an activist campaign
-- Reviewing a proposed buyback, asset sale or spin-off thesis
-- Judging whether poison pills or voting control block a board change
-
 # Icahn Activist
 
 Use this skill to apply Carl Icahn-style activist thinking: identify a valuable but mismanaged company, define what should change, estimate value after change, and assess whether activism can force the catalyst.

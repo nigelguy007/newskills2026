@@ -4,12 +4,6 @@ description: 'Writes a Product Requirements Document that explains what a featur
 license: Apache-2.0
 ---
 
-## When to use
-
-- Starting a new product feature before any architecture decisions
-- Defining in-scope and out-of-scope boundaries for a release
-- Writing testable acceptance criteria for each requirement
-
 # PRD Creation — WHAT and WHY Before HOW
 
 ## When to use

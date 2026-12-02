@@ -4,12 +4,6 @@ description: Creates Kubernetes manifests for Deployments, Services, ConfigMaps,
 license: MIT
 ---
 
-## When to use
-
-- Writing a Deployment and Service for a containerized app
-- Adding resource limits, probes and a security context to a manifest
-- Debugging pods that will not start or services with no endpoints
-
 # Kubernetes Manifest Generator
 
 Step-by-step guidance for creating production-ready Kubernetes manifests including Deployments, Services, ConfigMaps, Secrets, and PersistentVolumeClaims.

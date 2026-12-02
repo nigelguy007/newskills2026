@@ -4,12 +4,6 @@ description: Writes Istio VirtualService and DestinationRule configs for routing
 license: MIT
 ---
 
-## When to use
-
-- Splitting traffic 90/10 between stable and canary subsets
-- Adding retries, timeouts or circuit breaking to a service mesh
-- Setting up traffic mirroring or fault injection for tests
-
 # Istio Traffic Management
 
 Comprehensive guide to Istio traffic management for production service mesh deployments.

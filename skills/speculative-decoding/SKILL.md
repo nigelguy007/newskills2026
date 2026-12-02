@@ -20,12 +20,6 @@ dependencies:
 - torch
 ---
 
-## When to use
-
-- Adding an assistant draft model to a transformers generate call
-- Choosing Medusa heads or lookahead decoding for a 7B chat model
-- Estimating the speedup range before deploying a latency-sensitive service
-
 # Speculative Decoding: Accelerating LLM Inference
 
 ## When to Use This Skill

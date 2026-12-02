@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Finding natural groups in an email or collaboration network
-- Segmenting customers by how they interact
-- Checking the modularity of a graph partition
-
 # Louvain Community Detection
 
 ## Overview

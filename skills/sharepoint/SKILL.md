@@ -14,12 +14,6 @@ metadata:
   verified: true
 ---
 
-## When to use
-
-- Uploading or downloading a document in a SharePoint document library
-- Listing files and folders across the drives of a Microsoft 365 tenant
-- Generating a shared link for a SharePoint file
-
 # SharePoint (via Apideck)
 
 Access SharePoint through Apideck's **File Storage** unified API — one of 5 File Storage connectors that share the same method surface. Code you write here ports to Box, Dropbox, Google Drive and 1 other File Storage connectors by changing a single `serviceId` string. Apideck handles auth, pagination, rate limiting, and retries so you don't write per-tenant SharePoint plumbing.

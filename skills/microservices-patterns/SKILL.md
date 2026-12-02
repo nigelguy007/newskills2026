@@ -4,12 +4,6 @@ description: Summarizes microservices patterns for service boundaries by capabil
 license: MIT
 ---
 
-## When to use
-
-- A monolith is being decomposed incrementally with a strangler fig approach.
-- Distributed transactions need saga steps with compensating actions.
-- Inter-service calls need circuit breakers, retries with backoff, or bulkheads.
-
 # Microservices Patterns
 
 Master microservices architecture patterns including service boundaries, inter-service communication, data management, and resilience patterns for building distributed systems.

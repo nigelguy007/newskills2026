@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Screening a Series A to C company's founding team and market
-- Testing product-market fit evidence before an investment review
-- Drafting a diligence memo with explicit invalidation criteria
-
 # Sequoia Founder Market
 
 Use this skill to apply Sequoia Capital-style judgment.

@@ -4,12 +4,6 @@ description: 'Covers setting up and optimizing monorepos with Turborepo, Nx and 
 license: MIT
 ---
 
-## When to use
-
-- Creating a new pnpm and Turborepo workspace with apps and shared packages
-- Cutting CI build time with a task pipeline and remote cache
-- Moving several repositories into one monorepo
-
 # Monorepo Management
 
 Build efficient, scalable monorepos that enable code sharing, consistent tooling, and atomic changes across multiple packages and applications.

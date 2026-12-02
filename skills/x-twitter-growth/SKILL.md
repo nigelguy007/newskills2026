@@ -9,12 +9,6 @@ metadata:
   updated: 2026-03-10
 ---
 
-## When to use
-
-- Auditing an X profile's bio, pinned tweet, and recent activity
-- Comparing a niche's top accounts on hook style and format mix
-- Writing a five-to-twelve tweet thread with a strong opening hook
-
 # X/Twitter Growth Engine
 
 X-specific growth skill. For general social media content across platforms, see `social-content`. For social strategy and calendar planning, see `social-media-manager`. This skill goes deep on X.

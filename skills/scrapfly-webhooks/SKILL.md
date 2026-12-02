@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Debugging a failing X-Scrapfly-Webhook-Signature check
-- Receiving async scrape, extraction or screenshot results
-- Routing Crawler API events such as crawler_finished
-
 # Scrapfly Webhooks
 
 ## When to Use This Skill

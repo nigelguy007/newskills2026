@@ -6,13 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Looking up gene coordinates, transcripts or sequences by symbol
-- Predicting consequences of a variant with Ensembl VEP
-- Finding orthologs of a gene across species
-- Converting coordinates between GRCh37 and GRCh38
-
 # Ensembl Database
 
 ## Overview

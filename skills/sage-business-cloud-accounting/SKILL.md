@@ -15,11 +15,6 @@ metadata:
   status: beta
 ---
 
-## When to use
-
-- Sales invoices or purchase bills in Sage Business Cloud Accounting need code access
-- Payments or journal entries must be reconciled against a Sage ledger
-
 # Sage Business Cloud Accounting (via Apideck)
 
 Access Sage Business Cloud Accounting through Apideck's **Accounting** unified API — one of 34 Accounting connectors that share the same method surface. Code you write here ports to Access Financials, Acumatica, banqUP and 30 other Accounting connectors by changing a single `serviceId` string. Apideck handles auth, pagination, rate limiting, and retries so you don't write per-tenant Sage Business Cloud Accounting plumbing.

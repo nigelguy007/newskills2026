@@ -15,12 +15,6 @@ metadata:
   status: beta
 ---
 
-## When to use
-
-- Listing or searching contacts and leads that come from Microsoft Outlook through Apideck
-- Checking which CRM operations the beta Outlook connector supports before coding
-- Falling back to the Apideck Proxy API for an Outlook operation the unified API does not cover
-
 # Microsoft Outlook (via Apideck)
 
 Access Microsoft Outlook through Apideck's **CRM** unified API — one of 21 CRM connectors that share the same method surface. Code you write here ports to Odoo, Salesforce, HubSpot and 17 other CRM connectors by changing a single `serviceId` string. Apideck handles auth, pagination, rate limiting, and retries so you don't write per-tenant Microsoft Outlook plumbing.

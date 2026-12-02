@@ -18,13 +18,6 @@ metadata:
   sandboxAvailable: true
 ---
 
-## When to use
-
-- Working with a Dutch Exact Online division
-- Reconciling payments for a Netherlands administration
-- Deciding between exact-online, exact-online-nl and exact-online-uk
-- Checking beta coverage gaps on the NL connector
-
 # Exact Online NL (via Apideck)
 
 Access Exact Online NL through Apideck's **Accounting** unified API — one of 34 Accounting connectors that share the same method surface. Code you write here ports to Access Financials, Acumatica, banqUP and 30 other Accounting connectors by changing a single `serviceId` string. Apideck handles auth, pagination, rate limiting, and retries so you don't write per-tenant Exact Online NL plumbing.

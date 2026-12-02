@@ -10,12 +10,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Writing a positioning statement once target segments are chosen
-- Mapping how customers see the brand against named competitors
-- Selecting brand personality traits for tone and visual identity
-
 # Brand Positioning
 
 ## Overview

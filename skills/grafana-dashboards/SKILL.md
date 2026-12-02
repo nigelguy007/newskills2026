@@ -4,12 +4,6 @@ description: Designs production Grafana dashboards for Prometheus metrics using 
 license: MIT
 ---
 
-## When to use
-
-- Building a service dashboard with rate, errors, and latency panels
-- Creating an SLO or error-budget dashboard
-- Turning Prometheus queries into a shareable Grafana JSON
-
 # Grafana Dashboards
 
 Create and manage production-ready Grafana dashboards for comprehensive system observability.

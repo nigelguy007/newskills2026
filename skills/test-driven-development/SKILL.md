@@ -4,12 +4,6 @@ description: 'Enforces the RED-GREEN-REFACTOR loop for new features and bug fixe
 license: Apache-2.0
 ---
 
-## When to use
-
-- Starting a new feature where the tests should come before the code
-- Reproducing a bug with a failing test before fixing it
-- Checking that a test failed for the expected reason before implementation
-
 # Test-Driven Development (TDD)
 
 ## When to use

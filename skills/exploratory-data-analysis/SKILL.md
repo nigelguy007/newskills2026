@@ -6,13 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- User gives a path to a FASTQ, VCF, mzML or similar file
-- Asked to explore, analyze or summarize a data file
-- Needs a data quality report before analysis
-- Asks what analysis suits a given scientific file
-
 # Exploratory Data Analysis
 
 ## Overview

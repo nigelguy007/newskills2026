@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Grading how a SaaS platform's webhooks and event destinations work for integrators
-- Reviewing a vendor's webhook signing, retry semantics, and event catalog
-- Producing a scored YAML audit with prioritized recommendations for a platform
-
 # Webhook DX Audit
 
 Audit how a platform's customers experience its outbound webhooks and event destinations, end to end, from discovery through to production, and produce a scored YAML audit file with specific, prioritized recommendations.

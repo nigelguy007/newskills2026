@@ -4,12 +4,6 @@ description: Plans and configures links between on-premises networks and AWS, Az
 license: MIT
 ---
 
-## When to use
-
-- Connecting a data center to a cloud VPC or virtual network
-- Choosing between VPN and dedicated circuits for hybrid traffic
-- Setting up redundant tunnels for a gradual cloud migration
-
 # Hybrid Cloud Networking
 
 Configure secure, high-performance connectivity between on-premises and cloud environments using VPN, Direct Connect, ExpressRoute, Interconnect, and FastConnect.

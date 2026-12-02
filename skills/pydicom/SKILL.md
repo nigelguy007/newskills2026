@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Extracting pixel arrays and window settings from a CT or MRI series
-- Anonymizing patient identifiers before sharing a DICOM dataset
-- Converting a DICOM slice to PNG for review
-
 # Pydicom
 
 ## Overview

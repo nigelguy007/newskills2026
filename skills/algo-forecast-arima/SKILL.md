@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Forecasting the next months of sales or demand from one series
-- Testing whether a series is stationary before modeling
-- Checking residuals for leftover autocorrelation
-
 # ARIMA Time Series Model
 
 ## Overview

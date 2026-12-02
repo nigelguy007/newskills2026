@@ -4,12 +4,6 @@ description: 'Writes a rolling-wave phased implementation plan from an existing 
 license: Apache-2.0
 ---
 
-## When to use
-
-- Breaking a multi-file feature into phases before any code is written
-- Handing a spec to a separate implementer with a living plan document
-- Planning a feature that spans backend, frontend, and infra
-
 # Writing Plans
 
 ## When to use

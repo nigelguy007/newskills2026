@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Automating creation or snapshots of RDS instances from a Java tool
-- Waiting in code for an instance to become available
-- Checking instance status in a health job
-
 # AWS SDK for Java v2 - RDS Management
 
 ## Overview

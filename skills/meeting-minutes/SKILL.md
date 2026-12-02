@@ -4,12 +4,6 @@ description: Generates concise minutes for internal meetings of an hour or less,
 license: MIT
 ---
 
-## When to use
-
-- An internal sync, triage, or design review of 60 minutes or less needs written minutes.
-- Action items need owners and due dates ready to paste into GitHub Issues or Jira.
-- Ad-hoc notes with no agenda are accepted but flagged as gaps in the record.
-
 # Meeting Minutes Skill — Short Internal Meetings
 
 ## Purpose / Overview

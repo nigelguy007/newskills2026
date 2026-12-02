@@ -4,12 +4,6 @@ description: 'Sets up Python style and tooling: ruff lint and format rules in py
 license: MIT
 ---
 
-## When to use
-
-- Starting linting and formatting for a new Python project
-- Writing or reviewing docstrings and naming in a Python codebase
-- Configuring mypy or pyright in pyproject.toml
-
 # Python Code Style & Documentation
 
 Consistent code style and clear documentation make codebases maintainable and collaborative. This skill covers modern Python tooling, naming conventions, and documentation standards.

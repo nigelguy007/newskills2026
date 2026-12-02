@@ -7,12 +7,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Writing referee comments on a manuscript
-- Checking CONSORT, STROBE or PRISMA reporting
-- Reviewing a grant proposal's methods and statistics
-
 # Scientific Critical Evaluation and Peer Review
 
 ## Overview

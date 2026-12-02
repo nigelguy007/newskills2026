@@ -4,12 +4,6 @@ description: Describes secrets management for CI/CD pipelines with HashiCorp Vau
 license: MIT
 ---
 
-## When to use
-
-- Moving hardcoded API keys or passwords out of a pipeline config
-- Pulling Vault or AWS Secrets Manager values into a CI job
-- Setting up automatic rotation for database credentials
-
 # Secrets Management
 
 Secure secrets management practices for CI/CD pipelines using Vault, AWS Secrets Manager, and other tools.

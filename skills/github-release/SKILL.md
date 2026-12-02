@@ -5,12 +5,6 @@ compatibility: 'requires: gh CLI and git'
 license: MIT
 ---
 
-## When to use
-
-- Cutting a new version of a single-package library
-- Generating a Keep a Changelog section from commits
-- Opening a release PR after a SemVer bump
-
 # GitHub Release Skill
 
 This skill automates the full release workflow for a single-package GitHub repository,

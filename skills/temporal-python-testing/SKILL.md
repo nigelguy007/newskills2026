@@ -4,12 +4,6 @@ description: Guides pytest testing of Temporal Python workflows and activities, 
 license: MIT
 ---
 
-## When to use
-
-- Writing unit tests for a Temporal workflow with time-skipping
-- Mocking activities to test workflow logic in isolation
-- Replaying production histories to check workflow determinism in CI
-
 # Temporal Python Testing Strategies
 
 Comprehensive testing approaches for Temporal workflows using pytest, progressive disclosure resources for specific testing scenarios.

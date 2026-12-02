@@ -4,12 +4,6 @@ description: Shows how to write unit tests for shell scripts with the Bats frame
 license: MIT
 ---
 
-## When to use
-
-- Adding a Bats test suite to a shell script repository
-- Testing error handling and usage messages of a CLI script
-- Running the same script under bash, sh, and dash
-
 # Bats Testing Patterns
 
 Comprehensive guidance for writing comprehensive unit tests for shell scripts using Bats (Bash Automated Testing System), including test patterns, fixtures, and best practices for production-grade shell testing.

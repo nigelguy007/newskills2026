@@ -7,12 +7,6 @@ acceptLicenseTerms: true
 license: MIT
 ---
 
-## When to use
-
-- Cutting a podcast or interview into several 9:16 clips for short-video platforms
-- Getting highlight timestamps only, to drive a custom renderer
-- Producing square or 4:5 clips from a hosted video URL
-
 # AI Clipping
 
 **One API call: long video in → ranked vertical short clips out.**

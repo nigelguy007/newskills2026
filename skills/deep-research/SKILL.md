@@ -4,12 +4,6 @@ description: Runs a multi-source research investigation with falsifiable hypothe
 license: MIT
 ---
 
-## When to use
-
-- A strategy or irreversible decision needs rigorous sourcing
-- Comparing several products, markets or methods with defensible evidence
-- Building a research folder that can be refreshed later
-
 # Deep Research — Disciplined Meta-Research
 
 Turn "research this topic" into an auditable, reusable investigation instead of a one-shot wall of text. The output is a folder you can return to in a month: every claim traces to a specific source file, the plan documents *why* each choice was made, and a refresh protocol lets you update it later without re-running everything.

@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Bash
 license: MIT
 ---
 
-## When to use
-
-- Adding a customer-managed KMS key and encrypted resources to a stack
-- Storing and rotating credentials with Secrets Manager
-- Reviewing a template for least-privilege and encryption gaps
-
 # AWS CloudFormation Security Infrastructure
 
 ## Overview

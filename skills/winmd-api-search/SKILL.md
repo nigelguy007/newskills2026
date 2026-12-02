@@ -4,12 +4,6 @@ description: Finds Windows desktop APIs by capability using a local cache of Win
 license: MIT
 ---
 
-## When to use
-
-- Finding which Windows API handles camera, file access, or notifications
-- Looking up exact members of a WinRT or WinAppSDK type before coding
-- Generating the WinMD cache before the first query
-
 # WinMD API Search
 
 This skill helps you find the right Windows API for any capability and get its full details. It searches a local cache of all WinMD metadata from:

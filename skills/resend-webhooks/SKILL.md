@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Writing an Express endpoint for Resend delivery events
-- Handling inbound email through the email.received event
-- Debugging a Resend signature verification failure
-
 # Resend Webhooks
 
 ## When to Use This Skill

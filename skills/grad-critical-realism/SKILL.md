@@ -13,12 +13,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Moving from a correlation in the data to a candidate causal mechanism
-- Explaining why the same mechanism produces different outcomes in different contexts
-- Designing research that links structure and agency
-
 # Critical Realism (Bhaskar)
 
 ## Overview

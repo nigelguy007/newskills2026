@@ -6,12 +6,6 @@ runx:
 license: MIT
 ---
 
-## When to use
-
-- Drafting posts or replies for an X account that a human will approve
-- Auditing recent posts, mentions or followers of an X account
-- Bulk-deleting old posts or unfollowing non-mutual accounts from an archive
-
 # Twitter
 
 One account, three lanes: read evidence, plan typed acts, execute an approved

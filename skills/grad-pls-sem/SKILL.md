@@ -14,12 +14,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Choosing PLS-SEM over CB-SEM for a small sample with formative indicators
-- Checking HTMT and AVE for a reflective survey measurement model
-- Reporting path coefficients, R-squared and blindfolding Q-squared
-
 # PLS-SEM 偏最小平方法結構方程模型
 
 ## Overview

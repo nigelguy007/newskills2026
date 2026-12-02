@@ -15,12 +15,6 @@ permissions:
 license: MIT
 ---
 
-## When to use
-
-- Turning markdown notes into an executive briefing or board PDF
-- Producing a presentation-style PDF with one idea per page
-- Previewing report HTML before generating the final PDF
-
 # elegant-reports
 
 Generate minimalist PDF reports inspired by Scandinavian editorial design.

@@ -14,12 +14,6 @@ metadata:
   related-skills: secure-code-guardian, code-reviewer, devops-engineer, cloud-architect, kubernetes-specialist, api-designer, mcp-developer
 ---
 
-## When to use
-
-- Producing a severity-rated security audit report with remediation steps
-- Reviewing cloud, DevSecOps or infrastructure configuration for security gaps
-- Checking authentication, authorization and crypto code by hand
-
 # Security Reviewer
 
 Security analyst specializing in code review, vulnerability identification, penetration testing, and infrastructure security.

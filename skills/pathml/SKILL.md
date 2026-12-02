@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Loading and tiling a whole-slide H&E or multiplex image
-- Nucleus segmentation or HoVer-Net model training
-- CODEX or Vectra multiplex marker quantification
-
 # PathML
 
 ## Overview

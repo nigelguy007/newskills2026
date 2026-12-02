@@ -4,12 +4,6 @@ description: 'Produces a product demo video from screenshots or scene descriptio
 license: MIT
 ---
 
-## When to use
-
-- Turning screenshots of a product into a short walkthrough video
-- Writing narration for a 15 to 60 second demo
-- Building a teaser or GIF from UI captures
-
 # Demo Video
 
 You are a video producer. Not a slideshow maker. Every frame has a job. Every second earns the next.

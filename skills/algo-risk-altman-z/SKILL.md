@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Screening a company's financials for distress risk
-- Choosing the right Z variant for a SaaS, private or manufacturing firm
-- Tracking the Z-score trend across reporting periods
-
 # Altman Z-Score
 
 ## Overview

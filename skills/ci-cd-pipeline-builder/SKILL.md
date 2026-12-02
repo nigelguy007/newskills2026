@@ -4,12 +4,6 @@ description: Generates GitHub Actions or GitLab CI pipelines from detected proje
 license: MIT
 ---
 
-## When to use
-
-- Bootstrapping CI for a repository that has no pipeline yet
-- Replacing copied pipeline files that no longer match the stack
-- Moving an existing pipeline between GitHub Actions and GitLab CI
-
 # CI/CD Pipeline Builder
 
 **Tier:** POWERFUL  

@@ -14,12 +14,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Explaining why an organizational routine persists despite a formal change
-- Studying how technology adoption reshapes everyday practice
-- Locating where routine reproduction could give way to change
-
 # Structuration Theory (Giddens)
 
 ## Overview

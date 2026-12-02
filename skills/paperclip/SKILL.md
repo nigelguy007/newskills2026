@@ -15,12 +15,6 @@ metadata:
       description: Paperclip API key from https://paperclip.gxl.ai/keys. Preferred over browser OAuth. Not required — the skill also covers installing the CLI and signing in interactively.
 ---
 
-## When to use
-
-- Searching full-text biomedical papers or literature
-- Reading FDA, EMA or PMDA regulatory filings
-- Getting line-numbered citations from a clinical trial protocol
-
 # Paperclip CLI
 
 Paperclip exposes roughly 11M full-text papers, 217K+ regulatory documents, 110K+ clinical trial

@@ -40,12 +40,6 @@ metadata:
   - Ryan Reisert (CallBlitz) — Live call coaching, CRM Activity Buckets ramp
 ---
 
-## When to use
-
-- A rep is missing quota and the cause needs finding before coaching
-- Setting up a weekly deal review or manager 1:1 template
-- A late-stage deal has stalled because the buyer is indecisive
-
 # Sales Coaching
 
 ## Overview

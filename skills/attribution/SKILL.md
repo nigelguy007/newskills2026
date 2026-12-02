@@ -26,12 +26,6 @@ metadata:
   - Full Circle Insights
 ---
 
-## When to use
-
-- Comparing four to six attribution models on the same pipeline
-- Writing UTM taxonomy and enforcement rules
-- Calculating channel ROI from spend and attributed revenue
-
 # Attribution
 
 ## Overview

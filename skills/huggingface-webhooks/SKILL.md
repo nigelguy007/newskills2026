@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Writing an Express or FastAPI handler for Hugging Face Hub events
-- Debugging X-Webhook-Secret verification failures
-- Reacting to new commits or config changes on a model or dataset repo
-
 # Hugging Face Webhooks
 
 ## When to Use This Skill

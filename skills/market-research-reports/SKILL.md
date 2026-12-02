@@ -7,12 +7,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Writing an industry analysis for an investment or strategy decision
-- Preparing due diligence material on a competitive landscape
-- Drafting a go-to-market document with a multi-framework analysis
-
 # Market Research Reports
 
 ## Overview

@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Designing an incentive-compatible multi-slot ad auction
-- Computing VCG payments from advertiser values and slot CTRs
-- Comparing VCG revenue with GSP for a design review
-
 # VCG Mechanism (Vickrey-Clarke-Groves)
 
 ## Overview

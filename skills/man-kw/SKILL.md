@@ -4,12 +4,6 @@ description: Generated man-page reference card for git-log, git-diff and curl, g
 license: MIT
 ---
 
-## When to use
-
-- Looking up git-log or git-diff syntax from a grouped reference
-- Checking which options the curl man page documents
-- Verifying keyword-grouped man page output during testing
-
 # Golden_Man_Kw Man Pages Skill
 
 Use when testing the man golden build

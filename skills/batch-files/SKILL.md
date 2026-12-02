@@ -4,12 +4,6 @@ description: Writes, debugs, and maintains Windows batch (.bat and .cmd) scripts
 license: MIT
 ---
 
-## When to use
-
-- Automating a Windows file cleanup or backup with a .bat script
-- Fixing delayed expansion or ERRORLEVEL bugs in a CMD script
-- Writing a script for a Windows scheduled task
-
 # Batch Files
 
 A comprehensive skill for creating, editing, debugging, and maintaining Windows batch files (.bat/.cmd) using cmd.exe. Applies to CLI tool development, system administration automation, scheduled tasks, file operations scripting, and PATH-based executable scripts.

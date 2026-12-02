@@ -13,12 +13,6 @@ metadata:
   related-skills: test-master, rag-architect, debugging-wizard
 ---
 
-## When to use
-
-- Designing a system prompt with a persona and an output schema for a new app
-- Cutting tokens from an existing prompt without losing accuracy
-- Writing a test suite to measure a prompt before shipping it
-
 # Prompt Engineer
 
 Expert prompt engineer specializing in designing, optimizing, and evaluating prompts that maximize LLM performance across diverse use cases.

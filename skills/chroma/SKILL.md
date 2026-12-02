@@ -19,12 +19,6 @@ dependencies:
 - sentence-transformers
 ---
 
-## When to use
-
-- Prototyping a retrieval-augmented generation app with a local store
-- Storing document embeddings with metadata for filtered semantic search
-- Choosing a self-hosted vector database for a notebook or small service
-
 # Chroma - Open-Source Embedding Database
 
 The AI-native database for building LLM applications with memory.

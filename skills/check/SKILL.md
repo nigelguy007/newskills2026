@@ -15,12 +15,6 @@ allowed-tools: Read Bash Glob Grep
 license: MIT
 ---
 
-## When to use
-
-- Before publishing a blog post, ad or email that makes factual claims
-- Checking regulated copy against an evidence file and a brand voice profile
-- Running a quick check on a social post draft before scheduling
-
 # /digital-marketing-pro:check — Unified Pre-Publish Quality Gate
 
 This skill is the canonical pre-publish gate for marketing content. It wraps the evaluation suite (`scripts/eval-runner.py`) and produces a single pass/fail decision with actionable issues.

@@ -13,12 +13,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Pooling Cohen's d or odds ratios from five or more comparable studies
-- Checking heterogeneity with I-squared before looking at moderators
-- Testing a set of published studies for funnel-plot asymmetry
-
 # 後設分析 (Meta-Analysis)
 
 ## Overview

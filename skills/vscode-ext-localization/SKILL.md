@@ -4,12 +4,6 @@ description: 'Guides localizing a VS Code extension: package.nls.<lang>.json fil
 license: MIT
 ---
 
-## When to use
-
-- Adding a second language such as Brazilian Portuguese to an extension
-- Localizing new commands, settings, or walkthrough steps in package.json
-- Moving hard-coded user messages in TypeScript into a bundle.l10n file
-
 # VS Code extension localization
 
 This skill helps you localize every aspect of VS Code extensions

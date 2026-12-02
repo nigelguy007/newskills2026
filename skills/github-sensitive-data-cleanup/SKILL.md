@@ -4,12 +4,6 @@ description: Scans a Git repository for secrets, private domains, IP addresses a
 license: MIT
 ---
 
-## When to use
-
-- A secret or API key was pushed to a public repository
-- Rewriting history to remove leaked private data
-- Checking visibility and scan results before a force push
-
 # GitHub Sensitive Data Cleanup
 
 ## Overview

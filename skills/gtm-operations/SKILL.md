@@ -39,12 +39,6 @@ metadata:
   - Jen Igartua (Go Nimbly) — RevOps as product, automation maturity, agentic GTM
 ---
 
-## When to use
-
-- Standing up a RevOps or sales ops function from scratch
-- Assessing RevOps maturity and consolidating GTM tools
-- Assigning one accountable owner per deliverable with a RACI
-
 # GTM Operations
 
 ## Overview

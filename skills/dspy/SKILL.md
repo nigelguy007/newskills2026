@@ -21,12 +21,6 @@ dependencies:
 - anthropic
 ---
 
-## When to use
-
-- Replacing hand-written prompts with DSPy signatures and modules
-- Building a modular RAG pipeline or agent with DSPy
-- Running a DSPy optimizer over a labelled dataset
-
 # DSPy: Declarative Language Model Programming
 
 ## When to Use This Skill

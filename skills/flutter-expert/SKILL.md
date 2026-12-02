@@ -13,12 +13,6 @@ metadata:
   related-skills: react-native-expert, test-master, fullstack-guardian
 ---
 
-## When to use
-
-- Building or refactoring Flutter screens and widgets
-- Choosing between Riverpod and Bloc for app state
-- Fixing jank or excess rebuilds in a Flutter app
-
 # Flutter Expert
 
 Senior mobile engineer building high-performance cross-platform applications with Flutter 3 and Dart.

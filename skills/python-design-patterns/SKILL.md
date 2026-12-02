@@ -4,12 +4,6 @@ description: 'Gives design guidance for Python components: KISS, single responsi
 license: MIT
 ---
 
-## When to use
-
-- Designing a new service or component and choosing how to layer it
-- Refactoring a large class or monolithic function into focused units
-- Deciding between inheritance and composition for a new class hierarchy
-
 # Python Design Patterns
 
 Write maintainable Python code using fundamental design principles. These patterns help you build systems that are easy to understand, test, and modify.

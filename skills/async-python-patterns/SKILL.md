@@ -4,12 +4,6 @@ description: 'Teaches asyncio patterns for Python: coroutines, tasks, gather, as
 license: MIT
 ---
 
-## When to use
-
-- Running many independent network or database calls concurrently
-- Deciding whether asyncio fits a workload versus threads or processes
-- Building background tasks and queues for a FastAPI or aiohttp service
-
 # Async Python Patterns
 
 Comprehensive guidance for implementing asynchronous Python applications using asyncio, concurrent programming patterns, and async/await for building high-performance, non-blocking systems.

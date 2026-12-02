@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Mapping support and resistance levels for a crypto asset
-- Checking whether a setup has enough confluence to act on
-- Writing a chart plan with invalidation before sizing a position
-
 # CryptoCred Structure
 
 Use this skill to apply CryptoCred-style judgment.

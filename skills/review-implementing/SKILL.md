@@ -4,12 +4,6 @@ description: 'Processes code review feedback systematically: splits reviewer com
 license: Apache-2.0
 ---
 
-## When to use
-
-- A reviewer left a numbered list of change requests on a pull request
-- Feedback from a code review needs turning into tracked, tested code edits
-- Conflicting or unclear reviewer comments need clarifying before changes start
-
 # Review Feedback Implementation
 
 Systematically process and implement changes based on code review feedback.

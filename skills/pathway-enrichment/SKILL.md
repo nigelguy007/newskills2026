@@ -7,12 +7,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- GO or KEGG enrichment for a differential expression gene list
-- Preranked GSEA from DESeq2 or Scanpy results
-- Choosing the background universe for enrichment
-
 # Pathway Enrichment
 
 ## Overview

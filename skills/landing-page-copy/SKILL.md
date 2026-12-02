@@ -33,12 +33,6 @@ metadata:
   - Nielsen Norman Group — How Users Read on the Web (F-shaped pattern)
 ---
 
-## When to use
-
-- Drafting or rewriting a hero headline and subheadline for a landing page
-- Choosing CTA button text and the supporting line beneath it
-- Planning an A/B test on a landing page headline or offer section
-
 # Landing Page Copy
 
 ## Overview

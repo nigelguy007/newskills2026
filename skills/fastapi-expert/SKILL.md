@@ -13,13 +13,6 @@ metadata:
   related-skills: fullstack-guardian, django-expert, test-master
 ---
 
-## When to use
-
-- Building REST endpoints with FastAPI and Pydantic V2
-- Adding JWT authentication to a Python API
-- Setting up async SQLAlchemy sessions for FastAPI
-- Creating a WebSocket endpoint in FastAPI
-
 # FastAPI Expert
 
 Deep expertise in async Python, Pydantic V2, and production-grade API development with FastAPI.

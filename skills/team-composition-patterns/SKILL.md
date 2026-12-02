@@ -5,12 +5,6 @@ version: 1.0.2
 license: MIT
 ---
 
-## When to use
-
-- Deciding how many teammates a task justifies
-- Choosing between a review team, a debug team or a feature team
-- Matching each role to a subagent type that has the tools it needs
-
 # Team Composition Patterns
 
 Best practices for composing multi-agent teams, selecting team sizes, choosing agent types, and configuring display modes for Claude Code's Agent Teams feature.

@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Encrypting application data in a Java service with KMS keys
-- Applying envelope encryption to large payloads
-- Creating digital signatures with an asymmetric KMS key
-
 # AWS SDK for Java 2.x - AWS KMS (Key Management Service)
 
 ## Overview

@@ -4,12 +4,6 @@ description: Implements a canonical /readyz readiness probe and startup self-pro
 license: Apache-2.0
 ---
 
-## When to use
-
-- Adding a /readyz endpoint that checks database and cache dependencies
-- Enforcing TLS checks on SaaS connections in a Go or TypeScript service
-- Auditing an existing service's readiness and health probe behavior
-
 # Readyz & Self-Probe Development Cycle
 
 ## When to use

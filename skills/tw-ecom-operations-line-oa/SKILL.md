@@ -20,11 +20,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Segmenting members with tags before a LINE OA broadcast
-- Measuring LINE OA return against email for a Taiwan brand
-
 # LINE OA CRM Operations
 
 > **STATUS: SKELETON** — body pending.

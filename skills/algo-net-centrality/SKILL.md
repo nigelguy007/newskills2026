@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Finding influential people or brokers in a social or organizational network
-- Identifying critical nodes whose removal would hurt connectivity
-- Comparing hub, bridge and central-authority nodes
-
 # Network Centrality Metrics
 
 ## Overview

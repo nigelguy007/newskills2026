@@ -4,12 +4,6 @@ description: 'Sets up a QA process for a software project: AAA-style test cases,
 license: MIT
 ---
 
-## When to use
-
-- Starting structured QA with test plans, tracking sheets and bug triage
-- Calculating pass rates and quality gate status from execution logs
-- Preparing QA documentation for a third-party testing team
-
 # QA Expert
 
 Establish world-class QA testing processes for any software project using proven methodologies from Google Testing Standards and OWASP security best practices.

@@ -6,12 +6,6 @@ runx:
 license: MIT
 ---
 
-## When to use
-
-- Checking a successful run for authority over-reach
-- Confirming that mutating actions had an approval gate
-- Scanning a receipt for exposed credentials before promotion
-
 # Receipt Auditor
 
 Audit a sealed run for authority over-reach, binding the review to its native

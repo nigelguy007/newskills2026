@@ -19,12 +19,6 @@ dependencies:
 - monarch
 ---
 
-## When to use
-
-- Setting up GRPO math-reasoning training across trainer, reference and generator GPUs
-- Comparing torchforge with verl or miles for RL post-training
-- Experimenting with GRPO, DAPO or SAPO losses on a PyTorch-native stack
-
 # torchforge: PyTorch-Native Agentic RL Library
 
 torchforge is Meta's PyTorch-native RL library that separates infrastructure concerns from algorithm concerns. It enables rapid RL research by letting you focus on algorithms while handling distributed training, inference, and weight sync automatically.

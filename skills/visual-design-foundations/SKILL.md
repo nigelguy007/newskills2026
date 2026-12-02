@@ -4,12 +4,6 @@ description: 'Establishes visual design foundations: a modular type scale, an 8-
 license: MIT
 ---
 
-## When to use
-
-- Setting up design tokens for a new project's type, spacing, and color
-- Creating a dark mode or theming layer from an existing palette
-- Auditing a UI for inconsistent spacing or weak visual hierarchy
-
 # Visual Design Foundations
 
 Build cohesive, accessible visual systems using typography, color, spacing, and iconography fundamentals.

@@ -5,13 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Writing unit tests for a Spring service with mocked repositories
-- Testing JPA queries against a real database in Testcontainers
-- Testing REST endpoints with @WebMvcTest and MockMvc
-- Wiring @ServiceConnection containers into a Spring Boot 3.5 test
-
 # Spring Boot Testing Patterns
 
 ## Overview

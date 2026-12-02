@@ -7,12 +7,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Running an nf-core pipeline such as rnaseq with a samplesheet and profiles
-- Writing or testing a Nextflow module with nf-test
-- Moving a workflow to SLURM, AWS Batch or another executor
-
 # Nextflow
 
 ## Overview

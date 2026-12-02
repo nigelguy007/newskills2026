@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Generating hypotheses from a described dataset
-- Drafting a methodology and running computational experiments
-- Producing a LaTeX manuscript from finished results
-
 # Denario
 
 ## Overview

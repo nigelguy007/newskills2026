@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Testing a MapStruct mapper's entity-to-DTO conversion
-- Checking null handling and round-trip mapping for a converter
-- Verifying generated mapper classes exist before running mapping tests
-
 # Unit Testing Mappers and Converters
 
 ## Overview

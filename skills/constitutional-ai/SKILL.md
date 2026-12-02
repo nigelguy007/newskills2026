@@ -20,12 +20,6 @@ dependencies:
 - trl
 ---
 
-## When to use
-
-- Designing a self-critique and revision data pipeline for safety tuning
-- Setting up RLAIF comparison pairs from model-judged preferences
-- Reviewing how a written set of principles drives the training loop
-
 # Constitutional AI - Harmlessness from AI Feedback
 
 ## Quick start

@@ -4,12 +4,6 @@ description: Turns a raw meeting transcript into structured minutes with a dated
 license: MIT
 ---
 
-## When to use
-
-- A transcript with generic Speaker 1 or Speaker 2 labels needs minutes, with speakers identified first.
-- Several draft minutes must be merged without losing content, or checked against the transcript.
-- ASR errors in the transcript should be fixed with transcript-fixer before structuring.
-
 # Meeting Minutes Taker
 
 Transform raw meeting transcripts into comprehensive, evidence-based meeting minutes through iterative review.

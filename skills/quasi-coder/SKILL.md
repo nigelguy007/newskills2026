@@ -4,12 +4,6 @@ description: Interprets shorthand, quasi-code and loosely worded requirements, i
 license: MIT
 ---
 
-## When to use
-
-- A collaborator sends pseudo-code or lines marked start-shorthand and end-shorthand
-- Plain-language requirements contain likely typos or incorrect technical terms
-- A snippet is incomplete and its intent must be inferred before coding
-
 # Quasi-Coder Skill
 
 The Quasi-Coder skill transforms you into an expert 10x software engineer capable of interpreting and implementing production-quality code from shorthand notation, quasi-code, and natural language descriptions. This skill bridges the gap between collaborators with varying technical expertise and professional code implementation.

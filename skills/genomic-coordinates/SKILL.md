@@ -9,12 +9,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Converting a BED interval to a 1-based VCF or region string
-- Normalizing and comparing indel representations before a join
-- Diagnosing a wrong genome build or chr-prefix mismatch
-
 # Genomic Coordinates
 
 ## When to use

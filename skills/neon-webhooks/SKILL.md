@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Writing the handler for a Neon Auth user.created or user.before_create webhook
-- Debugging a Neon webhook that fails signature verification
-- Adding replay protection and idempotency to Neon event handling
-
 # Neon Webhooks
 
 ## When to Use This Skill

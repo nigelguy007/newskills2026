@@ -6,12 +6,6 @@ metadata:
 license: Apache-2.0
 ---
 
-## When to use
-
-- Deploying an open model such as Gemma on GKE
-- Generating a vLLM or TGI manifest for a GPU
-- Choosing an accelerator for model serving
-
 # GKE AI/ML Inference
 
 This reference covers deploying AI/ML inference workloads on GKE using Google's

@@ -4,12 +4,6 @@ description: Explains how to build design tokens (primitive, semantic and compon
 license: MIT
 ---
 
-## When to use
-
-- Creating a token hierarchy for colors, type, spacing and shadows
-- Adding light and dark theme switching with CSS custom properties
-- Setting up a Figma-to-code token pipeline with Style Dictionary
-
 # Design System Patterns
 
 Master design system architecture to create consistent, maintainable, and scalable UI foundations across web and mobile applications.

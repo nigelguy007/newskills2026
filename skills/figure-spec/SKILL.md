@@ -6,12 +6,6 @@ allowed-tools: Bash(*), Read, Write, Edit, mcp__codex__codex
 license: MIT
 ---
 
-## When to use
-
-- A publication-ready architecture or layered system diagram is needed as SVG
-- A workflow or audit cascade must be regenerated from the same JSON
-- The diagram must stay editable as plain text after generation
-
 # FigureSpec: Deterministic JSON → SVG Figure Generation
 
 Generate publication-quality **architecture diagrams**, **workflow pipelines**, **audit cascades**, and **system topology** figures as editable SVG vector graphics using a deterministic JSON → SVG renderer.

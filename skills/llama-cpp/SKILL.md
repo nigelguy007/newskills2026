@@ -20,12 +20,6 @@ dependencies:
 - llama-cpp-python
 ---
 
-## When to use
-
-- Running a quantized model on a laptop or Apple Silicon Mac
-- Serving an OpenAI-compatible endpoint on a machine without NVIDIA GPUs
-- Choosing a GGUF quantization level to fit limited memory
-
 # llama.cpp
 
 Pure C/C++ LLM inference with minimal dependencies, optimized for CPUs and non-NVIDIA hardware.

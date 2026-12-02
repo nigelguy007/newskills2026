@@ -4,12 +4,6 @@ description: Applies or switches a repository's license among Apache 2.0, Elasti
 license: Apache-2.0
 ---
 
-## When to use
-
-- Setting a LICENSE file on a new service or repository
-- Updating source file license headers across Go or TypeScript code
-- Checking that SPDX identifiers match the chosen license
-
 # License Management
 
 ## When to use

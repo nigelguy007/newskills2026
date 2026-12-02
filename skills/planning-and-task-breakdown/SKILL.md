@@ -4,12 +4,6 @@ description: Breaks a spec or clear requirements into small, ordered, vertically
 license: MIT
 ---
 
-## When to use
-
-- Turning a written spec into ordered tasks that can each be verified
-- Finding which tasks can run in parallel across agents or sessions
-- Estimating scope for a feature that feels too large to start
-
 # Planning and Task Breakdown
 
 ## Overview

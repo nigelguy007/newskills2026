@@ -18,12 +18,6 @@ metadata:
   sandboxAvailable: true
 ---
 
-## When to use
-
-- Pulling invoices or bills from Campfire into another system
-- Posting payments or journal entries to a Campfire ledger
-- Checking whether a Campfire operation is covered before writing code
-
 # Campfire (via Apideck)
 
 Access Campfire through Apideck's **Accounting** unified API — one of 34 Accounting connectors that share the same method surface. Code you write here ports to Access Financials, Acumatica, banqUP and 30 other Accounting connectors by changing a single `serviceId` string. Apideck handles auth, pagination, rate limiting, and retries so you don't write per-tenant Campfire plumbing.

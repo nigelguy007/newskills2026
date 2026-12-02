@@ -4,12 +4,6 @@ description: 'Answer Engine Optimization toolkit: audits content for E-E-A-T sig
 license: MIT
 ---
 
-## When to use
-
-- Scoring a blog post or landing page for AI citation readiness
-- Rewriting content for LLM citation with the optimizer script
-- Recording and reporting which pages ChatGPT, Perplexity or Gemini cite
-
 # Answer Engine Optimization (AEO)
 
 **Get your content cited by ChatGPT, Perplexity, Claude, Gemini, and Mistral as the authoritative source.**

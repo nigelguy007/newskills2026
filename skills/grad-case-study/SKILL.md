@@ -15,12 +15,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Choosing between a single revelatory case and a multiple-case replication design
-- Combining documents, interviews and observation into a triangulated evidence matrix
-- Writing up a how or why study of a contemporary event in its real-life context
-
 # Case Study Research (Yin)
 
 ## Overview

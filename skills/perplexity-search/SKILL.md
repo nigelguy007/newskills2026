@@ -7,12 +7,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Current facts or news beyond the model cutoff
-- Recent scientific literature with source links
-- Cited answers from a single OpenRouter key
-
 # Perplexity Search
 
 ## Overview

@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Setting up an endpoint to receive Praxis payment or subscription webhooks
-- Debugging a failed gt-authentication SHA-384 signature check
-- Handling transaction_status values such as approved, rejected or pending
-
 # Praxis Webhooks
 
 Praxis (Praxis Tech, the "Cashier" payment orchestration platform) signs every

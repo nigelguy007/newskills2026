@@ -30,12 +30,6 @@ dependencies:
 - robosuite==1.4.0
 ---
 
-## When to use
-
-- Reproducing OpenVLA-OFT LIBERO evaluation numbers.
-- Training a custom L1 or diffusion action head with LoRA.
-- Serving an OFT+ policy for ALOHA inference.
-
 # OpenVLA-OFT
 
 Fine-tuning and evaluation workflows for OpenVLA-OFT and OpenVLA-OFT+ from the official `openvla-oft` codebase. Covers blank-machine setup plus LoRA-based adaptation of OpenVLA for robot action generation with continuous action prediction heads.

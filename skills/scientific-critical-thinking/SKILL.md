@@ -7,12 +7,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Judging whether a study's design supports its causal claim
-- Applying a Cochrane risk-of-bias or GRADE rating to a set of trials
-- Identifying confounders in an observational analysis
-
 # Scientific Critical Thinking
 
 ## Overview

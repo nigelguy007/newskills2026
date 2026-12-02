@@ -30,13 +30,6 @@ metadata:
   - Stacey Nordwall (Culture Amp / Pyn) — Revenue-team HR ops (onboarding, manager enablement)
 ---
 
-## When to use
-
-- Deciding whether a worker should be a 1099 contractor or W-2 employee
-- Drafting offer letters and IP assignment agreements for first hires
-- Preparing a termination or handbook policy for a small company
-- Expanding hiring to a new US state or country
-
 # Employment Compliance
 
 ## Overview

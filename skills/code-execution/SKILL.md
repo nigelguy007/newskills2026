@@ -4,12 +4,6 @@ description: Runs Python locally through a bundled execution_runtime module to b
 license: Apache-2.0
 ---
 
-## When to use
-
-- Renaming an identifier or transforming patterns across 10 or more files
-- Auditing many Python files for complexity without loading their source
-- Running an iterative multi-file workflow that would be token-heavy inline
-
 # Code Execution
 
 Execute Python locally with API access. **90-99% token savings** for bulk operations.

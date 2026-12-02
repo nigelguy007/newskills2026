@@ -15,12 +15,6 @@ metadata:
   status: beta
 ---
 
-## When to use
-
-- Listing orders from a merchant who installed a public Shopify app
-- Syncing products or customers for an app listed in the Shopify App Store
-- Checking whether a given Shopify operation is covered before building on it
-
 # Shopify (Public App) (via Apideck)
 
 Access Shopify (Public App) through Apideck's **Ecommerce** unified API — one of 17 Ecommerce connectors that share the same method surface. Code you write here ports to Shopify, BigCommerce, WooCommerce and 13 other Ecommerce connectors by changing a single `serviceId` string. Apideck handles auth, pagination, rate limiting, and retries so you don't write per-tenant Shopify (Public App) plumbing.

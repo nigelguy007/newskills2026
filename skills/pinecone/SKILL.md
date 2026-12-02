@@ -19,12 +19,6 @@ dependencies:
 - pinecone-client
 ---
 
-## When to use
-
-- Creating a Pinecone index and choosing its dimension and similarity metric
-- Upserting embeddings with metadata and querying them with filters
-- Choosing a managed vector store over a self-hosted one for production search
-
 # Pinecone - Managed Vector Database
 
 The vector database for production AI applications.

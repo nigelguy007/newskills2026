@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Explaining why factory orders are far more volatile than sales
-- Computing variance ratios across retailer, distributor and manufacturer
-- Choosing mitigation such as information sharing or smoother batching
-
 # Bullwhip Effect Analysis
 
 ## Overview

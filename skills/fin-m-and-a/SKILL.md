@@ -17,12 +17,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Deciding whether to pursue an acquisition, merger, or backdoor listing
-- Designing deal structure, earn-out, or share exchange ratio
-- Preparing an integration plan or a Taiwan EMBA M&A case study
-
 # M&A Integration Playbook
 
 ## Positioning

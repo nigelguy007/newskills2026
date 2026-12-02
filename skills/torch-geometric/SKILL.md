@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Node or graph classification on citation, social or molecular graph data
-- Link prediction or heterogeneous-graph models in PyG
-- Batching many small graphs for GNN training with a DataLoader
-
 # PyTorch Geometric (PyG)
 
 ## Overview

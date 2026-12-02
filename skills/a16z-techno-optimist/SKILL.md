@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Diligencing an AI or software startup as a platform bet
-- Checking whether a market-creation company has real adoption
-- Separating durable technology advantage from hype
-
 # a16z Techno-Optimist
 
 Use this skill to apply Andreessen Horowitz-style judgment.

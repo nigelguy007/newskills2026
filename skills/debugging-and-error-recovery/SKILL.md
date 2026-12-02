@@ -4,12 +4,6 @@ description: 'Guides a structured triage for failing tests, broken builds and un
 license: MIT
 ---
 
-## When to use
-
-- Tests start failing after a code change
-- A build breaks and the cause is unclear
-- A bug report or log error needs root-cause analysis before any fix
-
 # Debugging and Error Recovery
 
 ## Overview

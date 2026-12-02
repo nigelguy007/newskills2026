@@ -9,12 +9,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Answering how many participants a study needs for 80% power
-- Producing a power curve for a grant or protocol figure
-- Estimating power for a cluster-randomized or logistic design by simulation
-
 # Statistical Power & Sample Size
 
 ## Overview

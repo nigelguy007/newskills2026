@@ -4,13 +4,6 @@ description: 'Runs a diagnostic audit of a Smartlead cold-email program: checks 
 license: MIT
 ---
 
-## When to use
-
-- Reply rates drop more than 30% week over week
-- Bounce rate rises above about 2% on a sending campaign
-- Taking over a Smartlead account set up by someone else
-- Running a monthly deliverability health check
-
 # Email Deliverability Audit
 
 **If your positive reply rate is dropping and you don't know why, start here.** Most of the time the problem is deliverability — your emails aren't reaching inboxes. This skill tells you what's broken.

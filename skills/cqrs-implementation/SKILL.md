@@ -4,12 +4,6 @@ description: 'Explains and sketches how to split a system into command and query
 license: MIT
 ---
 
-## When to use
-
-- Splitting read and write models to speed up a slow reporting query
-- Designing command handlers that emit events to projectors
-- Deciding how much eventual consistency lag is acceptable
-
 # CQRS Implementation
 
 Comprehensive guide to implementing CQRS (Command Query Responsibility Segregation) patterns.

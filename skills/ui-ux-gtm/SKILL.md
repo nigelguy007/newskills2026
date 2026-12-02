@@ -32,12 +32,6 @@ metadata:
   - Luke Wroblewski — Mobile First and Form Design
 ---
 
-## When to use
-
-- Auditing a landing page hero, CTA or social proof section for conversion
-- Improving activation steps in a signup or onboarding flow
-- Checking a form or GTM dashboard against WCAG 2.2 AA
-
 # UI/UX for GTM
 
 ## Overview

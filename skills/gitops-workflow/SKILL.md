@@ -4,12 +4,6 @@ description: 'Sets up declarative Kubernetes delivery with ArgoCD or Flux: insta
 license: MIT
 ---
 
-## When to use
-
-- Installing ArgoCD and creating its first Application
-- Structuring a Git repository for multi-environment GitOps
-- Choosing automated sync and prune settings
-
 # GitOps Workflow
 
 Complete guide to implementing GitOps workflows with ArgoCD and Flux for automated Kubernetes deployments.

@@ -9,12 +9,6 @@ metadata:
   updated: 2026-03-15
 ---
 
-## When to use
-
-- Reviewing a Terraform repository for anti-patterns and hardcoded values
-- Designing a module's variables, outputs and file layout
-- Auditing Terraform for exposed secrets or overly permissive security groups
-
 # Terraform Patterns
 
 > Predictable infrastructure. Secure state. Modules that compose. No drift.

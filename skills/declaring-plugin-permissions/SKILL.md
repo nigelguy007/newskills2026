@@ -12,12 +12,6 @@ allowed-tools:
 license: Apache-2.0
 ---
 
-## When to use
-
-- A plugin must publish its own permissions at boot instead of the seed
-- Fixing a manifest whose actions use post, get, put or patch
-- Checking that every Authorize call has a matching manifest entry
-
 # Declaring Plugin Permissions
 
 Drive a Lerian plugin team through authoring `permissions.yaml` — the client-side,

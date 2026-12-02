@@ -16,12 +16,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Coding interview transcripts into concepts, categories and a core category
-- Deciding what data to collect next based on emerging categories
-- Judging whether theoretical saturation has been reached
-
 # Grounded Theory (Glaser & Strauss)
 
 ## Overview

@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Screening an expense or invoice ledger for manipulated amounts
-- Checking whether a dataset suits Benford's Law at all
-- Following up on digit spikes with second-digit tests
-
 # Benford's Law Analysis
 
 ## Overview

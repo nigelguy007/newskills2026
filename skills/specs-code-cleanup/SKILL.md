@@ -5,12 +5,6 @@ allowed-tools: Task, Read, Write, Edit, Bash, Grep, Glob, TodoWrite, AskUserQues
 license: MIT
 ---
 
-## When to use
-
-- Removing console.log and debug prints after a reviewed task
-- Running project formatters and import cleanup before completion
-- Writing a cleanup summary onto a finished task file
-
 # Code Cleanup
 
 ## Overview

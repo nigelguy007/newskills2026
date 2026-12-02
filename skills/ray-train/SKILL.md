@@ -21,12 +21,6 @@ dependencies:
 - transformers
 ---
 
-## When to use
-
-- Moving a single-GPU PyTorch loop onto multiple GPUs or nodes
-- Running a distributed hyperparameter sweep with Ray Tune
-- Adding checkpointing and fault tolerance to long training runs
-
 # Ray Train - Distributed Training Orchestration
 
 ## Quick start

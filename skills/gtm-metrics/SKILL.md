@@ -40,12 +40,6 @@ metadata:
   - Chris Walker (Refine Labs) Dark Social
 ---
 
-## When to use
-
-- Building a SaaS metrics dashboard or board metrics pack
-- Calculating CAC, CAC payback, NRR or Magic Number for a company
-- Finding which constraint limits pipeline velocity
-
 # GTM Metrics
 
 ## Overview

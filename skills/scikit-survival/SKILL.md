@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Fitting a Cox proportional hazards model on censored data
-- Comparing survival models with the concordance index
-- Handling competing risks or high-dimensional survival covariates
-
 # scikit-survival: Survival Analysis in Python
 
 ## Overview

@@ -4,12 +4,6 @@ description: 'Describes Next.js 14+ App Router architecture: rendering modes, fi
 license: MIT
 ---
 
-## When to use
-
-- Starting an App Router project and choosing layouts, loading and error files
-- Migrating a Pages Router app to the App Router
-- Adding Suspense streaming or revalidation to a server-rendered page
-
 # Next.js App Router Patterns
 
 Comprehensive patterns for Next.js 14+ App Router architecture, Server Components, and modern full-stack React development.

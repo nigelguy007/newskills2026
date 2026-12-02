@@ -4,13 +4,6 @@ description: 'Maps how a feature or system works across a codebase in phases: sc
 license: Apache-2.0
 ---
 
-## When to use
-
-- User asks 'how does X work?' for a non-trivial feature
-- Starting work in an unfamiliar repository
-- Planning a change that spans several layers
-- Needs architecture understanding before implementation
-
 # Autonomous Multi-Phase Codebase Exploration
 
 ## When to use

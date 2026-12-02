@@ -24,11 +24,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- A new Taiwan D2C brand must choose DTC-only, marketplace or hybrid selling
-- Reassessing platform mix after annual revenue passes NT$10M
-
 # Taiwan E-Commerce Channel Strategy
 
 > **STATUS: SKELETON** — body pending. Prefer `tw-ecom-dtc-shopline` for platform-specific depth in the meantime.

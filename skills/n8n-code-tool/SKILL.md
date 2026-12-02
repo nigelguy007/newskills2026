@@ -4,12 +4,6 @@ description: 'Writes code for the n8n Custom Code Tool that an AI Agent calls: a
 license: MIT
 ---
 
-## When to use
-
-- Adding a custom computation the AI agent can invoke as a tool
-- Fixing a Code Tool that returns an object instead of a string
-- Choosing between a Code Tool, a sub-workflow tool and an HTTP Request tool
-
 # n8n Custom Code Tool
 
 Expert guidance for writing code inside `@n8n/n8n-nodes-langchain.toolCode` — the tool an AI Agent can invoke, **not** the regular workflow Code node.

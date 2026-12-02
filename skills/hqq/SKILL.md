@@ -16,12 +16,6 @@ dependencies:
 - torch>=2.0.0
 ---
 
-## When to use
-
-- Quantizing a model to 4, 3 or 2 bits without a calibration dataset
-- Needing faster quantization than GPTQ or AWQ
-- Serving a quantized model with vLLM or Transformers
-
 # HQQ - Half-Quadratic Quantization
 
 Fast, calibration-free weight quantization supporting 8/4/3/2/1-bit precision with multiple optimized backends.

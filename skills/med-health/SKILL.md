@@ -14,12 +14,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- A clinical trial, journal paper, or preprint needs a news story with absolute baselines or NNT.
-- A public health alert or drug approval needs coverage that cites its source and evidence level.
-- A personal symptom question should go to a healthcare provider, not this skill.
-
 # Medical & Health News Reporting
 
 > **This skill specializes med-news-reporter for the medical/health beat.** Read med-news-reporter first for the general 6-step workflow (type selection, material audit, fact-check, balance, ethics, literacy). This file adds **health-specific discipline** on top.

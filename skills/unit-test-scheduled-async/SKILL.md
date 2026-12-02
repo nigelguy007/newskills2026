@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Testing a @Scheduled cron job's logic without waiting for its schedule
-- Testing an @Async method's CompletableFuture result
-- Asserting exception propagation from an async task
-
 # Unit Testing `@Scheduled` and `@Async` Methods
 
 ## Overview

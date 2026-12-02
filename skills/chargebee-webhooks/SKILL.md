@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Setting up a Chargebee webhook endpoint for subscription events
-- Debugging 401 responses caused by a Basic Auth credential mismatch
-- Routing payment_succeeded or payment_failed events to handlers
-
 # Chargebee Webhooks
 
 ## When to Use This Skill

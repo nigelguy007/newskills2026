@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Evaluating a short thesis on an overvalued or fraud-prone asset
-- Reviewing complex credit or mortgage-linked capital structures
-- Checking whether a hated asset has asymmetric payoff and timing
-
 # Burry Asymmetric Contrarian
 
 Use this skill to apply Michael Burry-style contrarian research: read primary sources, find a non-consensus mispricing, define the exact mechanism that makes the market wrong, and structure a trade with large asymmetry and explicit time/carry risk.

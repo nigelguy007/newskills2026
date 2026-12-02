@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Deciding how many seasonal or holiday units to buy once
-- Balancing lost sales against unsold leftovers
-- Sizing an event stock order from a demand forecast
-
 # Newsvendor Model
 
 ## Overview

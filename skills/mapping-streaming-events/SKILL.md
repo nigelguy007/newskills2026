@@ -4,12 +4,6 @@ description: Inventories the points in a Go service where lib-streaming should e
 license: Apache-2.0
 ---
 
-## When to use
-
-- Preparing a Go service for client-facing event subscriptions
-- Deciding which business facts should be streamed and which rejected
-- Producing an instrumentation map before instrumenting streaming events
-
 # Streaming Event Mapping (lib-streaming, PM-team)
 
 ## When to use

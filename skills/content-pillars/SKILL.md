@@ -6,12 +6,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Asking what a brand should post about or which themes to own
-- Before batch planning when no content pillars exist yet
-- Replacing generic buckets like educational or promotional with real themes
-
 # Content Pillars
 
 Content pillars are the few recurring **themes** a brand returns to — the strategic layer

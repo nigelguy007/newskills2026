@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Converting identifiers between UniProt, KEGG and compound databases
-- Pulling protein sequences and annotations from UniProt in one script
-- Parsing KEGG pathways into protein interaction relations
-
 # BioServices
 
 ## Overview

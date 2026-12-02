@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Trading off two or more conflicting objectives to find Pareto-optimal solutions
-- Setting up a constrained engineering design optimization with a genetic algorithm
-- Testing an optimizer against standard ZDT, DTLZ or WFG benchmark problems
-
 # Pymoo - Multi-Objective Optimization in Python
 
 ## Overview

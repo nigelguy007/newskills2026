@@ -4,12 +4,6 @@ description: 'Shows Python resilience patterns with tenacity: retries with expon
 license: MIT
 ---
 
-## When to use
-
-- Adding retry logic around flaky network or external service calls
-- Deciding which errors are transient and which must never be retried
-- Capping retries and total time for calls that can hang
-
 # Python Resilience Patterns
 
 Build fault-tolerant Python applications that gracefully handle transient failures, network issues, and service outages. Resilience patterns keep systems running when dependencies are unreliable.

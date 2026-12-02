@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- GoCardless Webhook-Signature verification keeps failing
-- Building a GoCardless webhook endpoint in Express, Next.js or FastAPI
-- Handling payments confirmed, payment failed or mandate cancelled events
-
 # GoCardless Webhooks
 
 GoCardless is a bank debit / recurring payments platform. It sends webhooks as

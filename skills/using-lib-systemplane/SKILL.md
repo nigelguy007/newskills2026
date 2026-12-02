@@ -4,12 +4,6 @@ description: Guides Lerian's Go lib-systemplane hot-reload config library, backe
 license: Apache-2.0
 ---
 
-## When to use
-
-- Adding runtime-mutable settings that reload without a restart
-- Finding SIGHUP, fsnotify, or viper.WatchConfig reload code to replace
-- Mounting admin routes for runtime config safely
-
 # ring:using-lib-systemplane
 
 ## When to use

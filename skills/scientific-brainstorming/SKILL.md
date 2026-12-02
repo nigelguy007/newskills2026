@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Exploring research directions before having specific data
-- Finding interdisciplinary analogies for a stuck problem
-- Challenging assumptions in an existing research framework
-
 # Scientific Brainstorming
 
 ## Overview

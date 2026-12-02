@@ -23,12 +23,6 @@ dependencies:
 - requests
 ---
 
-## When to use
-
-- Drafting a conference paper from a research repository and its results
-- Verifying references and marking unconfirmed citations as placeholders
-- Preparing a camera-ready or checking a conference submission checklist
-
 # ML Paper Writing for Top AI Conferences
 
 Expert-level guidance for writing publication-ready papers targeting **NeurIPS, ICML, ICLR, ACL, AAAI, COLM**. This skill combines writing philosophy from top researchers (Nanda, Farquhar, Karpathy, Lipton, Steinhardt) with practical tools: LaTeX templates, citation verification APIs, and conference checklists.

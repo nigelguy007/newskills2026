@@ -22,12 +22,6 @@ compatible_tools:
 - gemini-cli
 ---
 
-## When to use
-
-- Building a multi-period R&D budget with an indirect cost rate applied
-- Checking whether runway reaches the next value milestone
-- Routing a development cost to a finance owner for capitalization review
-
 # research-finance
 
 Financial management of internal R&D programs and portfolios: program budgeting with F&A, burn/runway tracking, and capitalize-vs-expense routing. Every number ships with its **assumptions block**, and accounting-treatment calls **route to a named finance owner** — this skill never books an entry.

@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash, Glob, Grep
 license: MIT
 ---
 
-## When to use
-
-- Adding the LangChain4j Spring Boot starter to an existing application
-- Configuring chat model properties in application.yaml
-- Injecting a declarative @AiService interface into a Spring service
-
 # LangChain4j Spring Boot Integration
 
 Integrate LangChain4j with Spring Boot using declarative AI Services, auto-configuration, and Spring Boot starters. Configure AI model beans, set up chat memory, implement RAG pipelines with Spring Data, and build production-ready AI applications.

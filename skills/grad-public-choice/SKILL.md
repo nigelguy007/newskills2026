@@ -15,13 +15,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Explaining why a policy diverges from its stated objective
-- Estimating resources lost to lobbying or rent-seeking
-- Predicting voting or legislative bargaining outcomes
-- Designing constitutional or fiscal rules to limit political opportunism
-
 # Public Choice Theory: Rational Politics, Rent-Seeking, and Government Failure
 
 ## Overview

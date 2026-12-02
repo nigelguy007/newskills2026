@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Building an endpoint that receives ShipStation order or shipment events
-- Securing a ShipStation webhook that carries no signature
-- Fetching order or shipment details from a thin webhook payload
-
 # ShipStation Webhooks
 
 ## When to Use This Skill

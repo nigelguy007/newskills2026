@@ -12,12 +12,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Comparing specs, pricing and reviews across several competitor ASINs
-- Finding a competitor's strengths and weaknesses before launching a product
-- Exporting a competitor comparison as CSV or Markdown
-
 # Amazon Competitor Analyzer
 
 This skill scrapes Amazon product data from user-provided ASINs using browseract.com's browser automation API and performs deep competitive analysis.

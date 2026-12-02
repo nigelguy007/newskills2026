@@ -4,12 +4,6 @@ description: Turns git diffs, staged changes or plain descriptions into Conventi
 license: MIT
 ---
 
-## When to use
-
-- Writing a commit message that explains the reason for a bug fix
-- Splitting one diff into several logically separate commits
-- Adding issue references or breaking-change notes to a commit
-
 # Commit Message Storyteller
 
 Transforms raw git diffs and change descriptions into clear, story-driven commit messages that follow the [Conventional Commits](https://www.conventionalcommits.org/) specification. Instead of "update file.js", you get messages that communicate intent, context, and impact.

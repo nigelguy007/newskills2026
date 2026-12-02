@@ -9,12 +9,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Intersecting or merging BED-style genomic regions at scale
-- Computing read depth or coverage from BAM or CRAM files
-- Migrating interval code from bioframe to a faster Polars-based API
-
 # polars-bio
 
 ## Overview

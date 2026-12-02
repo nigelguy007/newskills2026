@@ -4,12 +4,6 @@ description: 'Implements an ISO 27001:2022 information security management syste
 license: MIT
 ---
 
-## When to use
-
-- Preparing for an ISO 27001 certification audit
-- Running a security risk assessment for a patient data system
-- Producing a gap analysis against Annex A controls
-
 # Information Security Manager - ISO 27001
 
 Implement and manage Information Security Management Systems (ISMS) aligned with ISO 27001:2022 and healthcare regulatory requirements.

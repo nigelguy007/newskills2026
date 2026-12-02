@@ -5,12 +5,6 @@ allowed-tools: Bash, Read, Write
 license: MIT
 ---
 
-## When to use
-
-- The user explicitly asks to hand a refactor or code generation task to Codex
-- A complex design or refactor should run through codex exec with a chosen model
-- A code review should go through codex review rather than a free-form exec
-
 # Codex CLI Delegation
 
 Delegate specific complex development tasks to OpenAI's Codex CLI when the user explicitly requests Codex, especially for tasks requiring advanced code generation capabilities.

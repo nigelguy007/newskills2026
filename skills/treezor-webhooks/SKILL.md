@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Setting up a Treezor webhook handler in Express, Next.js or FastAPI
-- Debugging a Treezor object_payload_signature mismatch
-- Handling payout, card or KYC review events in a banking backend
-
 # Treezor Webhooks
 
 ## When to Use This Skill

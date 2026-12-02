@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Defining target customer segments before a product launch
-- Narrowing a marketing effort that is trying to serve everyone
-- Drafting a positioning statement for a new brand or offer
-
 # STP: Segmentation, Targeting, Positioning
 
 ## Overview

@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Condensing a long report or article into key points
-- Comparing extractive and abstractive summary quality
-- Checking an abstractive summary for facts missing from the source
-
 # Text Summarization
 
 ## Overview

@@ -7,12 +7,6 @@ metadata:
   source: https://github.com/beingsmit/technical-product-gtm
 ---
 
-## When to use
-
-- Deciding whether a product should be PLG or sales-led
-- Improving activation or freemium-to-paid conversion
-- Comparing channel economics such as CAC and payback by source
-
 # Product-Led Growth
 
 Build self-serve acquisition and expansion motions. But first, figure out if PLG is even the right motion for your product.

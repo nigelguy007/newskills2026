@@ -4,12 +4,6 @@ description: Installs npm packages inside a Docker sandbox by copying manifests 
 license: MIT
 ---
 
-## When to use
-
-- First npm install in a new Docker sandbox session
-- Native binary crashes such as SIGSEGV or mmap errors after install
-- Reinstalling after package.json or lockfile changes in a virtiofs workspace
-
 # Sandbox npm Install
 
 ## When to Use This Skill

@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Setting up an eBay notification endpoint and passing the challenge check
-- Debugging an x-ebay-signature verification failure
-- Handling account-deletion or authorization-revocation notifications
-
 # eBay Webhooks
 
 ## When to Use This Skill

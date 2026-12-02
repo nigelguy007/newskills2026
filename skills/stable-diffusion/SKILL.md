@@ -18,12 +18,6 @@ dependencies:
 - torch>=2.0.0
 ---
 
-## When to use
-
-- Generating images from a text prompt with SDXL on a local GPU
-- Running image-to-image style transfer or masked inpainting
-- Loading a LoRA into a Diffusers pipeline
-
 # Stable Diffusion Image Generation
 
 Comprehensive guide to generating images with Stable Diffusion using the HuggingFace Diffusers library.

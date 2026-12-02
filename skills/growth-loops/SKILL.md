@@ -4,12 +4,6 @@ description: Evaluates five growth loop types (viral, usage, collaboration, user
 license: MIT
 ---
 
-## When to use
-
-- Choosing which sharing or invite loop fits a product
-- Estimating the growth coefficient of a referral or invite flow
-- Reducing dependence on paid acquisition with product-native loops
-
 # Growth Loops
 
 ## Overview

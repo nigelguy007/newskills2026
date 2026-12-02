@@ -4,13 +4,6 @@ description: 'Plans product experiments: If/Then/Because hypotheses, primary and
 license: MIT
 ---
 
-## When to use
-
-- Writing a testable hypothesis for a product change
-- Estimating sample size for an A/B test
-- Ranking a backlog of experiments with ICE scores
-- Interpreting a significant but very small A/B result
-
 # Experiment Designer
 
 Design, prioritize, and evaluate product experiments with clear hypotheses and defensible decisions.

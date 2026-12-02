@@ -16,12 +16,6 @@ metadata:
   - compose-compiler
 ---
 
-## When to use
-
-- Checking whether a composable is listed as restartable skippable
-- Auditing lambda allocations inside @Composable functions
-- Migrating a project from pre-2.0.20 Kotlin Compose compiler behavior
-
 # Using Strong Skipping Correctly — make every restartable composable skippable, intentionally
 
 Strong Skipping Mode is the Compose compiler behavior that became the default with the Kotlin Compose compiler plugin shipped in **Kotlin 2.0.20**. It changes two things at once: every restartable composable becomes skippable regardless of param stability (unstable params are compared with `===`, stable params with `equals`), and every **capturing** lambda literal written inside a `@Composable` function is automatically wrapped in `remember(captures) { ... }`. Both behaviors are on by default; neither requires opt-in flags on Kotlin 2.0.20+. Lambdas with no captures are already compiler-emitted singletons and are NOT wrapped — only capturing lambdas need (and get) the auto-`remember` treatment.

@@ -7,12 +7,6 @@ metadata:
   source: https://github.com/beingsmit/technical-product-gtm
 ---
 
-## When to use
-
-- Running a complex enterprise deal with several stakeholders and procurement
-- Checking whether a deal in pipeline is still alive
-- Building a mutual action plan or running MEDDICC qualification
-
 # Enterprise Account Planning
 
 Strategic account planning and execution for enterprise deals. Turn complex sales cycles into systematic wins — or at least know when they're dying before you waste months.

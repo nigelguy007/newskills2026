@@ -6,12 +6,6 @@ runx:
 license: MIT
 ---
 
-## When to use
-
-- A research step needs one specific page's text bound to a content digest
-- The operator must restrict a fetch to named hosts, including redirects
-- Extracting only the links or metadata from a single public page
-
 # Web Fetch
 
 Fetch one URL, prove it was allowed, extract the part the caller asked for, and

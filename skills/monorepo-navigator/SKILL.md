@@ -4,12 +4,6 @@ description: 'Navigates existing monorepos: maps the cross-package impact of a s
 license: MIT
 ---
 
-## When to use
-
-- Working out which apps are affected by a change to a shared UI or utils package
-- Scoping CI to affected packages with Turbo or Nx filters
-- Debugging a cross-package dependency or tsconfig problem in a workspace
-
 # Monorepo Navigator
 
 **Tier:** POWERFUL  

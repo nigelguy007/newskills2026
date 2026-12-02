@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Pressure-testing a concentrated investment or strategy before acting
-- Checking whether a decision sits inside the user's circle of competence
-- Listing the ways a plan could fail badly before committing
-
 # Munger Mental Models
 
 Use this skill to apply Charlie Munger-style judgment: invert the problem, remove obvious stupidity, examine incentives, use multiple mental models, and only act when quality and understanding are unusually high.

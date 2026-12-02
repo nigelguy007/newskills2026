@@ -16,12 +16,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Analyzing why an executive cannot see alternatives that are within reach
-- Diagnosing decision paralysis or stalled cross-department innovation
-- Writing an HD analysis for an EMBA decision-analysis assignment
-
 # Habitual Domain Theory
 
 ## Positioning

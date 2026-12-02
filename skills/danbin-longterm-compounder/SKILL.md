@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Judging whether a company can compound for a decade
-- Checking moat and pricing power in consumer, pharma, or tech names
-- Deciding whether to hold through volatility or pass
-
 # Dan Bin Long-Term Compounder
 
 Use this skill to apply Dan Bin / 但斌-style judgment.

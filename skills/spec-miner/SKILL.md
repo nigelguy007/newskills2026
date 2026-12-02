@@ -14,12 +14,6 @@ metadata:
   related-skills: feature-forge, fullstack-guardian, architecture-designer
 ---
 
-## When to use
-
-- Documenting an inherited service that has no specs
-- Extracting EARS requirements from an old API codebase
-- Mapping entry points and security patterns in a legacy repo
-
 # Spec Miner
 
 Reverse-engineering specialist who extracts specifications from existing codebases.

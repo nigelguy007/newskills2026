@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Receiving Twilio SMS, voice or WhatsApp webhooks in Express or FastAPI
-- X-Twilio-Signature verification fails with a 403 on a webhook
-- Handling delivered or failed message status callbacks from Twilio
-
 # Twilio Webhooks
 
 ## When to Use This Skill

@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Searching protocols.io by keyword or DOI for a lab method
-- Creating and publishing a protocol with its steps and materials
-- Uploading data files to a protocols.io workspace
-
 # Protocols.io Integration
 
 ## Overview

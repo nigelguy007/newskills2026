@@ -4,12 +4,6 @@ description: Checks and drafts technical documentation against a voice and tone 
 license: Apache-2.0
 ---
 
-## When to use
-
-- Reviewing docs for sentence-case headings and active voice
-- Drafting new documentation in second person and present tense
-- Applying product and entity capitalization rules to a page
-
 # Voice and Tone Guidelines
 
 ## When to use

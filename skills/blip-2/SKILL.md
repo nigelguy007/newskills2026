@@ -16,12 +16,6 @@ dependencies:
 - Pillow
 ---
 
-## When to use
-
-- Generating natural-language captions for a batch of product or site photos
-- Answering questions about an image with a visual question answering model
-- Comparing BLIP-2 output against LLaVA or CLIP for a multimodal task
-
 # BLIP-2: Vision-Language Pre-training
 
 Comprehensive guide to using Salesforce's BLIP-2 for vision-language tasks with frozen image encoders and large language models.

@@ -4,12 +4,6 @@ description: 'Covers observability for Istio and Linkerd service meshes: distrib
 license: MIT
 ---
 
-## When to use
-
-- Tracing a slow request across Istio-managed services
-- Setting P99 latency and 5xx error alerts on mesh traffic
-- Choosing trace sampling rates for production versus development
-
 # Service Mesh Observability
 
 Complete guide to observability patterns for Istio, Linkerd, and service mesh deployments.

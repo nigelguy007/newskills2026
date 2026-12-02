@@ -4,12 +4,6 @@ description: 'Runs preflight checks on Bicep deployments: bicep build syntax val
 license: MIT
 ---
 
-## When to use
-
-- Checking Bicep files for syntax errors before any deployment
-- Previewing resource changes with az deployment what-if
-- Confirming permissions before running azd provision or azd up
-
 # Azure Deployment Preflight Validation
 
 This skill validates Bicep deployments before execution, supporting both Azure CLI (`az`) and Azure Developer CLI (`azd`) workflows.

@@ -23,12 +23,6 @@ dependencies:
 - anthropic
 ---
 
-## When to use
-
-- An LLM must return an object matching a fixed schema
-- Extraction fails validation and needs automatic retries
-- Streaming partial results into a UI while the model is still responding
-
 # Instructor: Structured LLM Outputs
 
 ## When to Use This Skill

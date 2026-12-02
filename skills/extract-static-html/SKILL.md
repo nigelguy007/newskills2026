@@ -10,13 +10,6 @@ allowed-tools:
 license: Apache-2.0
 ---
 
-## When to use
-
-- Asked to 'save the HTML' of a rendered page
-- Needs a static mock of a specific app screen
-- Preparing UI snapshots for a design tool upload
-- Capturing several routes from a local dev server
-
 # Extract Static HTML
 
 Extract a self-contained static HTML file from any web application.

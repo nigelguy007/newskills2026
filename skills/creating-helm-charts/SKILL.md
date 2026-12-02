@@ -4,12 +4,6 @@ description: Creates or reviews Helm charts for Lerian services with standard st
 license: Apache-2.0
 ---
 
-## When to use
-
-- Creating a new Helm chart for a Lerian service
-- Modifying an existing chart by adding components or dependencies
-- Reviewing a chart PR or migrating a docker-compose setup to Helm
-
 # Helm Chart Creation & Maintenance
 
 ## When to use

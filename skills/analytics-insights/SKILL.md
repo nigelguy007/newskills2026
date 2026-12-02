@@ -4,12 +4,6 @@ description: Builds marketing KPI trees per business model, weekly, monthly and 
 license: MIT
 ---
 
-## When to use
-
-- Investigating a sudden traffic or conversion drop by ruling out causes
-- Defining a 15 to 25 KPI tree for a SaaS or e-commerce business
-- Reconciling AI-assistant referral traffic with GA4 channel groups
-
 # Analytics & Insights
 
 ## GA4 "AI Assistant" channel group (added 13 May 2026)

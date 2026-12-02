@@ -4,12 +4,6 @@ description: 'Explains and implements ERC-721 and ERC-1155 NFT contracts in Soli
 license: MIT
 ---
 
-## When to use
-
-- Writing an ERC-721 collection contract with a max supply and mint price
-- Modeling multi-token game items with ERC-1155 supply limits
-- Choosing between on-chain and IPFS-hosted token metadata
-
 # NFT Standards
 
 Master ERC-721 and ERC-1155 NFT standards, metadata best practices, and advanced NFT features.

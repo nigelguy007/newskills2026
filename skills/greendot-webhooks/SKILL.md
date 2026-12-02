@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Building a Green Dot webhook endpoint for transaction or ACH events
-- Validating the Bearer token and scope on incoming deliveries
-- Returning the responseDetails acknowledgement to stop failed-delivery retries
-
 # Green Dot Webhooks
 
 Green Dot Embedded Finance (Banking-as-a-Service) does **not** use the Standard

@@ -4,12 +4,6 @@ description: Extracts a design system (colors, typography, spacing, component st
 license: MIT
 ---
 
-## When to use
-
-- Matching a UI to reference screenshots and extracting its colors and typography
-- Turning uploaded mockups into a design system document
-- Building MVP React screens that follow a reference aesthetic
-
 # UI Designer
 
 ## Overview

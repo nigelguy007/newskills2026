@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Bash
 license: MIT
 ---
 
-## When to use
-
-- Creating service roles for Lambda, ECS or EC2 in a template
-- Delegating role creation with a permission boundary
-- Setting up a cross-account role with an external ID
-
 # AWS CloudFormation IAM Security
 
 ## Overview

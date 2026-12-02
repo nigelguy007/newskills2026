@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Registering a Discord webhook URL that fails signature validation
-- Handling the PING validation request during endpoint setup
-- Processing entitlement or application authorization events
-
 # Discord Webhooks
 
 ## When to Use This Skill

@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Computing alpha or beta diversity for a microbiome table
-- Running a PERMANOVA or PCoA on community distances
-- Reading and reverse-complementing FASTA sequences
-
 # scikit-bio
 
 ## Overview

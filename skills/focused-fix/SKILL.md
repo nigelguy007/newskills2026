@@ -4,12 +4,6 @@ description: Runs a five-phase repair (scope, trace dependencies, diagnose, fix,
 license: MIT
 ---
 
-## When to use
-
-- A whole feature or module is broken, not one symptom
-- Tracing every import and env var a feature depends on
-- Three or more fixes have created new issues and scope needs review
-
 # Focused Fix — Deep-Dive Feature Repair
 
 ## When to Use

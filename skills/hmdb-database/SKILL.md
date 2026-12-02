@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Looking up a metabolite by name, HMDB ID or structure
-- Finding biomarker concentrations or pathways for a metabolite
-- Matching NMR or MS spectra for metabolite identification
-
 # HMDB Database
 
 ## Overview

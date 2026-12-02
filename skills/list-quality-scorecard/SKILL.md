@@ -4,12 +4,6 @@ description: Grades a lead CSV before sending on eight dimensions, including dup
 license: MIT
 ---
 
-## When to use
-
-- Checking an enriched lead CSV before uploading it to Smartlead
-- Finding title drift or catch-all domains in a cold outbound list
-- Deciding whether a list is good enough to send or needs a rebuild
-
 # List Quality Scorecard
 
 A CSV of 5,000 leads is not the same as a good list of 5,000 leads. This skill grades your list across 8 dimensions BEFORE you send, catching preventable waste.

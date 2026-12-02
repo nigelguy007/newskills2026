@@ -5,12 +5,6 @@ invest: ./invest.md
 license: MIT
 ---
 
-## When to use
-
-- Asking whether an industry is near a cycle bottom or top
-- Assessing supply-demand dynamics and capacity additions
-- Choosing the industry leader with a cost or scale advantage
-
 # Deng Xiaofeng Cycle Industry
 
 Use this skill to apply Deng Xiaofeng / 邓晓峰-style judgment.

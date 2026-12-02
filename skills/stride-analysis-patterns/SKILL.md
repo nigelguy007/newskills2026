@@ -4,12 +4,6 @@ description: 'Applies the STRIDE threat model to a system design: maps spoofing,
 license: MIT
 ---
 
-## When to use
-
-- Running a threat modeling session on a new service design
-- Listing threats by STRIDE category for an audit document
-- Mapping each threat to an authentication or rate-limiting control
-
 # STRIDE Analysis Patterns
 
 Systematic threat identification using the STRIDE methodology.

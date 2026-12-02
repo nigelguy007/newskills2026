@@ -4,12 +4,6 @@ description: 'Turns analytics into a narrative for stakeholders: setup, conflict
 license: MIT
 ---
 
-## When to use
-
-- Preparing a quarterly business review or investor deck
-- Rewriting a data report that buries the key finding
-- Structuring a recommendation for a non-technical audience
-
 # Data Storytelling
 
 Transform raw data into compelling narratives that drive decisions and inspire action.

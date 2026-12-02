@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- An exact closed-form result is needed instead of a numeric approximation
-- Solving algebraic or differential equations with symbols and parameters
-- Converting a formula into LaTeX or executable Python code
-
 # SymPy - Symbolic Mathematics in Python
 
 ## Overview

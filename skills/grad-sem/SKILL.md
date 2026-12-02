@@ -13,12 +13,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Validating latent constructs measured with multiple survey items
-- Testing a mediation chain X to M to Y with several paths
-- Comparing alternative theoretical models on the same dataset
-
 # SEM 結構方程模型
 
 ## Overview

@@ -4,13 +4,6 @@ description: 'Builds transactional email systems in code: React Email templates 
 license: MIT
 ---
 
-## When to use
-
-- Adding password reset or verification emails to a new product
-- Migrating transactional sending from one provider to another
-- Adding translated versions of existing email templates
-- Setting up a local preview server for email templates
-
 # Email Template Builder
 
 **Tier:** POWERFUL  

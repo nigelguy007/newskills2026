@@ -10,12 +10,6 @@ metadata:
   repository: https://github.com/ImagingDataCommons/idc-claude-skill
 ---
 
-## When to use
-
-- Selecting radiology or pathology image subsets for AI training
-- Checking a public cancer imaging collection's license before reuse
-- Opening a series in the IDC browser viewer
-
 # Imaging Data Commons
 
 ## Overview

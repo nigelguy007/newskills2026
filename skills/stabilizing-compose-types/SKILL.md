@@ -15,12 +15,6 @@ metadata:
   - strong-skipping
 ---
 
-## When to use
-
-- Making a data class parameter stable so Compose can skip recomposition
-- Replacing List or Set parameters with ImmutableList or ImmutableSet
-- Stabilizing java.time or third-party types with stability_config.conf
-
 # Stabilizing Compose Types — Three Tiers, In Order
 
 Once a diagnosis (see `../diagnosing-compose-stability/SKILL.md`) has named the unstable types, this skill walks Claude through fixing them. The strategy is a strict three-tier waterfall: (1) make the type **truly stable** by structural rewrite (`val` + immutable fields) — no annotation needed; (2) annotate with `@Immutable` or `@Stable` when the source is owned and the contract is honored; (3) use `stabilityConfigurationFile` for third-party or Java types. **DO NOT** invert this order — annotations are a contract, not a magic spell.

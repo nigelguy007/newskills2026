@@ -8,12 +8,6 @@ metadata:
   repository: https://github.com/hookdeck/webhook-skills
 ---
 
-## When to use
-
-- Setting up an endpoint that receives Quote, Person or Payment events from Quoter
-- Quoter hash verification fails and the cause is unclear
-- Routing Quoter events by the object query parameter on each target URL
-
 # Quoter Webhooks
 
 ## When to Use This Skill

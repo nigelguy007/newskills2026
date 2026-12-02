@@ -4,13 +4,6 @@ description: Converts documentation sites, GitHub repos, PDFs, videos, and local
 license: MIT
 ---
 
-## When to use
-
-- Scraping an API documentation site into a skill
-- Converting a GitHub repository or local codebase into skill content
-- Packaging a finished skill for a specific target platform
-- Exporting skill content to Weaviate, Chroma, FAISS, or Qdrant
-
 # Skill Builder
 
 You have access to the Skill Seekers MCP server which provides 40 tools for converting knowledge sources into AI-ready skills.

@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Bash
 license: MIT
 ---
 
-## When to use
-
-- Drawing a data flow diagram or BPMN process for system analysis
-- Documenting logical system structure without AWS or Azure specifics
-- Validating the XML of a hand-written .drawio file before handing it over
-
 # Draw.io Logical Diagrams Creation
 
 ## Overview

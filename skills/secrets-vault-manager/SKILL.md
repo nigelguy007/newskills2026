@@ -4,12 +4,6 @@ description: 'Covers infrastructure-level secret management: Vault auth methods 
 license: MIT
 ---
 
-## When to use
-
-- Standing up or migrating a Vault cluster or a cloud secret store
-- Designing AppRole, Kubernetes or OIDC auth for services and operators
-- Responding to a secret leak that needs mass credential revocation
-
 # Secrets Vault Manager
 
 **Tier:** POWERFUL

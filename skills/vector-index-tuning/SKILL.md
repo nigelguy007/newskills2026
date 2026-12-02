@@ -4,12 +4,6 @@ description: 'Tunes vector index performance for latency, recall, and memory: HN
 license: MIT
 ---
 
-## When to use
-
-- Vector search latency or recall is below target and HNSW settings need adjusting
-- Choosing between FP16, INT8, product, or binary quantization to cut index memory
-- Scaling a vector store from thousands to hundreds of millions of vectors
-
 # Vector Index Tuning
 
 Guide to optimizing vector indexes for production performance.

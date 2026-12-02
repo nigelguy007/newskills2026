@@ -6,12 +6,6 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-## When to use
-
-- Correcting batch effects in raw count single-cell data with a latent model
-- Integrating CITE-seq or multiome data with totalVI or MultiVI
-- Running probabilistic differential expression with uncertainty estimates
-
 # scvi-tools
 
 ## Overview

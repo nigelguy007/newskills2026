@@ -13,12 +13,6 @@ metadata:
   related-skills: sre-engineer, devops-engineer, kubernetes-specialist
 ---
 
-## When to use
-
-- Planning a pod-kill or latency experiment against a production service
-- Setting up a game day exercise with rollback and a learning summary
-- Adding a fault injection step to a CI pipeline
-
 # Chaos Engineer
 
 ## When to Use This Skill

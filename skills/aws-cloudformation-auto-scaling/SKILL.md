@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Bash
 license: MIT
 ---
 
-## When to use
-
-- Writing a template for an Auto Scaling group behind an ALB target group
-- Adding target-tracking or step scaling policies
-- Using mixed instances policies for capacity diversity
-
 # AWS CloudFormation Auto Scaling
 
 ## Overview

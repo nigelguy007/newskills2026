@@ -14,12 +14,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Interpreting the rituals and boundaries of a fan community or brand tribe
-- Analyzing how advertising ideology shapes what a product signifies to consumers
-- Explaining identity-driven purchases that utility-based models do not predict
-
 # Consumer Culture Theory (CCT)
 
 ## Overview

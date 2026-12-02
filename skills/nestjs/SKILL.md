@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Glob, Grep, Bash
 license: MIT
 ---
 
-## When to use
-
-- Scaffolding a new NestJS REST module backed by a Postgres database
-- Adding JWT guards and role checks to existing routes
-- Generating and checking drizzle-kit migration SQL before applying it
-
 # NestJS Framework with Drizzle ORM
 
 ## Overview

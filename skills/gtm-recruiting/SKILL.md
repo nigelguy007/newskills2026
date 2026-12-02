@@ -34,12 +34,6 @@ metadata:
   - Google re:Work — Structured interviewing reduces bias
 ---
 
-## When to use
-
-- Sourcing passive AEs, SDRs or GTM leaders
-- Negotiating an offer with a candidate who is comparing offers
-- Working with a GTM search firm or contingency recruiter
-
 # GTM Recruiting
 
 ## Overview

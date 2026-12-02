@@ -4,12 +4,6 @@ description: Checks pip, npm, Go, or Cargo dependencies for typosquatting, maint
 license: Apache-2.0
 ---
 
-## When to use
-
-- Adding a new package to a Python, npm, Go, or Rust project
-- Reviewing a dependency update pull request for supply-chain risk
-- Investigating a package suspected of compromise
-
 # Dependency Security Check
 
 ## When to use

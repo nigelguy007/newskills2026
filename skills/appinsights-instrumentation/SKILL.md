@@ -4,12 +4,6 @@ description: 'Adds Azure Application Insights telemetry to a webapp by creating 
 license: MIT
 ---
 
-## When to use
-
-- Enabling Application Insights for an ASP.NET Core app hosted in Azure
-- Adding telemetry to a Node.js app on App Service or Container Apps
-- Creating the App Insights resource from an existing Bicep template
-
 # AppInsights instrumentation
 
 This skill enables sending telemetry data of a webapp to Azure App Insights for better observability of the app's health.

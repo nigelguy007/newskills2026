@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Bash
 license: MIT
 ---
 
-## When to use
-
-- Documenting a multi-tier or serverless AWS design for review
-- Producing a VPC or network topology diagram
-- Exporting an editable diagram for diagrams.net
-
 # AWS Architecture Diagram Creation with Draw.io
 
 ## Overview

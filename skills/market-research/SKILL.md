@@ -22,12 +22,6 @@ compatible_tools:
 - gemini-cli
 ---
 
-## When to use
-
-- A board needs a triangulated TAM, SAM and SOM with stated assumptions
-- Planning survey sample size with a minimum for each reported segment
-- Checking whether candidate segments are substantial and accessible
-
 # market-research
 
 Upstream market-research methodology: market sizing, survey/sampling design, and segmentation. The discipline here is **method + assumptions**: a TAM is never a single number, a survey is never powered only in aggregate, and a segment is never a demographic slice.

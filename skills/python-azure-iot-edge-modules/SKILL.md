@@ -4,12 +4,6 @@ description: 'Guides building and operating Python Azure IoT Edge modules: messa
 license: MIT
 ---
 
-## When to use
-
-- Building a Python module for telemetry filtering or protocol translation on an edge device
-- Writing deployment manifests and rollout plans for IoT Edge modules
-- Handling network disconnects, retries and replayed messages at the edge
-
 # Python Azure IoT Edge Modules
 
 Use this skill to design, implement, and validate Python-based IoT Edge modules for telemetry processing, local inference, protocol translation, and edge-to-cloud integration.

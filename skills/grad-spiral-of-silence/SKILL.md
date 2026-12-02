@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Explaining why a viewpoint has vanished from public or workplace discussion
-- Measuring the gap between actual and perceived opinion majorities
-- Assessing whether media coverage is shaping willingness to speak
-
 # Spiral of Silence
 
 ## Overview

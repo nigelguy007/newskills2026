@@ -16,12 +16,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Explaining why insurance, credit or used-goods markets are shrinking
-- Judging whether a degree, certification or warranty is a credible signal
-- Designing a screening menu with deductibles or trial periods
-
 # Information Economics: Adverse Selection, Moral Hazard, and Signaling
 
 ## Overview

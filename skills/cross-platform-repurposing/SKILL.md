@@ -6,12 +6,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Fanning one post out across several social platforms
-- Turning a blog, video or podcast into a set of short posts
-- Stretching limited source material into a week of content
-
 # Cross-Platform Repurposing
 
 This skill turns one idea into many posts — the single biggest lever for producing content

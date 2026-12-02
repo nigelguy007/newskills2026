@@ -6,12 +6,6 @@ allowed-tools: Bash(*), Read, Grep, Glob, Write, Edit, mcp__codex__codex, mcp__c
 license: MIT
 ---
 
-## When to use
-
-- Main results support a claim and reviewers may ask about components
-- Estimating GPU-hours for a set of planned ablations
-- Ordering ablation runs for the earliest useful information
-
 # Ablation Planner
 
 Systematically design ablation studies that answer the questions reviewers will ask. Codex leads the design (reviewer perspective), CC reviews feasibility and implements.

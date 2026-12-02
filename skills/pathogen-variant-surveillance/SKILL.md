@@ -10,12 +10,6 @@ metadata:
   last-reviewed: '2026-07-27'
 ---
 
-## When to use
-
-- Which SARS-CoV-2 variant is dominant this month
-- Whether a Pango lineage is still designated
-- Week-by-week prevalence and growth for a lineage or H5N1 clade
-
 # Pathogen Variant Surveillance
 
 ## When to use

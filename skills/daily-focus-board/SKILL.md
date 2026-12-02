@@ -4,12 +4,6 @@ description: 'Builds a browser focus board for a day''s tasks: status and counte
 license: MIT
 ---
 
-## When to use
-
-- Turning a short task list into a visual board for today
-- Tracking numeric goals such as pages read or pomodoros
-- Running a body-doubling session that updates the board as tasks finish
-
 # Daily Focus Board
 
 A warm, visual "let's go" board for a person's day — rendered from a self-contained HTML

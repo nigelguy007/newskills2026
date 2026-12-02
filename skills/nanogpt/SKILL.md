@@ -22,12 +22,6 @@ dependencies:
 - wandb
 ---
 
-## When to use
-
-- Learning how a GPT architecture works from a short, readable codebase
-- Running a small character-level training job on a laptop CPU
-- Planning a multi-GPU GPT-2 124M training run on OpenWebText
-
 # nanoGPT - Minimalist GPT Training
 
 ## Quick start

@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Edit, Bash
 license: MIT
 ---
 
-## When to use
-
-- Adding OAuth or credentials sign-in with Auth.js to a Next.js app
-- Protecting dashboard routes with middleware based on login state
-- Reading the session in Server Components or Server Actions for role checks
-
 # Next.js Authentication
 
 ## Overview

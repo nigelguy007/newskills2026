@@ -4,12 +4,6 @@ description: Reads the shared bench workspace where desks leave findings, verdic
 license: MIT
 ---
 
-## When to use
-
-- Starting a session and checking what other desks produced
-- Reviewing another desk's findings before routing them onward
-- Summarizing bench state for the operator with open items first
-
 # Bench Read
 
 Read artifacts from the shared workspace (the bench) where desks

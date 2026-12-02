@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Bash
 license: MIT
 ---
 
-## When to use
-
-- Codifying alarms for EC2, Lambda or custom metrics
-- Setting log group retention and metric filters in a stack
-- Deploying a monitoring stack whose outputs other stacks use
-
 # AWS CloudFormation CloudWatch Monitoring
 
 ## Overview

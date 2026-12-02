@@ -4,13 +4,6 @@ description: 'Runs an offline self-improvement cycle for a local Claude agent: h
 license: MIT
 ---
 
-## When to use
-
-- Scheduling a nightly consolidation of CLAUDE.md and SKILL.md from past work
-- Previewing proposed memory edits with a dry run before adopting them
-- Comparing held-out baseline and candidate scores for a staged proposal
-- Checking the status of harvested sessions and staged proposals
-
 # SkillOpt-Sleep: offline self-evolution for a local Claude agent
 
 SkillOpt-Sleep gives the user's agent a **sleep cycle**. While the user is

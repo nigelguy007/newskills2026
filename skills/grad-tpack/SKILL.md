@@ -11,12 +11,6 @@ metadata:
 license: MIT
 ---
 
-## When to use
-
-- Checking whether classroom technology has a clear pedagogical purpose
-- Planning teacher professional development for ed-tech
-- Reviewing a lesson design for alignment across tech, pedagogy, and content
-
 # TPACK Framework
 
 ## Overview

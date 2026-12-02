@@ -5,12 +5,6 @@ allowed-tools: Read, Write, Bash
 license: MIT
 ---
 
-## When to use
-
-- Exposing health and info endpoints safely in a production service
-- Adding a readiness group that includes a custom gateway health check
-- Scraping Micrometer metrics into Prometheus for a JVM service
-
 # Spring Boot Actuator Skill
 
 ## Overview
